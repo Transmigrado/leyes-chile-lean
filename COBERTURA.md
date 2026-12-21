@@ -6,6 +6,35 @@
   (anotación `@fuente`).
 Generado por `scripts/cobertura.py`; no editar a mano.
 
+## Constitución Política de la República (DTO 100, 2005)
+
+- **Nivel 1, lectura estructural:** 0 de 168 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 1 de 168 (0.6%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Capítulo: Capítulo I | 9 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo II | 9 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo III | 5 | 0 `░░░░░░░░░░` | 1 `██░░░░░░░░` |
+| Capítulo: Capítulo IV | 24 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo V | 31 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo VI | 7 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo VII | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo VIII                                                  LEY N° 20.050 Art. | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo IX | 4 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo X | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo XI | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo XII | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo XIII | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo XIV | 19 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo XV | 35 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **19**: LeyesChile/Cruces/Constitucion.lean
+
+</details>
+
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
@@ -50,7 +79,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **195**: LeyesChile/Trabajo/Maternidad.lean
 - **196**: LeyesChile/Trabajo/Maternidad.lean
 - **201**: LeyesChile/Trabajo/Maternidad.lean
-- **227**: LeyesChile/Trabajo/Sindicatos.lean
+- **227**: LeyesChile/Cruces/Constitucion.lean, LeyesChile/Trabajo/Sindicatos.lean
 - **235**: LeyesChile/Trabajo/Sindicatos.lean
 - **249**: LeyesChile/Trabajo/Sindicatos.lean
 - **312**: LeyesChile/Trabajo/Caducidad.lean
