@@ -44,6 +44,7 @@ LeyesChile/
   Trabajo/           -- Código del Trabajo
     Feriado.lean     -- arts. 67 y 68: feriado anual y progresivo
     PlazoFijo.lean   -- art. 159 n°4: contrato a plazo fijo
+    Despido.lean     -- arts. 161-163, 168, 172: término e indemnizaciones
 docs/
   hallazgos.md       -- ambigüedades y preguntas abiertas detectadas
 ```
@@ -57,6 +58,11 @@ docs/
   aparente; con prioridad de la norma especial el sistema es consistente en
   todo el dominio verificado. Se prueban las reglas de transformación a
   indefinido.
+- **Despido e indemnizaciones (arts. 161-163, 168, 172, 7° trans.)**: fracción
+  de seis meses, tope de 11 años y su saturación, tope de 90 UF, escala de
+  recargos. Se modela la ambigüedad sobre la base del recargo del art. 168
+  (resuelta por la Corte Suprema en 2025) y se prueba que no hay recargo con
+  menos de un año de servicio.
 
 ## Compilar
 
@@ -70,7 +76,7 @@ Cada push se verifica en GitHub Actions (compilación + ausencia de `sorry`).
 ## Hoja de ruta
 
 1. Completar el Libro I del Código del Trabajo (jornada, remuneraciones,
-   término del contrato e indemnizaciones).
+   indemnización proporcional de contratos por obra o faena).
 2. Importar textos y versiones históricas desde la BCN (Ley Chile) para
    vincular cada `Regla` con su versión vigente.
 3. Flujo asistido por IA: el modelo propone la formalización de un artículo,

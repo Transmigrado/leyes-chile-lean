@@ -29,3 +29,32 @@ está en el código.
   `especialidad_consistente` verifica 122 casos.
 - **Pendiente:** el artículo fija el máximo pero conviene verificar qué consecuencia
   jurídica se asigna a un pacto que lo excede, y modelarla.
+
+## CT art. 168 — base del recargo por despido injustificado
+
+- **Tipo:** ambigüedad con efecto económico.
+- **Problema:** el art. 168 ordena pagar "la indemnización de los incisos primero
+  o segundo del artículo 163, según correspondiere, aumentada esta última". No
+  queda claro si el recargo se aplica sólo a la indemnización legal (inc. 2) o
+  también a la pactada (inc. 1). La Corte Suprema tuvo que unificar
+  jurisprudencia (2025) a favor de aplicarlo también sobre la pactada.
+- **En el código:** `LecturaRecargo`. Con una pactada de $30.000.000 frente a una
+  legal de $22.000.000, el recargo es $6.600.000 o $9.000.000 según la lectura
+  (`ejemploPactada`).
+
+## CT arts. 163 y 168 — sin recargo antes del año de servicio
+
+- **Tipo:** consecuencia no evidente (posible laguna de protección).
+- **Resultado:** el recargo se calcula sobre la indemnización por años de
+  servicio, que exige un año de vigencia. Por eso un despido declarado
+  injustificado de quien lleva menos de 12 meses no genera recargo alguno,
+  cualquiera sea la causal invocada (`sin_recargo_bajo_un_anio`). Sólo se debe
+  la sustitutiva del aviso.
+
+## CT art. 163 — "fracción superior a seis meses"
+
+- **Tipo:** regla precisa, verificada.
+- **Resultado:** 6 meses exactos no suman un año; 7 meses sí
+  (`fraccion_seis_meses_no_cuenta`, `fraccion_siete_meses_cuenta`). La
+  indemnización legal se satura a partir de 10 años y 7 meses
+  (`ias_legal_satura`), salvo ingresos anteriores al 14-08-1981 (art. 7° trans.).
