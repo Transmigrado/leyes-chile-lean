@@ -1,0 +1,101 @@
+[
+  {
+    "articulo": "1",
+    "clase": "definicion",
+    "normas": [
+      {"inciso": 1, "modalidad": "definicion", "sujeto": "partes", "conducta": "regirse_por_codigo_del_trabajo",
+       "condiciones": ["relacion_laboral"], "excepciones": [], "remite_a": [],
+       "resumen": "Las relaciones laborales se rigen por el Código y sus leyes complementarias."},
+      {"inciso": 2, "modalidad": "definicion", "sujeto": "estado", "conducta": "regirse_por_codigo_del_trabajo",
+       "condiciones": ["funcionario_publico_con_estatuto_especial"], "excepciones": [], "remite_a": [],
+       "resumen": "No se aplica a funcionarios del Estado sometidos por ley a un estatuto especial."},
+      {"inciso": 3, "modalidad": "definicion", "sujeto": "estado", "conducta": "aplicar_codigo_supletoriamente",
+       "condiciones": ["funcionario_publico_con_estatuto_especial", "materia_no_regulada_en_estatuto"], "excepciones": [], "remite_a": [],
+       "resumen": "Aplicación supletoria del Código en lo no regulado por el estatuto, si no es contrario a él."},
+      {"inciso": 4, "modalidad": "definicion", "sujeto": "partes", "conducta": "regirse_por_codigo_del_trabajo",
+       "condiciones": ["trabajador_notaria_archivo_conservador"], "excepciones": [], "remite_a": [],
+       "resumen": "Los trabajadores de notarías, archivos y conservadores se rigen por el Código."}
+    ]
+  },
+  {
+    "articulo": "2",
+    "clase": "deontico",
+    "normas": [
+      {"inciso": 1, "modalidad": "derecho", "sujeto": "trabajador", "conducta": "contratar_libremente",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "Reconoce la función social del trabajo y la libertad de contratar en labores lícitas."},
+      {"inciso": 2, "modalidad": "prohibicion", "sujeto": "empleador", "conducta": "ejercer_acoso_sexual",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "Las relaciones laborales deben estar libres de violencia; el acoso sexual es contrario a ello."},
+      {"inciso": 2, "modalidad": "prohibicion", "sujeto": "empleador", "conducta": "ejercer_acoso_laboral",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "El acoso laboral, del empleador o de trabajadores, es contrario a la dignidad."},
+      {"inciso": 2, "modalidad": "obligacion", "sujeto": "empleador", "conducta": "prevenir_violencia_de_terceros",
+       "condiciones": [], "excepciones": [], "remite_a": ["211-a"],
+       "resumen": "La violencia de terceros ajenos a la relación laboral también es contraria a la dignidad."},
+      {"inciso": 4, "modalidad": "prohibicion", "sujeto": "empleador", "conducta": "discriminar_trabajador",
+       "condiciones": [], "excepciones": ["distincion_basada_en_calificacion_exigida"], "remite_a": [],
+       "resumen": "Prohíbe los actos de discriminación por los motivos que enumera el artículo."},
+      {"inciso": 6, "modalidad": "prohibicion", "sujeto": "empleador", "conducta": "condicionar_contratacion_a_ausencia_de_deudas",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "No se puede condicionar la contratación a la ausencia de obligaciones económicas, salvo excepciones legales."},
+      {"inciso": 8, "modalidad": "obligacion", "sujeto": "estado", "conducta": "velar_cumplimiento_normas_laborales",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "Corresponde al Estado amparar al trabajador y velar por el cumplimiento de las normas laborales."}
+    ]
+  },
+  {
+    "articulo": "3",
+    "clase": "definicion",
+    "normas": [
+      {"inciso": 1, "modalidad": "definicion", "sujeto": "empleador", "conducta": "definir_empleador",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "Define empleador, trabajador y trabajador independiente."},
+      {"inciso": 3, "modalidad": "definicion", "sujeto": "empleador", "conducta": "definir_empresa",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "Define empresa como organización de medios bajo la dirección de un empleador."},
+      {"inciso": 4, "modalidad": "presuncion", "sujeto": "empleador", "conducta": "considerar_unico_empleador",
+       "condiciones": ["direccion_laboral_comun"], "excepciones": [], "remite_a": ["507"],
+       "resumen": "Varias empresas con dirección laboral común se consideran un solo empleador."}
+    ]
+  },
+  {
+    "articulo": "4",
+    "clase": "deontico",
+    "normas": [
+      {"inciso": 1, "modalidad": "presuncion", "sujeto": "empleador", "conducta": "ser_representado_por_gerente",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "Se presume de derecho que gerentes y administradores representan al empleador."},
+      {"inciso": 2, "modalidad": "obligacion", "sujeto": "empleador", "conducta": "mantener_derechos_tras_cambio_de_dominio",
+       "condiciones": ["cambio_de_dominio_de_empresa"], "excepciones": [], "remite_a": [],
+       "resumen": "Los cambios de dueño no alteran los derechos de los trabajadores, que continúan con el nuevo empleador."},
+      {"inciso": 3, "modalidad": "obligacion", "sujeto": "empleador", "conducta": "mantener_derechos_tras_cambio_de_dominio",
+       "condiciones": ["cambio_titular_notaria"], "excepciones": [], "remite_a": ["1"],
+       "resumen": "Lo mismo rige al cambiar el titular de una notaría, archivo o conservador."}
+    ]
+  },
+  {
+    "articulo": "5",
+    "clase": "deontico",
+    "normas": [
+      {"inciso": 1, "modalidad": "prohibicion", "sujeto": "empleador", "conducta": "afectar_garantias_constitucionales",
+       "condiciones": [], "excepciones": [], "remite_a": ["constitucion:19"],
+       "resumen": "Las facultades del empleador están limitadas por las garantías constitucionales del trabajador."},
+      {"inciso": 2, "modalidad": "nulidad", "sujeto": "trabajador", "conducta": "renunciar_derechos_laborales",
+       "condiciones": ["contrato_vigente"], "excepciones": [], "remite_a": [],
+       "resumen": "Los derechos laborales son irrenunciables mientras subsista el contrato."},
+      {"inciso": 3, "modalidad": "permiso", "sujeto": "partes", "conducta": "modificar_contrato",
+       "condiciones": ["mutuo_consentimiento", "materia_de_libre_convencion"], "excepciones": [], "remite_a": [],
+       "resumen": "Contratos e instrumentos colectivos pueden modificarse de mutuo acuerdo en materias disponibles."}
+    ]
+  },
+  {
+    "articulo": "6",
+    "clase": "definicion",
+    "normas": [
+      {"inciso": 1, "modalidad": "definicion", "sujeto": "partes", "conducta": "definir_contrato_individual_y_colectivo",
+       "condiciones": [], "excepciones": [], "remite_a": [],
+       "resumen": "El contrato de trabajo puede ser individual o colectivo, y define cada uno."}
+    ]
+  }
+]

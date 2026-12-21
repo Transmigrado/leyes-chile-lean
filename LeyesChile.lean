@@ -3,3 +3,5 @@ import LeyesChile.Nucleo.Vigencia
 import LeyesChile.Trabajo.Feriado
 import LeyesChile.Trabajo.PlazoFijo
 import LeyesChile.Trabajo.Despido
+import LeyesChile.Nucleo.Deontico
+import LeyesChile.Estructura.CodigoTrabajo

@@ -46,8 +46,10 @@ def main() -> int:
     lineas = [
         "# Cobertura",
         "",
-        "Artículos con al menos una regla formalizada (anotación `@fuente` en el",
-        "código Lean) sobre los artículos vigentes importados desde la BCN.",
+        "- **Nivel 1:** el artículo tiene lectura estructural (sujetos, modalidades,",
+        "  condiciones, remisiones) en `fuentes/<norma>/estructura/`. Ver `docs/estructura.md`.",
+        "- **Nivel 2:** el artículo tiene semántica computable y teoremas en Lean",
+        "  (anotación `@fuente`).",
         "Generado por `scripts/cobertura.py`; no editar a mano.",
         "",
     ]
@@ -66,21 +68,28 @@ def main() -> int:
         vigentes = [a for a in arts if a.get("vigente", True)]
         ids = {a["id"] for a in vigentes}
         cubiertos = ids & set(anotados)
+        nivel1 = set()
+        for f in (RAIZ / "fuentes" / nid / "estructura").glob("*.json"):
+            nivel1 |= {a["articulo"] for a in json.loads(f.read_text(encoding="utf-8"))}
+        nivel1 &= ids
         total = len(ids)
+        p1 = len(nivel1) / total if total else 0.0
         p = len(cubiertos) / total if total else 0.0
-        lineas.append(f"**{len(cubiertos)} de {total} artículos ({p:.1%})** `{barra(p)}`")
+        lineas.append(f"- **Nivel 1, lectura estructural:** {len(nivel1)} de {total} ({p1:.1%}) `{barra(p1)}`")
+        lineas.append(f"- **Nivel 2, semántica con teoremas:** {len(cubiertos)} de {total} ({p:.1%}) `{barra(p)}`")
         lineas.append("")
 
         por_libro: "OrderedDict[str, list[str]]" = OrderedDict()
         for a in vigentes:
             libro = a["ubicacion"][0] if a["ubicacion"] else "(sin ubicación)"
             por_libro.setdefault(libro, []).append(a["id"])
-        lineas.append("| Parte | Cubiertos | Total | Avance |")
-        lineas.append("|---|---:|---:|---|")
+        lineas.append("| Parte | Total | Nivel 1 | Nivel 2 |")
+        lineas.append("|---|---:|---|---|")
         for libro, lista in por_libro.items():
-            c = len(set(lista) & cubiertos)
             t = len(set(lista))
-            lineas.append(f"| {libro} | {c} | {t} | `{barra(c / t if t else 0, 10)}` |")
+            c1 = len(set(lista) & nivel1)
+            c = len(set(lista) & cubiertos)
+            lineas.append(f"| {libro} | {t} | {c1} `{barra(c1 / t if t else 0, 10)}` | {c} `{barra(c / t if t else 0, 10)}` |")
         lineas.append("")
 
         desconocidos = sorted(set(anotados) - ids)

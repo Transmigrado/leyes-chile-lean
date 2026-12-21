@@ -1,22 +1,25 @@
 # Cobertura
 
-Artículos con al menos una regla formalizada (anotación `@fuente` en el
-código Lean) sobre los artículos vigentes importados desde la BCN.
+- **Nivel 1:** el artículo tiene lectura estructural (sujetos, modalidades,
+  condiciones, remisiones) en `fuentes/<norma>/estructura/`. Ver `docs/estructura.md`.
+- **Nivel 2:** el artículo tiene semántica computable y teoremas en Lean
+  (anotación `@fuente`).
 Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Código del Trabajo (DFL 1, 2002)
 
-**9 de 732 artículos (1.2%)** `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 1, lectura estructural:** 6 de 732 (0.8%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 9 de 732 (1.2%) `░░░░░░░░░░░░░░░░░░░░`
 
-| Parte | Cubiertos | Total | Avance |
-|---|---:|---:|---|
-| Título: TITULO PRELIMINAR | 0 | 6 | `░░░░░░░░░░` |
-| Libro: LIBRO I | 8 | 342 | `░░░░░░░░░░` |
-| Libro: LIBRO II | 0 | 44 | `░░░░░░░░░░` |
-| Libro: LIBRO III | 0 | 92 | `░░░░░░░░░░` |
-| Libro: LIBRO IV | 0 | 109 | `░░░░░░░░░░` |
-| Libro: LIBRO V | 0 | 116 | `░░░░░░░░░░` |
-| Artículos transitorios | 1 | 23 | `░░░░░░░░░░` |
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 0 `░░░░░░░░░░` | 8 `░░░░░░░░░░` |
+| Libro: LIBRO II | 44 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO III | 92 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO IV | 109 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO V | 116 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Artículos transitorios | 23 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
