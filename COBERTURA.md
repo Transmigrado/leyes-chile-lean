@@ -9,12 +9,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 16 de 717 (2.2%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 21 de 717 (2.9%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 15 `░░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 20 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 0 `░░░░░░░░░░` |
@@ -30,6 +30,11 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **30**: LeyesChile/Trabajo/Jornada.lean
 - **31**: LeyesChile/Trabajo/Jornada.lean
 - **32**: LeyesChile/Trabajo/Jornada.lean
+- **44**: LeyesChile/Trabajo/Remuneraciones.lean
+- **47**: LeyesChile/Trabajo/Remuneraciones.lean
+- **50**: LeyesChile/Trabajo/Remuneraciones.lean
+- **57**: LeyesChile/Trabajo/Remuneraciones.lean
+- **58**: LeyesChile/Trabajo/Remuneraciones.lean
 - **67**: LeyesChile/Trabajo/Feriado.lean
 - **68**: LeyesChile/Trabajo/Feriado.lean
 - **159**: LeyesChile/Trabajo/PlazoFijo.lean
