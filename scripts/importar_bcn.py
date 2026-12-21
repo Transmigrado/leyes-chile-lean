@@ -43,7 +43,7 @@ SUFIJOS = (
 )
 RE_ARTICULO = re.compile(
     r"^\s*art(?:[ií]culo|\.)\s*([0-9]+)\s*(?:\.?\s*[°ºo](?![a-zñ])\.?)?"   # número y ordinal (1.o, 7°)
-    r"(?:\s*-\s*([a-zñ]{1,2})(?![a-zñ]))?"                                  # letra: 145-A, 183-AC
+    r"(?:-([a-zñ]{1,2})(?![a-zñ]))?"                                  # letra: 145-A, 183-AC
     r"\s*((?:" + SUFIJOS + r")(?:\s+[a-zñ](?![a-zñ]))?(?:\s+(?:" + SUFIJOS + r"))?)?",  # bis, quáter G, quáter O bis
     re.IGNORECASE,
 )

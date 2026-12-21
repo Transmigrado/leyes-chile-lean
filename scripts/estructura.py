@@ -71,6 +71,9 @@ def parte_de(a: dict) -> str | None:
 
 
 def limpiar(texto: str) -> str:
+    # Imágenes incrustadas (tablas publicadas como JPEG en base64).
+    texto = re.sub(r"\S*\.(?:jpe?g|png|gif)image/\w+\d*/9j/[A-Za-z0-9+/=\s]{200,}", " [imagen omitida] ", texto)
+    texto = re.sub(r"[A-Za-z0-9+/=]{120,}(?:\s+[A-Za-z0-9+/=]{60,})*", " [imagen omitida] ", texto)
     lineas = []
     for ln in texto.splitlines():
         if re.match(r"^\s{40,}\S", ln):  # línea que sólo tiene una nota al margen
