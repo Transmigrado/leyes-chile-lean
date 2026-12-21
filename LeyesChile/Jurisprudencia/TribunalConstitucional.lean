@@ -153,7 +153,10 @@ theorem mayoria_y_disidencia_coinciden_en_hechos (rem : Nat) (h : 0 < rem) :
   · simp [sancion162, remuneracionesPeriodo]
   · intro d₁ d₂ hd
     simp only [sancion162, remuneracionesPeriodo]
-    exact Nat.div_le_div_right (Nat.mul_le_mul_left rem hd)
+    have hm := Nat.mul_le_mul_left rem hd
+    generalize rem * d₁ = a at *
+    generalize rem * d₂ = b at *
+    omega
   · intro cota
     refine ⟨30 * (cota + 1), ?_⟩
     simp only [sancion162, remuneracionesPeriodo]
