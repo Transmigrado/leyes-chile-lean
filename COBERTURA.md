@@ -42,12 +42,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 50 de 717 (7.0%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 51 de 717 (7.1%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 35 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 36 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
@@ -79,12 +79,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **68**: LeyesChile/Trabajo/Feriado.lean
 - **159**: LeyesChile/Trabajo/ObraFaena.lean, LeyesChile/Trabajo/PlazoFijo.lean
 - **160**: LeyesChile/Trabajo/Terminacion.lean
-- **161**: LeyesChile/Trabajo/Despido.lean
+- **161**: LeyesChile/Cruces/LicenciaDespido.lean, LeyesChile/Trabajo/Despido.lean
 - **162**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean, LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/NulidadDespido.lean
 - **163**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **168**: LeyesChile/Trabajo/Caducidad.lean, LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
-- **174**: LeyesChile/Trabajo/Terminacion.lean
+- **174**: LeyesChile/Cruces/LicenciaDespido.lean, LeyesChile/Trabajo/Terminacion.lean
 - **177**: LeyesChile/Trabajo/Terminacion.lean
 - **195**: LeyesChile/Trabajo/Maternidad.lean
 - **196**: LeyesChile/Trabajo/Maternidad.lean
@@ -101,6 +101,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **10-bis**: LeyesChile/Trabajo/ObraFaena.lean
 - **25-bis**: LeyesChile/Cruces/JornadasEspeciales.lean
 - **38-bis**: LeyesChile/Trabajo/Descansos.lean
+- **161-bis**: LeyesChile/Cruces/LicenciaDespido.lean
 - **197-bis**: LeyesChile/Trabajo/Maternidad.lean
 - **152-quater-j**: LeyesChile/Trabajo/HorasExtra.lean
 - **152-quater-y**: LeyesChile/Cruces/JornadasEspeciales.lean
