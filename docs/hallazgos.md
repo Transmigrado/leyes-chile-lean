@@ -328,3 +328,20 @@ probaron en Lean cuatro hallazgos:
 - **Asimetría:** el silencio de la Inspección sobre un informe interno valida sus
   conclusiones, pero el art. 211-C no fija consecuencia alguna si la propia
   Inspección excede los treinta días en una investigación que conduce ella.
+
+## Sindicatos (`Trabajo/Sindicatos.lean`)
+
+- **Art. 227: quórum imposible por remisión en cadena.** En empresas de 50 o
+  menos trabajadores sin sindicato, el inc. 3 remite al inc. 2, que exige
+  completar en un año "el quórum exigido en el inciso anterior" (25
+  trabajadores y el 10 %). Leído al pie de la letra, en empresas de menos de 25
+  trabajadores el sindicato caduca siempre (`literal_extingue_menores_de_25`).
+  Con la lectura armónica (el quórum propio del inc. 3) sobrevive: una empresa
+  de 20 trabajadores con 15 afiliados caduca en una lectura y no en la otra.
+- **Quórum desproporcionado en empresas pequeñas:** con 10 trabajadores hacen
+  falta 8 afiliados (80 %), porque el mínimo absoluto de 8 domina al 50 %.
+  Ninguna empresa de menos de 8 trabajadores puede tener sindicato de empresa
+  (`sin_sindicato_bajo_8`).
+- **Salto en el umbral de 250 (arts. 235 y 249):** al pasar de 249 a 250
+  afiliados, las horas sindicales mínimas del directorio con fuero suben de 18
+  a 40 semanales (de 3×6 a 5×8).
