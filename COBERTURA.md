@@ -188,15 +188,22 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2025-08-28
 - **Nivel 1, lectura estructural:** 0 de 2515 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 2515 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 2 de 2515 (0.1%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | (sin ubicación) | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Doble Articulado: del Artículo 2 | 2416 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 2 | 2416 | 0 `░░░░░░░░░░` | 2 `░░░░░░░░░░` |
 | Doble Articulado: del Artículo 3 (LEY SOBRE REGISTRO CIVIL) | 50 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Doble Articulado: del Artículo 4 (LEY QUE AUTORIZA CAMBIO DE NOMBRES Y APELLIDOS) | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Doble Articulado: del Artículo 6 (LEY DE MENORES) | 31 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Artículos transitorios | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Doble Articulado: del Artículo 7 (LEY SOBRE ABANDONO DE FAMILIA Y PAGO DE PENSIONES ALIMENTICIAS) | 50 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Doble Articulado: del Artículo 8 (LEY DE IMPUESTO A LAS HERENCIAS, ASIGNACIONES Y DONACIONES) | 69 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **988**: LeyesChile/CodigoCivil/Sucesion.lean
+- **1184**: LeyesChile/CodigoCivil/Sucesion.lean
+
+</details>
