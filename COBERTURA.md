@@ -9,7 +9,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Constitución Política de la República (DTO 100, 2005)
 
 - **Nivel 1, lectura estructural:** 0 de 168 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 1 de 168 (0.6%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 3 de 168 (1.8%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
@@ -20,7 +20,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 | Capítulo: Capítulo V | 31 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo VI | 7 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo VII | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Capítulo: Capítulo VIII                                                  LEY N° 20.050 Art. | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo VIII                                                  LEY N° 20.050 Art. | 3 | 0 `░░░░░░░░░░` | 2 `███████░░░` |
 | Capítulo: Capítulo IX | 4 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo X | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo XI | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
@@ -32,13 +32,15 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 <details><summary>Artículos cubiertos</summary>
 
 - **19**: LeyesChile/Cruces/Constitucion.lean, LeyesChile/Cruces/Nacionalidad.lean
+- **92**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
+- **93**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
 
 </details>
 
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 46 de 717 (6.4%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 47 de 717 (6.6%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
@@ -47,7 +49,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
-| Libro: LIBRO V | 116 | 116 `██████████` | 2 `░░░░░░░░░░` |
+| Libro: LIBRO V | 116 | 116 `██████████` | 3 `░░░░░░░░░░` |
 | Artículos transitorios | 23 | 23 `██████████` | 2 `█░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
@@ -75,7 +77,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **159**: LeyesChile/Trabajo/ObraFaena.lean, LeyesChile/Trabajo/PlazoFijo.lean
 - **160**: LeyesChile/Trabajo/Terminacion.lean
 - **161**: LeyesChile/Trabajo/Despido.lean
-- **162**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/NulidadDespido.lean
+- **162**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean, LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/NulidadDespido.lean
 - **163**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **168**: LeyesChile/Trabajo/Caducidad.lean, LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
@@ -89,6 +91,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **249**: LeyesChile/Trabajo/Sindicatos.lean
 - **312**: LeyesChile/Trabajo/Caducidad.lean
 - **435**: LeyesChile/Trabajo/Caducidad.lean
+- **472**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
 - **511**: LeyesChile/Trabajo/Caducidad.lean
 - **211-c**: LeyesChile/Trabajo/LeyKarin.lean
 - **211-e**: LeyesChile/Trabajo/LeyKarin.lean
