@@ -27,7 +27,7 @@ cobertura actualizada.
       ciclos, remisiones a artículos derogados o inexistentes.
 - [ ] **0.8 Pipeline asistido por IA.** Plantilla de prompt artículo → Lean, CI
       verifica, una persona marca la formalización como `validada`.
-- [ ] **0.9 Guía de estilo.** Cómo modelar hechos, conceptos abiertos,
+- [x] **0.9 Guía de estilo.** (`docs/guia-de-estilo.md`) Cómo modelar hechos, conceptos abiertos,
       excepciones y ambigüedades (`docs/metodologia.md`).
 
 - [x] **Lectura estructural (nivel 1) de los 717 artículos vigentes** del Código del Trabajo
@@ -104,7 +104,7 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [x] Código Civil: capacidad, plazos, sucesión (mitad legitimaria, cuarta de
       mejoras, cuarta de libre disposición)
 
-- [ ] **Validador de documentos.** Extraer hechos y conclusión de un documento
+- [x] **Validador de documentos.** (finiquitos hechos) Extraer hechos y conclusión de un documento
       legal y probar que la conclusión es la que exige el modelo: finiquitos y
       cartas de despido primero; luego liquidaciones de sueldo, sentencias
       laborales, contratos de trabajo y contratos colectivos
