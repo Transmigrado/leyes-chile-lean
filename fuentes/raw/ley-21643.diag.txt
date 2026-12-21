@@ -1,10 +1,7 @@
 norma ley-21643 (idNorma 1200096, idLey 21643)
 https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1200096 -> error <HTTPError 401: 'Unauthorized'>
 https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=1200096 -> error <HTTPError 401: 'Unauthorized'>
-https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=1200096 -> error <HTTPError 401: 'Unauthorized'>
-https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=21643 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=21643 -> error <HTTPError 401: 'Unauthorized'>
-https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=21643 -> 43283 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=1200096 -> 43283 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
 raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '1200096', 'esTratado': 'no tratado', 'fechaVersion': '2025-01-03', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
 hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
 tipos de parte: {'Artículo': 8, 'Título': 1}

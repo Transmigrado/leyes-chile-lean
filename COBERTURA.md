@@ -42,12 +42,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 47 de 717 (6.6%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 50 de 717 (7.0%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 32 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 35 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
@@ -59,7 +59,8 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **14**: LeyesChile/Trabajo/Jornada.lean
 - **19**: LeyesChile/Cruces/Nacionalidad.lean
 - **20**: LeyesChile/Cruces/Nacionalidad.lean
-- **22**: LeyesChile/Trabajo/Jornada.lean
+- **22**: LeyesChile/Cruces/JornadasEspeciales.lean, LeyesChile/Trabajo/Jornada.lean
+- **25**: LeyesChile/Cruces/JornadasEspeciales.lean
 - **28**: LeyesChile/Trabajo/Jornada.lean
 - **29**: LeyesChile/Trabajo/Jornada.lean
 - **30**: LeyesChile/Trabajo/Jornada.lean
@@ -98,9 +99,11 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **211-c**: LeyesChile/Trabajo/LeyKarin.lean
 - **211-e**: LeyesChile/Trabajo/LeyKarin.lean
 - **10-bis**: LeyesChile/Trabajo/ObraFaena.lean
+- **25-bis**: LeyesChile/Cruces/JornadasEspeciales.lean
 - **38-bis**: LeyesChile/Trabajo/Descansos.lean
 - **197-bis**: LeyesChile/Trabajo/Maternidad.lean
 - **152-quater-j**: LeyesChile/Trabajo/HorasExtra.lean
+- **152-quater-y**: LeyesChile/Cruces/JornadasEspeciales.lean
 - **t7**: LeyesChile/Trabajo/Despido.lean
 - **t23**: LeyesChile/Trabajo/ObraFaena.lean
 
