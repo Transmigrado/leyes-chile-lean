@@ -300,3 +300,18 @@ probaron en Lean cuatro hallazgos:
 - **Art. 168:** el plazo queda siempre entre 60 y 90 días hábiles, y una
   suspensión por reclamo de más de 30 días hábiles ya no aprovecha al trabajador
   (`suspension_util_hasta_30`).
+
+## Cruce: seguro de cesantía e indemnización (`Cruces/SeguroCesantia.lean`)
+
+- **Ley 19.728 art. 13 — ambigüedad resuelta por la Corte Suprema (probada).**
+  El texto ordena imputar el aporte del empleador a la cuenta individual "si el
+  contrato terminare por las causales del art. 161", sin distinguir si el
+  despido fue procedente. La Corte Suprema unificó jurisprudencia: si se declara
+  injustificado, no procede la imputación. Las dos lecturas coinciden cuando el
+  despido es procedente y difieren exactamente cuando es declarado injustificado
+  (`lecturas_difieren_si_injustificado`). En el caso de ejemplo ($2.000.000,
+  15 años y 8 meses, $3.000.000 de aportes del empleador), el trabajador recibe
+  $30.600.000 con la lectura literal y $33.600.000 con la de la Corte.
+- **Fuente:** la tabla de porcentajes de las prestaciones (arts. 15 y 25 de la
+  Ley 19.728) está publicada en la BCN como **imagen**, no como texto; no puede
+  leerse automáticamente.
