@@ -220,3 +220,59 @@ probaron en Lean cuatro hallazgos:
 - **Divisor de las plataformas digitales (art. 152 quáter Y inc. 4):** hoy es
   174 horas mensuales (176 → 174 → 172), no el 172 del texto consolidado.
   Corrige un hallazgo anterior que comparaba con 172.
+
+## Remuneraciones, embargo y descuentos (`Trabajo/Remuneraciones.lean`)
+
+- **Art. 58 inc. 4 (tope del 45 %) — probado en Lean.** El texto dice
+  "cualquiera sea el fundamento de las deducciones". Leído literalmente incluye
+  los descuentos obligatorios del inc. 1, y entonces, si estos superan el 45 %
+  (por ejemplo, con un crédito social de Caja de Compensación, que la DT califica
+  de obligatorio), **ninguna liquidación puede cumplir a la vez el inc. 1 y el
+  inc. 4** (`literal_imposible`). La Dirección del Trabajo resolvió la antinomia
+  leyendo el tope sólo sobre los descuentos facultativos de los incs. 2 y 3
+  (Ord. 262/4, 2012); con esa lectura siempre existe una liquidación válida
+  (`dt_siempre_posible`). Si además los únicos descuentos del inc. 2 son mutuos
+  del empleador, el 45 % es redundante: 30 % + 15 % (`tope45_redundante`).
+- **Art. 57 (embargo) — probado en Lean.** La regla "especial" para pensiones
+  alimenticias permite embargar hasta el 50 %, pero la regla general permite
+  embargar todo lo que exceda de 56 UF. Sobre 112 UF la general permite embargar
+  más que la especial (`general_supera_especial`). El texto ("Con todo") no dice
+  si el acreedor de alimentos puede usar la más favorable: ambas lecturas
+  coinciden hasta 112 UF y difieren siempre por encima.
+- **Art. 50 (gratificación):** el tope de 4,75 ingresos mínimos se alcanza con
+  19 ingresos mínimos anuales; desde ahí la gratificación ya no crece
+  (`gratificacion_satura`).
+
+## Protección a la maternidad (`Trabajo/Maternidad.lean`)
+
+- **Art. 196 incs. 4 a 6 — probado.** Por la regla de "mayor extensión", en un
+  parto prematuro el aumento por parto múltiple (7 días por niño desde el
+  segundo) no suma nada hasta los siete niños: gemelos o trillizos prematuros
+  reciben las mismas 18 semanas que un solo niño (`prematuro_absorbe_multiples`).
+- **Art. 201 inciso final — probado.** El fuero de la madre (un año desde el fin
+  del postnatal) siempre dura más que el postnatal parental, así que el inciso
+  sobre el término del fuero durante el descanso o permiso nunca se aplica a la
+  madre biológica; sólo tiene casos en la adopción u otros supuestos especiales
+  (`fuero_madre_supera_parental`).
+- **Art. 201 inc. 2 — probado.** El tope de tres meses del fuero del padre sólo
+  opera si toma más de 45 días de postnatal parental, lo que únicamente es
+  posible en la modalidad de media jornada (`tope_padre_solo_media_jornada`).
+
+## Nulidad del despido (`Trabajo/NulidadDespido.lean`)
+
+- **Art. 162 inc. 7 — la excepción es vacía en su lectura literal (probado).**
+  No se deben las remuneraciones del período si lo adeudado por imposiciones
+  morosas "no excede de la cantidad menor entre el 10 % del total de la deuda
+  previsional o 2 UTM". Si lo adeudado y "la deuda previsional" son la misma
+  cantidad, la condición sólo se cumple con deuda cero (`excepcion_literal_vacia`),
+  caso en que el despido ya era válido (`excepcion_literal_sin_casos`). La regla
+  sólo tiene sentido si "total de la deuda previsional" es otra base, que el
+  texto no define. *Por contrastar con jurisprudencia.*
+- La remisión del inc. 10 al "inciso séptimo" es correcta.
+
+## Leyes con vigencia condicionada
+
+- La **Ley 21.271** (trabajo adolescente) entra en vigencia el primer día del
+  mes siguiente a la publicación de su reglamento: la fecha de vigencia no está
+  en la ley, y el texto consolidado del Código la muestra modificada desde la
+  publicación (06-10-2020).
