@@ -81,6 +81,12 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [ ] Quórums de aprobación de leyes y de reformas constitucionales, modelados
       por fecha (verificados en la fuente, porque cambiaron en reformas recientes)
 
+- [ ] Sentencias del Tribunal Constitucional (después del art. 19 n.º 16):
+      cumplimiento de plazos y quórums del procedimiento, conexión con las
+      lecturas ya formalizadas, coherencia entre sentencias y validez lógica
+      del razonamiento declarado. Empezar por sentencias sobre artículos ya
+      formalizados del Código del Trabajo
+
 ## Fase 4 — Cruce entre leyes (donde están las contradicciones reales)
 
 - [ ] **Seguro de cesantía (Ley 19.728):** imputación del aporte del empleador a la
