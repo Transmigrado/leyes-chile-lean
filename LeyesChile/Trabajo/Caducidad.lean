@@ -54,6 +54,9 @@ def vencimiento168 (c : Calendario) (fer : List Nat) (separacion : Nat)
 
 /-! ## Ejemplo: despido el lunes 21-12-2026 -/
 
+-- Sumar 60 a 90 días hábiles uno a uno requiere más profundidad de evaluación.
+set_option maxRecDepth 100000
+
 /-- Feriados del período: 25-12-2026, 1-1-2027 y Viernes y Sábado Santo de 2027. -/
 def feriadosEjemplo : List Nat :=
   [Fecha.dia0 ⟨2026, 12, 25⟩, Fecha.dia0 ⟨2027, 1, 1⟩,
