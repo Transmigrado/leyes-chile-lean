@@ -9,13 +9,13 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 30 de 717 (4.2%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 32 de 717 (4.5%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO I | 342 | 342 `██████████` | 21 `█░░░░░░░░░` |
-| Libro: LIBRO II | 44 | 44 `██████████` | 4 `█░░░░░░░░░` |
+| Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
 | Libro: LIBRO V | 116 | 116 `██████████` | 2 `░░░░░░░░░░` |
@@ -49,6 +49,8 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **312**: LeyesChile/Trabajo/Caducidad.lean
 - **435**: LeyesChile/Trabajo/Caducidad.lean
 - **511**: LeyesChile/Trabajo/Caducidad.lean
+- **211-c**: LeyesChile/Trabajo/LeyKarin.lean
+- **211-e**: LeyesChile/Trabajo/LeyKarin.lean
 - **10-bis**: LeyesChile/Trabajo/ObraFaena.lean
 - **197-bis**: LeyesChile/Trabajo/Maternidad.lean
 - **t7**: LeyesChile/Trabajo/Despido.lean
