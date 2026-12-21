@@ -276,3 +276,27 @@ probaron en Lean cuatro hallazgos:
   mes siguiente a la publicación de su reglamento: la fecha de vigencia no está
   en la ley, y el texto consolidado del Código la muestra modificada desde la
   publicación (06-10-2020).
+
+## Obra o faena (`Trabajo/ObraFaena.lean`)
+
+- **Art. 23 transitorio — ambigüedad temporal (probada).** La gradualidad de la
+  indemnización (1; 1,5; 2 y 2,5 días por mes) se cuenta desde "la vigencia de
+  dicha norma", pero no está claro si es desde la publicación de la Ley 21.122
+  (28-11-2018) o desde el 1-1-2019. Las dos lecturas dan tasas distintas en
+  meses de 2020 y 2021 (por ejemplo, junio de 2020: 1,5 o 1 día; diciembre de
+  2021: 2,5 o 2 días) y coinciden desde enero de 2022 (`tasa_desde_2022`), cuando
+  el transitorio queda agotado.
+- **Art. 67 inc. 2 (brecha cerrada):** el derecho a feriado por contratos de obra
+  sucesivos que suman más de un año quedó modelado (`feriadoPorObrasSucesivas`).
+
+## Plazos y caducidad (`Nucleo/Plazos.lean`, `Trabajo/Caducidad.lean`)
+
+- **Tres nociones de "día hábil" en el mismo Código (probado con un caso).** El
+  art. 168 se computa de lunes a sábado (criterio de la Dirección del Trabajo y
+  la jurisprudencia); el art. 511 remite a la Ley 19.880 (lunes a viernes); el
+  art. 312 trata el sábado como inhábil al prorrogar vencimientos. Con un despido
+  el 21-12-2026, los 60 días hábiles vencen el 3-3-2027 con el primer calendario
+  y el 17-3-2027 con el segundo (`vencimientos_difieren`).
+- **Art. 168:** el plazo queda siempre entre 60 y 90 días hábiles, y una
+  suspensión por reclamo de más de 30 días hábiles ya no aprovecha al trabajador
+  (`suspension_util_hasta_30`).
