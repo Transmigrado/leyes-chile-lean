@@ -177,3 +177,23 @@ desafuero judicial del art. 174.
 - **Arts. 305 y 364:** el 305 impide negociar a gerentes y, en micro y pequeña
   empresa, al personal de confianza; el 364 permite negociar a los afiliados a
   un sindicato interempresa. No se dice expresamente cómo se combinan.
+
+## Jornada y Ley 21.561 (nivel 2, `Trabajo/Jornada.lean`)
+
+- **El texto consolidado del art. 22 no es la regla vigente (probado en Lean).**
+  La versión de la BCN del art. 22 dice "cuarenta horas semanales", pero el
+  art. 1° transitorio de la Ley 21.561 fija 44 horas desde el 26-04-2024, 42
+  desde el 26-04-2026 y 40 sólo desde el 26-04-2028. El teorema
+  `texto_consolidado_rige_desde_2028` prueba que el texto y la regla coinciden
+  únicamente desde esa fecha. Una lectura del Código sin las disposiciones
+  transitorias de otras leyes da hoy un máximo incorrecto. Esto obliga a que el
+  importador incorpore las normas transitorias que modifican el Código.
+- **Arts. 14 y 29 (probado en Lean):** `lecturas_art29_difieren` demuestra que
+  las dos lecturas posibles dan resultados distintos exactamente cuando hay un
+  adolescente y una emergencia, y coinciden en todos los demás casos. La
+  ambigüedad está acotada a ese único supuesto.
+- **Hora extraordinaria (art. 32 con la Ley 21.561):** como la reducción de
+  jornada no puede rebajar remuneraciones, a igual sueldo una jornada menor
+  nunca abarata la hora extra (`reduccion_no_abarata_hora_extra`). Con un sueldo
+  de $1.000.000 pasa de $7.954 (44 h) a $8.333 (42 h), según la fórmula
+  administrativa de la Dirección del Trabajo.
