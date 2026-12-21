@@ -236,7 +236,7 @@ def a_199_bis : List Norma := [
     condiciones := [], excepciones := [], remiteA := ["32"] },
   { articulo := "199-bis", inciso := 6, modalidad := .permiso, sujeto := "partes", conducta := "convenir_compensacion_tiempo_no_trabajado",
     condiciones := [], excepciones := [], remiteA := ["375", "376"] },
-  { articulo := "199-bis", inciso := 7, modalidad := .permiso, sujeto := "empleador", conducta := "descontar_remuneracion_por_permiso",
+  { articulo := "199-bis", inciso := 7, modalidad := .permiso, sujeto := "empleador", conducta := "deducir_de_remuneracion",
     condiciones := ["no_es_posible_restituir_tiempo"], excepciones := [], remiteA := [] },
   { articulo := "199-bis", inciso := 8, modalidad := .derecho, sujeto := "trabajador", conducta := "gozar_permiso_cuidado_hijo_grave",
     condiciones := ["cuidador_menor_con_discapacidad"], excepciones := [], remiteA := ["ley-20422:6"] },

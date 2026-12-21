@@ -147,3 +147,33 @@ El detector de conflictos compara normas con el **mismo nombre de conducta**.
 Seis lecturas paralelas usaron vocabularios parcialmente distintos, así que hay
 conflictos que hoy no se detectan. El siguiente paso es normalizar las
 conductas (fusionar sinónimos) y volver a correr el análisis.
+
+## Normalización de conductas y solapamientos (segunda pasada)
+
+Tras unificar sinónimos (`vocabulario.json`) y añadir el tipo *solapamiento*,
+Lean verifica 239 conflictos candidatos: 0 antinomias, 11 de especialidad y
+228 solapamientos en 16 conductas. La mayoría sigue un patrón conocido: un
+permiso general limitado por prohibiciones protectoras. Por ejemplo, las 12
+causales del art. 160 se cruzan con el fuero (174), el fuero maternal (201) y
+la protección sindical (215, 289). El Código resuelve el fuero con el
+desafuero judicial del art. 174.
+
+### Preguntas abiertas que el detector hizo visibles
+
+- **Art. 14 d) vs. art. 29 (verificado en el texto):** ante fuerza mayor o
+  reparaciones impostergables "podrá excederse la jornada ordinaria" y el
+  exceso "se pagará como extraordinario" (art. 29). Para adolescentes, "en
+  ningún caso será procedente el trabajo en jornada extraordinaria" (art. 14).
+  El Código no dice si el art. 29 alcanza a los adolescentes. Lo razonable es
+  que prevalezca la protección del menor, pero no está escrito. Lo mismo vale
+  para la extensión prenavideña del comercio (art. 24) y la extensión para
+  terminar faenas portuarias (art. 137).
+- **Art. 58, inciso del 45 % (verificado en el texto):** "cualquiera sea el
+  fundamento de las deducciones… en ningún caso aquéllas podrán exceder, en
+  conjunto, del 45 %". El inciso 1 *obliga* a deducir impuestos y cotizaciones.
+  Queda abierto si el tope del 45 % incluye esas deducciones obligatorias.
+  Si las incluye, en remuneraciones altas el margen para descuentos voluntarios
+  podría ser mínimo. *Por verificar contra dictámenes de la Dirección del Trabajo.*
+- **Arts. 305 y 364:** el 305 impide negociar a gerentes y, en micro y pequeña
+  empresa, al personal de confianza; el 364 permite negociar a los afiliados a
+  un sindicato interempresa. No se dice expresamente cómo se combinan.

@@ -21,6 +21,13 @@ ARTICULOS = RAIZ / "fuentes" / NORMA / "articulos.json"
 DIR_EST = RAIZ / "fuentes" / NORMA / "estructura"
 DIR_LEAN = RAIZ / "LeyesChile" / "Estructura" / "CodigoTrabajo"
 INFORME = RAIZ / "docs" / "estructura-informe.md"
+VOCAB = RAIZ / "fuentes" / NORMA / "vocabulario.json"
+
+
+def vocabulario() -> dict:
+    if VOCAB.exists():
+        return json.loads(VOCAB.read_text(encoding="utf-8"))
+    return {"conductas": {}, "condiciones": {}, "excluyentes": []}
 
 PARTES = {
     "preliminar": ("Título: TITULO PRELIMINAR", "Preliminar"),
@@ -204,17 +211,23 @@ def incluidas(xs, ys):
     return all(x in ys for x in xs)
 
 
-def conflicto(a, b):
+def excluyen(excl, xs, ys):
+    return any((p in xs and q in ys) or (q in xs and p in ys) for p, q in excl)
+
+
+def conflicto(a, b, excl=()):
     if (a["sujeto"] == b["sujeto"] and a["conducta"] == b["conducta"]
             and (a["modalidad"], b["modalidad"]) in OPUESTAS
             and b["articulo"] not in a["excepciones"] and a["articulo"] not in b["excepciones"]
             and not any(e in b["condiciones"] for e in a["excepciones"])
-            and not any(e in a["condiciones"] for e in b["excepciones"])):
+            and not any(e in a["condiciones"] for e in b["excepciones"])
+            and not excluyen(excl, a["condiciones"], b["condiciones"])):
         ab, ba = incluidas(a["condiciones"], b["condiciones"]), incluidas(b["condiciones"], a["condiciones"])
         if ab and ba:
             return "antinomia"
         if ab or ba:
             return "especialidad"
+        return "solapamiento"
     return None
 
 
@@ -223,23 +236,29 @@ def es_interna(r: str) -> bool:
 
 
 def aplanar(est: dict[str, list[dict]]) -> list[dict]:
+    """Normas en orden canónico, con conductas y condiciones normalizadas."""
+    v = vocabulario()
+    cmap, kmap = v.get("conductas", {}), v.get("condiciones", {})
     ns = []
     for clave in PARTES:
         for a in est.get(clave, []):
             for n in a["normas"]:
                 ns.append({"articulo": a["articulo"], "inciso": n["inciso"], "modalidad": n["modalidad"],
-                           "sujeto": n["sujeto"], "conducta": n["conducta"],
-                           "condiciones": n["condiciones"], "excepciones": n["excepciones"],
+                           "sujeto": n["sujeto"], "conducta": cmap.get(n["conducta"], n["conducta"]),
+                           "conducta_original": n["conducta"],
+                           "condiciones": [kmap.get(c, c) for c in n["condiciones"]],
+                           "excepciones": [kmap.get(c, c) for c in n["excepciones"]],
                            "remiteA": n["remite_a"], "resumen": n.get("resumen", ""),
                            "cantidad": n.get("cantidad")})
     return ns
 
 
 def analizar(ns, ids_vig):
+    excl = [tuple(p) for p in vocabulario().get("excluyentes", [])]
     conf = []
     for i, a in enumerate(ns):
         for b in ns[i + 1:]:
-            t = conflicto(a, b)
+            t = conflicto(a, b, excl)
             if t:
                 conf.append((a, b, t))
     rotas = [(n, r) for n in ns for r in n["remiteA"] if es_interna(r) and r not in ids_vig]
@@ -265,6 +284,8 @@ def trozos(xs, k):
 
 
 def generar_parte(clave: str, arts: list[dict]) -> str:
+    v = vocabulario()
+    cmap, kmap = v.get("conductas", {}), v.get("condiciones", {})
     mod = PARTES[clave][1]
     out = [
         "-- Archivo generado por scripts/estructura.py a partir de",
@@ -286,9 +307,9 @@ def generar_parte(clave: str, arts: list[dict]) -> str:
                 "  { articulo := " + lean_str(aid)
                 + f", inciso := {n['inciso']}, modalidad := .{n['modalidad']}"
                 + ", sujeto := " + lean_str(n["sujeto"])
-                + ", conducta := " + lean_str(n["conducta"])
-                + ",\n    condiciones := " + lean_lista(n["condiciones"])
-                + ", excepciones := " + lean_lista(n["excepciones"])
+                + ", conducta := " + lean_str(cmap.get(n["conducta"], n["conducta"]))
+                + ",\n    condiciones := " + lean_lista([kmap.get(c, c) for c in n["condiciones"]])
+                + ", excepciones := " + lean_lista([kmap.get(c, c) for c in n["excepciones"]])
                 + ", remiteA := " + lean_lista(n["remite_a"]) + " }"
             )
         out.append(",\n".join(filas))
@@ -339,10 +360,20 @@ def generar_agregado(claves, ids_vig_orden, conf, rotas) -> str:
     out.append(f"    remisionesRotas normas vigentes = [{lit}] := by")
     out.append("  native_decide")
     out.append("")
-    out.append("/-- Conflictos deónticos candidatos (antinomias y casos de especialidad). -/")
-    out.append("theorem conflictos_candidatos :")
-    lit = ",\n      ".join(f"({lean_str(a['articulo'])}, {lean_str(b['articulo'])}, TipoConflicto.{t})" for a, b, t in conf)
-    out.append(f"    conflictos normas = [{lit}] := by")
+    excl = vocabulario().get("excluyentes", [])
+    out.append("/-- Pares de condiciones mutuamente excluyentes (fuentes/codigo-trabajo/vocabulario.json). -/")
+    out.append("def excluyentes : List (String × String) := ["
+               + ", ".join(f"({lean_str(p)}, {lean_str(q)})" for p, q in excl) + "]")
+    out.append("")
+    tro = trozos(conf, 40)
+    for k, tr in enumerate(tro):
+        lit = ",\n    ".join(f"({lean_str(a['articulo'])}, {lean_str(b['articulo'])}, TipoConflicto.{t})" for a, b, t in tr)
+        out.append(f"def esperados{k} : List (String × String × TipoConflicto) := [\n    {lit}]")
+    out.append("def esperados : List (String × String × TipoConflicto) := "
+               + (" ++ ".join(f"esperados{k}" for k in range(len(tro))) or "[]"))
+    out.append("")
+    out.append("/-- Conflictos deónticos candidatos: antinomias, especialidad y solapamientos. -/")
+    out.append("theorem conflictos_candidatos : conflictos excluyentes normas = esperados := by")
     out.append("  native_decide")
     out.append("")
     out.append(f"theorem total_normas : normas.length = {0} := by native_decide".format(0))
@@ -392,7 +423,8 @@ def escribir_informe(est, ns, conf, rotas):
          f"- Normas extraídas: **{len(ns)}**",
          f"- Conflictos deónticos candidatos: **{len(conf)}** "
          f"({sum(1 for *_, t in conf if t == 'antinomia')} antinomias, "
-         f"{sum(1 for *_, t in conf if t == 'especialidad')} resueltos por especialidad)",
+         f"{sum(1 for *_, t in conf if t == 'especialidad')} resueltos por especialidad, "
+         f"{sum(1 for *_, t in conf if t == 'solapamiento')} solapamientos)",
          f"- Remisiones a artículos inexistentes o derogados: **{len(rotas)}**", "",
          "## Clases de artículos", "", "| Clase | Artículos |", "|---|---:|"]
     L += [f"| {k} | {v} |" for k, v in clases.most_common()]
@@ -406,13 +438,28 @@ def escribir_informe(est, ns, conf, rotas):
           "condiciones. *Especialidad*: las condiciones de una incluyen las de la otra,",
           "de modo que la más específica debería prevalecer. Cada candidato requiere",
           "revisión jurídica.", ""]
-    if conf:
+    fuertes = [(a, b, t) for a, b, t in conf if t != "solapamiento"]
+    sol = [(a, b, t) for a, b, t in conf if t == "solapamiento"]
+    L += [f"### Antinomias y especialidad ({len(fuertes)})", ""]
+    if fuertes:
         L += ["| Tipo | Norma A | Norma B | Sujeto | Conducta |", "|---|---|---|---|---|"]
-        for a, b, t in conf:
+        for a, b, t in fuertes:
             L.append(f"| {t} | {a['articulo']} inc. {a['inciso']} ({a['modalidad']}) | "
                      f"{b['articulo']} inc. {b['inciso']} ({b['modalidad']}) | {a['sujeto']} | `{a['conducta']}` |")
     else:
         L.append("Ninguno.")
+    L += ["", f"### Solapamientos ({len(sol)})", "",
+          "Pares cuyas condiciones se cruzan sin incluirse: hay casos en que ambas normas",
+          "rigen a la vez. Agrupados por conducta; la mayoría responde a un patrón",
+          "conocido (un permiso general limitado por prohibiciones protectoras), y unos",
+          "pocos son preguntas abiertas (ver docs/hallazgos.md).", ""]
+    grupos: dict[str, list] = {}
+    for a, b, t in sol:
+        grupos.setdefault(f"{a['sujeto']} · `{a['conducta']}`", []).append((a, b))
+    for g, pares in sorted(grupos.items(), key=lambda x: -len(x[1])):
+        perm = sorted({x['articulo'] for p in pares for x in p if x['modalidad'] != 'prohibicion'}, key=len)
+        proh = sorted({x['articulo'] for p in pares for x in p if x['modalidad'] == 'prohibicion'}, key=len)
+        L.append(f"- **{g}** — {len(pares)} pares. Permiten u obligan: {', '.join(perm)}. Prohíben: {', '.join(proh)}.")
     L += ["", "## Remisiones rotas", ""]
     if rotas:
         L += ["| Artículo | Inciso | Remite a |", "|---|---:|---|"]

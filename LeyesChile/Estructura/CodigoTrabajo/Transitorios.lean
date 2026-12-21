@@ -28,7 +28,7 @@ def a_t3 : List Norma := [
 
 /-- Art. t4 (deontico). -/
 def a_t4 : List Norma := [
-  { articulo := "t4", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "descontar_remuneracion_por_obligaciones_previas",
+  { articulo := "t4", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "deducir_de_remuneracion",
     condiciones := ["obligacion_contraida_antes_vigencia_codigo"], excepciones := [], remiteA := ["58"] }
 ]
 

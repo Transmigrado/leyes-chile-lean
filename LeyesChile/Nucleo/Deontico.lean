@@ -8,9 +8,11 @@ condiciones bajo las que rige, sus excepciones y las remisiones a otros artícul
 Sobre una lista de normas se definen dos análisis mecánicos:
 
 * `conflictos`: pares de normas sobre el mismo sujeto y la misma conducta con
-  modalidades opuestas y condiciones comparables. Si las condiciones coinciden
-  es una **antinomia**; si unas incluyen a las otras, la más específica debería
-  prevalecer (**especialidad**).
+  modalidades opuestas. Si las condiciones coinciden es una **antinomia**; si
+  unas incluyen a las otras, la más específica debería prevalecer
+  (**especialidad**); si se cruzan sin incluirse, hay casos en que ambas rigen a
+  la vez y el texto no dice cuál prevalece (**solapamiento**). Los pares de
+  condiciones declarados excluyentes no generan conflicto.
 * `remisionesRotas`: remisiones internas a artículos que no existen o no están
   vigentes.
 
@@ -56,30 +58,36 @@ def opuestas : Modalidad → Modalidad → Bool
 inductive TipoConflicto where
   | antinomia
   | especialidad
+  | solapamiento
   deriving Repr, DecidableEq
 
 /-- Todas las condiciones de `xs` están en `ys`. -/
 def incluidas (xs ys : List String) : Bool := xs.all (fun x => ys.contains x)
 
+/-- ¿Contienen `xs` e `ys` dos condiciones declaradas mutuamente excluyentes? -/
+def excluyen (excl : List (String × String)) (xs ys : List String) : Bool :=
+  excl.any (fun p => (xs.contains p.1 && ys.contains p.2) || (xs.contains p.2 && ys.contains p.1))
+
 /-- ¿Están `a` y `b` en conflicto, y de qué tipo? -/
-def conflicto? (a b : Norma) : Option TipoConflicto :=
+def conflicto? (excl : List (String × String)) (a b : Norma) : Option TipoConflicto :=
   if a.sujeto == b.sujeto && a.conducta == b.conducta && opuestas a.modalidad b.modalidad
       && !(a.excepciones.contains b.articulo) && !(b.excepciones.contains a.articulo)
       && !(a.excepciones.any (fun e => b.condiciones.contains e))
-      && !(b.excepciones.any (fun e => a.condiciones.contains e)) then
+      && !(b.excepciones.any (fun e => a.condiciones.contains e))
+      && !(excluyen excl a.condiciones b.condiciones) then
     if incluidas a.condiciones b.condiciones && incluidas b.condiciones a.condiciones then
       some .antinomia
     else if incluidas a.condiciones b.condiciones || incluidas b.condiciones a.condiciones then
       some .especialidad
-    else none
+    else some .solapamiento
   else none
 
 /-- Todos los pares en conflicto, en el orden de la lista (cada par una vez). -/
-def conflictos : List Norma → List (String × String × TipoConflicto)
+def conflictos (excl : List (String × String)) : List Norma → List (String × String × TipoConflicto)
   | [] => []
   | a :: rest =>
-      rest.filterMap (fun b => (conflicto? a b).map (fun t => (a.articulo, b.articulo, t)))
-        ++ conflictos rest
+      rest.filterMap (fun b => (conflicto? excl a b).map (fun t => (a.articulo, b.articulo, t)))
+        ++ conflictos excl rest
 
 /-- Una remisión es interna si es un id de artículo: empieza con dígito, o con `t` y dígito. -/
 def esInterna (r : String) : Bool :=
@@ -109,10 +117,15 @@ private def nC : Norma :=
 private def nD : Norma :=
   { nA with articulo := "w", modalidad := .prohibicion, excepciones := ["c1"] }
 
-example : conflicto? nA nB = some .antinomia := by decide
-example : conflicto? nA nC = some .especialidad := by decide
-example : conflicto? nA nD = none := by decide
-example : conflicto? nA nA = none := by decide
+private def nE : Norma :=
+  { nA with articulo := "v", modalidad := .prohibicion, condiciones := ["c2"] }
+
+example : conflicto? [] nA nB = some .antinomia := by decide
+example : conflicto? [] nA nC = some .especialidad := by decide
+example : conflicto? [] nA nD = none := by decide
+example : conflicto? [] nA nA = none := by decide
+example : conflicto? [] nA nE = some .solapamiento := by decide
+example : conflicto? [("c1", "c2")] nA nE = none := by decide
 example : remisionesRotas [nA] ["5"] = [("x", "999")] := by decide
 
 end LeyesChile.Estructura

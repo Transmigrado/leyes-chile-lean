@@ -1,0 +1,25 @@
+{
+  "_descripcion": "Normalización del vocabulario de la lectura estructural. 'conductas' y 'condiciones' mapean un nombre a su forma canónica; 'excluyentes' son pares de condiciones que no pueden darse a la vez (así dos normas con esas condiciones nunca chocan). Ver docs/estructura.md.",
+  "conductas": {
+    "exceder_jornada_ordinaria": "exceder_jornada_maxima",
+    "exceder_jornada_ordinaria_diaria": "exceder_jornada_maxima",
+    "exceder_jornada_ordinaria_semanal": "exceder_jornada_maxima",
+    "exceder_jornada_ordinaria_mensual": "exceder_jornada_maxima",
+    "exceder_extension_jornada_diaria": "exceder_jornada_maxima",
+    "extender_jornada_ordinaria": "exceder_jornada_maxima",
+    "descontar_remuneracion_por_obligaciones_previas": "deducir_de_remuneracion",
+    "descontar_remuneracion_por_permiso": "deducir_de_remuneracion",
+    "contratar_adolescente_con_edad_para_trabajar": "contratar_menor_de_edad",
+    "contratar_nino_o_adolescente_sin_edad": "contratar_menor_de_edad",
+    "contratar_menor_en_cabaret_o_expendio_alcohol": "contratar_menor_de_edad",
+    "terminar_contrato": "despedir_trabajador"
+  },
+  "condiciones": {},
+  "excluyentes": [
+    ["menor_de_15_anios", "adolescente_15_a_17_anios"],
+    ["empresa_exceptuada_descanso_dominical", "empresa_no_exceptuada_descanso_dominical"],
+    ["puertas_adentro", "puertas_afuera"],
+    ["puerto_base", "puerto_secundario"],
+    ["contratos_obra_sucesivos_sobre_un_anio", "contratos_obra_no_superan_un_anio"]
+  ]
+}

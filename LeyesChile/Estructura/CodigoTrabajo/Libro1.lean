@@ -110,9 +110,9 @@ def a_13 : List Norma := [
     condiciones := [], excepciones := [], remiteA := [] },
   { articulo := "13", inciso := 1, modalidad := .permiso, sujeto := "trabajador", conducta := "contratar_libremente",
     condiciones := ["mayor_de_18_anios"], excepciones := [], remiteA := [] },
-  { articulo := "13", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "contratar_adolescente_con_edad_para_trabajar",
+  { articulo := "13", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["adolescente_15_a_17_anios"], excepciones := [], remiteA := ["14"] },
-  { articulo := "13", inciso := 2, modalidad := .prohibicion, sujeto := "empleador", conducta := "contratar_nino_o_adolescente_sin_edad",
+  { articulo := "13", inciso := 2, modalidad := .prohibicion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["menor_de_15_anios"], excepciones := ["16"], remiteA := ["16"] }
 ]
 
@@ -120,7 +120,7 @@ def a_13 : List Norma := [
 def a_14 : List Norma := [
   { articulo := "14", inciso := 1, modalidad := .definicion, sujeto := "partes", conducta := "definir_trabajo_adolescente_protegido",
     condiciones := [], excepciones := [], remiteA := [] },
-  { articulo := "14", inciso := 2, modalidad := .obligacion, sujeto := "empleador", conducta := "contratar_adolescente_con_edad_para_trabajar",
+  { articulo := "14", inciso := 2, modalidad := .obligacion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["trabajo_adolescente_protegido"], excepciones := [], remiteA := [] },
   { articulo := "14", inciso := 2, modalidad := .obligacion, sujeto := "empleador", conducta := "obtener_autorizacion_representante_adolescente",
     condiciones := ["adolescente_15_a_17_anios"], excepciones := [], remiteA := [] },
@@ -156,7 +156,7 @@ def a_15 : List Norma := [
     condiciones := ["menor_de_18_anios"], excepciones := [], remiteA := [] },
   { articulo := "15", inciso := 2, modalidad := .definicion, sujeto := "partes", conducta := "definir_trabajo_peligroso",
     condiciones := ["menor_de_18_anios"], excepciones := [], remiteA := ["185"] },
-  { articulo := "15", inciso := 3, modalidad := .prohibicion, sujeto := "empleador", conducta := "contratar_menor_en_cabaret_o_expendio_alcohol",
+  { articulo := "15", inciso := 3, modalidad := .prohibicion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["menor_de_18_anios"], excepciones := [], remiteA := [] },
   { articulo := "15", inciso := 4, modalidad := .prohibicion, sujeto := "estado", conducta := "autorizar_menor_en_espectaculo_sexual",
     condiciones := ["menor_de_18_anios"], excepciones := [], remiteA := [] },
@@ -200,7 +200,7 @@ def a_18 : List Norma := [
 
 /-- Art. 18-bis (computable). -/
 def a_18_bis : List Norma := [
-  { articulo := "18-bis", inciso := 1, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_adolescente_con_edad_para_trabajar",
+  { articulo := "18-bis", inciso := 1, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["incumplimiento_requisitos_art_14"], excepciones := [], remiteA := ["14"] },
   { articulo := "18-bis", inciso := 2, modalidad := .otra, sujeto := "inspeccion_del_trabajo", conducta := "graduar_multa",
     condiciones := [], excepciones := [], remiteA := [] }
@@ -208,11 +208,11 @@ def a_18_bis : List Norma := [
 
 /-- Art. 18-ter (computable). -/
 def a_18_ter : List Norma := [
-  { articulo := "18-ter", inciso := 1, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_nino_o_adolescente_sin_edad",
+  { articulo := "18-ter", inciso := 1, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := [], excepciones := ["16"], remiteA := ["16"] },
   { articulo := "18-ter", inciso := 2, modalidad := .otra, sujeto := "inspeccion_del_trabajo", conducta := "graduar_multa",
     condiciones := [], excepciones := [], remiteA := [] },
-  { articulo := "18-ter", inciso := 3, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_nino_o_adolescente_sin_edad",
+  { articulo := "18-ter", inciso := 3, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["trabajo_peligroso"], excepciones := [], remiteA := ["15"] }
 ]
 
@@ -226,9 +226,9 @@ def a_18_quater : List Norma := [
 
 /-- Art. 18-quinquies (computable). -/
 def a_18_quinquies : List Norma := [
-  { articulo := "18-quinquies", inciso := 1, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_nino_o_adolescente_sin_edad",
+  { articulo := "18-quinquies", inciso := 1, modalidad := .sancion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["mas_de_tres_sanciones_previas"], excepciones := [], remiteA := ["18-bis", "18-ter", "18-quater"] },
-  { articulo := "18-quinquies", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "contratar_adolescente_con_edad_para_trabajar",
+  { articulo := "18-quinquies", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "contratar_menor_de_edad",
     condiciones := ["reincidencia_18_ter_o_18_quater_en_cinco_anios"], excepciones := [], remiteA := ["18-ter", "18-quater"] },
   { articulo := "18-quinquies", inciso := 2, modalidad := .obligacion, sujeto := "direccion_del_trabajo", conducta := "publicar_registro_empresas_infractoras",
     condiciones := [], excepciones := [], remiteA := ["18-ter", "18-quater"] }
@@ -326,15 +326,15 @@ def a_23_bis : List Norma := [
 
 /-- Art. 24 (computable). -/
 def a_24 : List Norma := [
-  { articulo := "24", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "extender_jornada_ordinaria",
+  { articulo := "24", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["dependiente_del_comercio", "periodo_previo_navidad"], excepciones := [], remiteA := [] },
   { articulo := "24", inciso := 1, modalidad := .obligacion, sujeto := "empleador", conducta := "pagar_horas_extraordinarias",
     condiciones := ["dependiente_del_comercio", "horas_sobre_maximo"], excepciones := [], remiteA := ["22"] },
   { articulo := "24", inciso := 2, modalidad := .prohibicion, sujeto := "partes", conducta := "pactar_horas_extraordinarias",
     condiciones := ["extension_jornada_navidad"], excepciones := [], remiteA := [] },
-  { articulo := "24", inciso := 3, modalidad := .prohibicion, sujeto := "empleador", conducta := "extender_jornada_ordinaria",
+  { articulo := "24", inciso := 3, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["dependiente_del_comercio", "despues_de_23_horas"], excepciones := [], remiteA := [] },
-  { articulo := "24", inciso := 4, modalidad := .sancion, sujeto := "empleador", conducta := "extender_jornada_ordinaria",
+  { articulo := "24", inciso := 4, modalidad := .sancion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["infraccion_articulo_24"], excepciones := [], remiteA := [] }
 ]
 
@@ -426,7 +426,7 @@ def a_28 : List Norma := [
 
 /-- Art. 29 (deontico). -/
 def a_29 : List Norma := [
-  { articulo := "29", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "exceder_jornada_ordinaria",
+  { articulo := "29", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["fuerza_mayor_o_caso_fortuito", "reparacion_impostergable"], excepciones := [], remiteA := [] },
   { articulo := "29", inciso := 2, modalidad := .obligacion, sujeto := "empleador", conducta := "pagar_horas_extraordinarias",
     condiciones := ["exceso_por_fuerza_mayor"], excepciones := [], remiteA := [] }
@@ -1640,7 +1640,7 @@ def a_137 : List Norma := [
     condiciones := ["trabajador_portuario"], excepciones := [], remiteA := [] },
   { articulo := "137", inciso := 1, modalidad := .obligacion, sujeto := "otro:concesionario_portuario", conducta := "mantener_instalaciones_para_descanso",
     condiciones := ["trabajador_portuario"], excepciones := [], remiteA := ["33"] },
-  { articulo := "137", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "extender_jornada_ordinaria",
+  { articulo := "137", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["terminar_faena_carga_descarga"], excepciones := [], remiteA := [] },
   { articulo := "137", inciso := 1, modalidad := .obligacion, sujeto := "empleador", conducta := "pagar_horas_extraordinarias",
     condiciones := ["contrato_portuario_eventual"], excepciones := [], remiteA := [] },
@@ -1814,7 +1814,7 @@ def a_145_b : List Norma := [
 
 /-- Art. 145-c (computable). -/
 def a_145_c : List Norma := [
-  { articulo := "145-c", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_ordinaria_diaria",
+  { articulo := "145-c", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["trabajador_artes_y_espectaculos"], excepciones := [], remiteA := ["22"] }
 ]
 
@@ -1912,7 +1912,7 @@ def a_148 : List Norma := [
 
 /-- Art. 149 (computable). -/
 def a_149 : List Norma := [
-  { articulo := "149", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_ordinaria_semanal",
+  { articulo := "149", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["trabajador_casa_particular", "puertas_afuera"], excepciones := ["149"], remiteA := [] },
   { articulo := "149", inciso := 1, modalidad := .permiso, sujeto := "empleador", conducta := "distribuir_jornada_semanal",
     condiciones := ["trabajador_casa_particular", "puertas_afuera"], excepciones := [], remiteA := [] },
@@ -1920,7 +1920,7 @@ def a_149 : List Norma := [
     condiciones := ["trabajador_casa_particular", "puertas_afuera"], excepciones := [], remiteA := ["34"] },
   { articulo := "149", inciso := 1, modalidad := .permiso, sujeto := "partes", conducta := "pactar_horas_extraordinarias",
     condiciones := ["trabajador_casa_particular", "puertas_afuera", "jornada_hasta_30_horas_semanales"], excepciones := [], remiteA := ["32"] },
-  { articulo := "149", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_extension_jornada_diaria",
+  { articulo := "149", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["trabajador_casa_particular", "puertas_afuera"], excepciones := [], remiteA := [] },
   { articulo := "149", inciso := 2, modalidad := .obligacion, sujeto := "empleador", conducta := "otorgar_descanso_diario",
     condiciones := ["trabajador_casa_particular", "puertas_adentro"], excepciones := [], remiteA := [] }
@@ -1964,7 +1964,7 @@ def a_152 : List Norma := [
     condiciones := ["trabajador_casa_particular", "enfermedad_trabajador"], excepciones := [], remiteA := [] },
   { articulo := "152", inciso := 1, modalidad := .obligacion, sujeto := "empleador", conducta := "conservar_cargo_trabajador_enfermo",
     condiciones := ["trabajador_casa_particular", "enfermedad_trabajador"], excepciones := [], remiteA := [] },
-  { articulo := "152", inciso := 2, modalidad := .permiso, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "152", inciso := 2, modalidad := .permiso, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["trabajador_casa_particular", "enfermedad_contagiosa_calificada"], excepciones := [], remiteA := [] }
 ]
 
@@ -1974,7 +1974,7 @@ def a_152_bis : List Norma := [
     condiciones := ["trabajador_cuerpo_bomberos", "vive_en_dependencias_empleador"], excepciones := [], remiteA := ["149"] },
   { articulo := "152-bis", inciso := 2, modalidad := .obligacion, sujeto := "empleador", conducta := "compensar_descanso_interrumpido",
     condiciones := ["trabajador_cuerpo_bomberos", "acto_de_servicio_o_emergencia"], excepciones := [], remiteA := [] },
-  { articulo := "152-bis", inciso := 3, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_ordinaria_diaria",
+  { articulo := "152-bis", inciso := 3, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["cuartelero_conductor_bomberos", "no_vive_en_dependencias"], excepciones := [], remiteA := [] }
 ]
 
@@ -2136,11 +2136,11 @@ def a_152_ter_c : List Norma := [
 
 /-- Art. 152-ter-d (computable). -/
 def a_152_ter_d : List Norma := [
-  { articulo := "152-ter-d", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_ordinaria_mensual",
+  { articulo := "152-ter-d", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["tripulante_vuelo_o_cabina"], excepciones := [], remiteA := [] },
-  { articulo := "152-ter-d", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_ordinaria_mensual",
+  { articulo := "152-ter-d", inciso := 1, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["tripulante_vuelo_o_cabina", "servicio_en_tierra_7_o_mas_dias_mes"], excepciones := [], remiteA := [] },
-  { articulo := "152-ter-d", inciso := 2, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_ordinaria_diaria",
+  { articulo := "152-ter-d", inciso := 2, modalidad := .prohibicion, sujeto := "empleador", conducta := "exceder_jornada_maxima",
     condiciones := ["tripulante_vuelo_o_cabina"], excepciones := ["contingencia_meteorologica_medica_o_mantenimiento_mel"], remiteA := [] },
   { articulo := "152-ter-d", inciso := 3, modalidad := .obligacion, sujeto := "empleador", conducta := "pagar_recargo_horas_extension_jornada",
     condiciones := ["tripulante_vuelo_o_cabina", "jornada_extendida_por_contingencia"], excepciones := [], remiteA := [] }
@@ -2786,13 +2786,13 @@ def a_158 : List Norma := [
 
 /-- Art. 159 (definicion). -/
 def a_159 : List Norma := [
-  { articulo := "159", inciso := 1, modalidad := .permiso, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "159", inciso := 1, modalidad := .permiso, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["mutuo_acuerdo"], excepciones := [], remiteA := [] },
   { articulo := "159", inciso := 1, modalidad := .permiso, sujeto := "trabajador", conducta := "renunciar",
     condiciones := [], excepciones := [], remiteA := [] },
-  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["muerte_trabajador"], excepciones := [], remiteA := [] },
-  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["vencimiento_plazo_convenido"], excepciones := [], remiteA := [] },
   { articulo := "159", inciso := 1, modalidad := .prohibicion, sujeto := "partes", conducta := "exceder_duracion_plazo_fijo",
     condiciones := ["contrato_plazo_fijo"], excepciones := ["gerente_o_profesional_o_tecnico"], remiteA := [] },
@@ -2802,9 +2802,9 @@ def a_159 : List Norma := [
     condiciones := ["gerente_o_profesional_o_tecnico"], excepciones := [], remiteA := [] },
   { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "convertir_en_indefinido",
     condiciones := ["continuacion_servicios_tras_vencimiento_o_segunda_renovacion"], excepciones := [], remiteA := [] },
-  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["conclusion_obra_o_servicio"], excepciones := [], remiteA := [] },
-  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "159", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["caso_fortuito_o_fuerza_mayor"], excepciones := [], remiteA := [] }
 ]
 
@@ -2906,7 +2906,7 @@ def a_163 : List Norma := [
 
 /-- Art. 163-bis (computable). -/
 def a_163_bis : List Norma := [
-  { articulo := "163-bis", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "terminar_contrato",
+  { articulo := "163-bis", inciso := 1, modalidad := .otra, sujeto := "partes", conducta := "despedir_trabajador",
     condiciones := ["liquidacion_concursal_empleador"], excepciones := [], remiteA := [] },
   { articulo := "163-bis", inciso := 1, modalidad := .obligacion, sujeto := "otro:liquidador", conducta := "comunicar_despido_por_escrito",
     condiciones := ["liquidacion_concursal_empleador"], excepciones := [], remiteA := [] },

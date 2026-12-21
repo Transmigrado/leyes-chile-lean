@@ -105,3 +105,20 @@ copiar el texto de la ley.
 Los ids son los de `fuentes/codigo-trabajo/articulos.json`: en minúsculas, con
 guiones: `9-bis`, `145-a`, `152-quater-g`, `152-quater-ñ`, `183-ac`, `211-b-bis`;
 transitorios con `t`: `t7`.
+
+## Normalización y tipos de conflicto
+
+`fuentes/codigo-trabajo/vocabulario.json` unifica sinónimos de conductas y
+condiciones (p. ej. `exceder_jornada_ordinaria_semanal` → `exceder_jornada_maxima`)
+y declara pares de condiciones **excluyentes** (`puertas_adentro` / `puertas_afuera`).
+Los JSON de cada libro conservan el nombre original; la normalización se aplica
+al generar.
+
+Tipos de conflicto entre una norma que obliga o permite y otra que prohíbe la
+misma conducta al mismo sujeto:
+
+- **antinomia**: mismas condiciones;
+- **especialidad**: las condiciones de una contienen las de la otra (la más
+  específica prevalece);
+- **solapamiento**: las condiciones se cruzan sin contenerse; existen casos en
+  que ambas rigen y el texto no dice cuál prevalece.

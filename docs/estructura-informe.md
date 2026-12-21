@@ -5,7 +5,7 @@ Generado por `scripts/estructura.py generar`. Verificado en Lean por
 
 - Artículos leídos: **717**
 - Normas extraídas: **2242**
-- Conflictos deónticos candidatos: **8** (0 antinomias, 8 resueltos por especialidad)
+- Conflictos deónticos candidatos: **239** (0 antinomias, 11 resueltos por especialidad, 228 solapamientos)
 - Remisiones a artículos inexistentes o derogados: **3**
 
 ## Clases de artículos
@@ -64,8 +64,13 @@ condiciones. *Especialidad*: las condiciones de una incluyen las de la otra,
 de modo que la más específica debería prevalecer. Cada candidato requiere
 revisión jurídica.
 
+### Antinomias y especialidad (11)
+
 | Tipo | Norma A | Norma B | Sujeto | Conducta |
 |---|---|---|---|---|
+| especialidad | 22 inc. 1 (prohibicion) | 24 inc. 1 (permiso) | empleador | `exceder_jornada_maxima` |
+| especialidad | 22 inc. 1 (prohibicion) | 29 inc. 1 (permiso) | empleador | `exceder_jornada_maxima` |
+| especialidad | 22 inc. 1 (prohibicion) | 137 inc. 1 (permiso) | empleador | `exceder_jornada_maxima` |
 | especialidad | 44 inc. 1 (permiso) | 44 inc. 2 (prohibicion) | partes | `fijar_forma_remuneracion` |
 | especialidad | 57 inc. 1 (prohibicion) | 57 inc. 2 (permiso) | otro:acreedor | `embargar_remuneracion` |
 | especialidad | 177 inc. 9 (obligacion) | 177 inc. 10 (prohibicion) | otro:institucion_previsional | `emitir_certificado_cotizaciones` |
@@ -74,6 +79,30 @@ revisión jurídica.
 | especialidad | 328 inc. 1 (obligacion) | 360 inc. 4 (prohibicion) | sindicato | `presentar_proyecto_contrato_colectivo` |
 | especialidad | 472 inc. 1 (prohibicion) | 476 inc. 1 (permiso) | partes | `interponer_recurso_de_apelacion` |
 | especialidad | 507 inc. 1 (permiso) | 507 inc. 2 (prohibicion) | sindicato | `demandar_declaracion_de_unico_empleador` |
+
+### Solapamientos (228)
+
+Pares cuyas condiciones se cruzan sin incluirse: hay casos en que ambas normas
+rigen a la vez. Agrupados por conducta; la mayoría responde a un patrón
+conocido (un permiso general limitado por prohibiciones protectoras), y unos
+pocos son preguntas abiertas (ver docs/hallazgos.md).
+
+- **empleador · `despedir_trabajador`** — 102 pares. Permiten u obligan: 9, 140, 161, 160, 211-e. Prohíben: 215, 161, 201, 174, 289, 161-bis.
+- **empleador · `exceder_jornada_maxima`** — 60 pares. Permiten u obligan: 24, 29, 137. Prohíben: 25, 24, 14, 28, 31, 26, 88, 137, 149, 145-c, 22-bis, 25-ter, 25-bis, 152-bis, 40-bis-a, 152-ter-d.
+- **empleador · `deducir_de_remuneracion`** — 20 pares. Permiten u obligan: 58, t4, 199-bis. Prohíben: 58.
+- **usuaria · `contratar_servicios_transitorios`** — 18 pares. Permiten u obligan: 183-ñ. Prohíben: 183-p.
+- **partes · `pactar_horas_extraordinarias`** — 10 pares. Permiten u obligan: 31, 32, 149, 106, 40-bis-a. Prohíben: 24, 152-ter-j.
+- **empleador · `contratar_menor_de_edad`** — 5 pares. Permiten u obligan: 13, 14. Prohíben: 15, 13, 18-quinquies.
+- **partes · `modificar_descanso_previo_al_zarpe`** — 2 pares. Permiten u obligan: 23. Prohíben: 23.
+- **partes · `pactar_interrupcion_jornada`** — 2 pares. Permiten u obligan: 34-bis. Prohíben: 34-bis.
+- **trabajador · `negociar_colectivamente`** — 2 pares. Permiten u obligan: 364. Prohíben: 305.
+- **empleador · `distribuir_jornada_semanal`** — 1 pares. Permiten u obligan: 149. Prohíben: 28.
+- **partes · `fijar_forma_remuneracion`** — 1 pares. Permiten u obligan: 81. Prohíben: 44.
+- **partes · `pagar_remuneracion_en_regalias`** — 1 pares. Permiten u obligan: 91. Prohíben: 91.
+- **trabajador · `afiliarse_a_sindicato`** — 1 pares. Permiten u obligan: 214. Prohíben: 214.
+- **sindicato · `celebrar_asamblea`** — 1 pares. Permiten u obligan: 255. Prohíben: 239.
+- **sindicato · `presentar_proyecto_contrato_colectivo`** — 1 pares. Permiten u obligan: 332. Prohíben: 360.
+- **partes · `interponer_recurso_de_apelacion`** — 1 pares. Permiten u obligan: 453. Prohíben: 472.
 
 ## Remisiones rotas
 
