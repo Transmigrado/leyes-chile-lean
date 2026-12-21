@@ -499,3 +499,16 @@ Cifras del texto consolidado, que rige por completo desde el 26-4-2028.
   años rige 700 días.
 - **Arts. 348 y 350:** la huelga empieza siempre después de vencido el
   instrumento, entre uno y cinco días después.
+
+## Procedimiento laboral (`Trabajo/Procedimiento.lean`)
+
+- **Art. 451: si la notificación de la demanda tarda más de 20 días, no existe
+  fecha válida para la audiencia preparatoria.** Debe fijarse dentro de 35 días
+  desde la resolución y al menos 15 después de la notificación; se prueba que
+  hay una fecha válida si y sólo si la notificación ocurre a más tardar 20 días
+  después. La ley no dice cuál de las dos exigencias cede.
+- **Art. 452:** cumplidas las del art. 451, el demandado tiene al menos 10 días
+  para contestar.
+- **Art. 496:** como el umbral de 15 ingresos mínimos se calcula sin la sanción
+  por nulidad del despido, una demanda puede ir por procedimiento monitorio aunque
+  lo reclamado lo triplique.
