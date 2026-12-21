@@ -9,7 +9,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Constitución Política de la República (DTO 100, 2005)
 
 - **Nivel 1, lectura estructural:** 0 de 168 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 3 de 168 (1.8%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 5 de 168 (3.0%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
@@ -17,7 +17,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 | Capítulo: Capítulo II | 9 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo III | 5 | 0 `░░░░░░░░░░` | 1 `██░░░░░░░░` |
 | Capítulo: Capítulo IV | 24 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Capítulo: Capítulo V | 31 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo V | 31 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
 | Capítulo: Capítulo VI | 7 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo VII | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo VIII                                                  LEY N° 20.050 Art. | 3 | 0 `░░░░░░░░░░` | 2 `███████░░░` |
@@ -27,13 +27,15 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 | Capítulo: Capítulo XII | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo XIII | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Capítulo: Capítulo XIV | 19 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Capítulo: Capítulo XV | 35 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Capítulo: Capítulo XV | 35 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
 - **19**: LeyesChile/Cruces/Constitucion.lean, LeyesChile/Cruces/Nacionalidad.lean
+- **66**: LeyesChile/Constitucion/Quorums.lean
 - **92**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
 - **93**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
+- **127**: LeyesChile/Constitucion/Quorums.lean
 
 </details>
 
