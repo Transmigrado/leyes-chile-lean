@@ -55,3 +55,16 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **t23**: LeyesChile/Trabajo/ObraFaena.lean
 
 </details>
+
+## Ley 19.728: Seguro obligatorio de cesantía (2001)
+
+- **Nivel 1, lectura estructural:** 0 de 81 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 81 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Título: TITULO I | 58 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO II | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: Título III | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TÍTULO IV | 9 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Disposición Transitoria: Disposiciones Transitorias | 7 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |

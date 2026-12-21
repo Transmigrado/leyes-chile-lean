@@ -1,0 +1,8 @@
+norma ley-19728 (idNorma None, idLey 19728)
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=19728 -> 376832 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '184979', 'esTratado': 'no tratado', 'fechaVersion': '2027-04-01', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
+hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion', 'Anexos']
+tipos de parte: {'Título': 4, 'Artículo': 98, 'Párrafo': 9, 'Disposición Transitoria': 1}
+articulos extraidos: 96
+ids repetidos: ['34', '58']
+primeros ids: ['1', '2', '3', '4', '5-el', '6', '7-si', '8-en', '9-la', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '23', '24', '25', '25-bis', '25-ter', '26', '26-bis', '27', '28', '29', '30', '31', '32', '33', '34', '34', '34', '34', '35', '36']
