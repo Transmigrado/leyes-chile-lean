@@ -42,7 +42,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 57 de 717 (7.9%) `██░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 60 de 717 (8.4%) `██░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
@@ -51,7 +51,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 7 `█░░░░░░░░░` |
-| Libro: LIBRO V | 116 | 116 `██████████` | 3 `░░░░░░░░░░` |
+| Libro: LIBRO V | 116 | 116 `██████████` | 6 `█░░░░░░░░░` |
 | Artículos transitorios | 23 | 23 `██████████` | 2 `█░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
@@ -100,7 +100,10 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **348**: LeyesChile/Trabajo/NegociacionColectiva.lean
 - **350**: LeyesChile/Trabajo/NegociacionColectiva.lean
 - **435**: LeyesChile/Trabajo/Caducidad.lean
+- **451**: LeyesChile/Trabajo/Procedimiento.lean
+- **452**: LeyesChile/Trabajo/Procedimiento.lean
 - **472**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
+- **496**: LeyesChile/Trabajo/Procedimiento.lean
 - **511**: LeyesChile/Trabajo/Caducidad.lean
 - **211-c**: LeyesChile/Trabajo/LeyKarin.lean
 - **211-e**: LeyesChile/Trabajo/LeyKarin.lean
