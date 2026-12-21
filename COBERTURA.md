@@ -138,3 +138,46 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **13**: LeyesChile/Cruces/SeguroCesantia.lean
 
 </details>
+
+## Ley sobre Impuesto a la Renta (DL 824, 1974)
+
+- **Nivel 1, lectura estructural:** 0 de 132 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 132 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| (sin ubicación) | 17 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 1 | 115 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Artículos transitorios | 16 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+## Ley 19.496 sobre Protección de los Derechos de los Consumidores
+
+- **Nivel 1, lectura estructural:** 0 de 78 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 78 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Título: "T I T U L O  I | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: T I T U L O  II | 29 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: T I T U L O  III | 24 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO IV | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: Título V | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: T I T U L O  VI | 7 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: T�tulo final | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Disposición Transitoria: Disposiciones transitorias | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+## Código Civil (DFL 1, 2000)
+
+- **Nivel 1, lectura estructural:** 0 de 2515 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 2515 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| (sin ubicación) | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 2 | 2416 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 3 (LEY SOBRE REGISTRO CIVIL) | 50 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 4 (LEY QUE AUTORIZA CAMBIO DE NOMBRES Y APELLIDOS) | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 6 (LEY DE MENORES) | 31 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Artículos transitorios | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 7 (LEY SOBRE ABANDONO DE FAMILIA Y PAGO DE PENSIONES ALIMENTICIAS) | 50 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 8 (LEY DE IMPUESTO A LAS HERENCIAS, ASIGNACIONES Y DONACIONES) | 69 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
