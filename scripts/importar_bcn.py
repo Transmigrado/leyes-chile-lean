@@ -29,6 +29,12 @@ URLS = [
     "https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma={id}",
     "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma={id}",
 ]
+# Para normas identificadas sólo por número de ley.
+URLS_LEY = [
+    "https://www.leychile.cl/Consulta/obtxml?opt=7&idLey={id}",
+    "https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey={id}",
+    "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey={id}",
+]
 
 SUFIJOS = (
     "bis|ter|quater|quinquies|sexies|septies|octies|nonies|novies|decies|"
@@ -38,6 +44,17 @@ RE_ARTICULO = re.compile(
     r"^\s*art(?:[ií]culo|\.)\s*([0-9]+)\s*(?:\.?\s*[°ºo](?![a-zñ])\.?)?"   # número y ordinal (1.o, 7°)
     r"(?:\s*-\s*([a-zñ]{1,2})(?![a-zñ]))?"                                  # letra: 145-A, 183-AC
     r"\s*((?:" + SUFIJOS + r")(?:\s+[a-zñ](?![a-zñ]))?(?:\s+(?:" + SUFIJOS + r"))?)?",  # bis, quáter G, quáter O bis
+    re.IGNORECASE,
+)
+ORDINALES = {
+    "unico": 1, "primero": 1, "segundo": 2, "tercero": 3, "cuarto": 4, "quinto": 5,
+    "sexto": 6, "septimo": 7, "octavo": 8, "noveno": 9, "decimo": 10, "undecimo": 11,
+    "duodecimo": 12, "decimotercero": 13, "decimocuarto": 14, "decimoquinto": 15,
+    "decimosexto": 16, "decimoseptimo": 17, "decimoctavo": 18, "decimonoveno": 19,
+    "vigesimo": 20,
+}
+RE_ARTICULO_ORDINAL = re.compile(
+    r"^\s*art(?:[ií]culo|\.)\s+(" + "|".join(sorted(ORDINALES, key=len, reverse=True)) + r")\b(.{0,40})",
     re.IGNORECASE,
 )
 RE_SIN_CONTENIDO = re.compile(r"^[^\n]{0,60}?[.-]\s*(derogado|eliminado|suprimido)\s*\.?\s*(?:(?:l\.|ley)\s*[0-9.]+.*)?$", re.IGNORECASE)
@@ -61,9 +78,13 @@ def normalizar_id(numero: str, letra: str | None, sufijo: str | None, transitori
     return f"t{base}" if transitorio else base
 
 
-def descargar(id_norma: int, diag: list[str]) -> bytes | None:
-    for plantilla in URLS:
-        url = plantilla.format(id=id_norma)
+def descargar(norma: dict, diag: list[str]) -> bytes | None:
+    urls = []
+    if norma.get("idNorma"):
+        urls += [u.format(id=norma["idNorma"]) for u in URLS]
+    if norma.get("idLey"):
+        urls += [u.format(id=norma["idLey"]) for u in URLS_LEY]
+    for url in urls:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "leyes-chile-lean/0.1"})
             with urllib.request.urlopen(req, timeout=120) as r:
@@ -115,10 +136,17 @@ def extraer(raiz: ET.Element, diag: list[str]) -> list[dict]:
                     estado["transitorio"] = True
                 if tipo.lower().startswith("art"):
                     m = RE_ARTICULO.match(plano)
-                    if not m:
+                    mo = None if m else RE_ARTICULO_ORDINAL.match(plano)
+                    if m:
+                        cola = plano[m.end():m.end() + 30].lower()
+                        trans = estado["transitorio"] or "transitori" in cola
+                        aid = normalizar_id(m.group(1), m.group(2), m.group(3), trans)
+                    elif mo:
+                        trans = estado["transitorio"] or "transitori" in mo.group(2).lower()
+                        aid = normalizar_id(str(ORDINALES[mo.group(1).lower()]), None, None, trans)
+                    else:
                         recorrer(h, ruta)
                         continue  # encabezado sin número, no es un artículo
-                    aid = normalizar_id(m.group(1), m.group(2), m.group(3), estado["transitorio"])
                     articulos.append(
                         {
                             "id": aid,
@@ -127,7 +155,7 @@ def extraer(raiz: ET.Element, diag: list[str]) -> list[dict]:
                             "derogado": h.attrib.get("derogado"),
                             "vigente": h.attrib.get("derogado") != "derogado"
                             and not RE_SIN_CONTENIDO.match(re.sub(r"\s+", " ", plano).strip()),
-                            "ubicacion": ruta or (["Artículos transitorios"] if estado["transitorio"] else []),
+                            "ubicacion": ruta or (["Artículos transitorios"] if aid.startswith("t") else []),
                             "texto": txt,
                         }
                     )
@@ -146,11 +174,11 @@ def extraer(raiz: ET.Element, diag: list[str]) -> list[dict]:
 
 def importar(norma: dict) -> None:
     nid = norma["id"]
-    diag: list[str] = [f"norma {nid} (idNorma {norma['idNorma']})"]
+    diag: list[str] = [f"norma {nid} (idNorma {norma.get('idNorma')}, idLey {norma.get('idLey')})"]
     raw_dir = FUENTES / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
 
-    datos = descargar(norma["idNorma"], diag)
+    datos = descargar(norma, diag)
     if datos is None:
         diag.append("NO SE PUDO DESCARGAR")
     else:
@@ -158,6 +186,8 @@ def importar(norma: dict) -> None:
         try:
             raiz = ET.fromstring(datos)
             diag.append(f"raiz: {raiz.tag} {dict(raiz.attrib)}")
+            if local(raiz.tag) != "Norma":
+                raise ET.ParseError("la respuesta no es una norma")
             hijos = [local(h.tag) for h in raiz]
             diag.append(f"hijos de la raiz: {hijos[:20]}")
             articulos = extraer(raiz, diag)

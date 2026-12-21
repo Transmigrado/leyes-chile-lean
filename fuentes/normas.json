@@ -3,5 +3,63 @@
     "id": "codigo-trabajo",
     "nombre": "Código del Trabajo (DFL 1, 2002)",
     "idNorma": 207436
+  },
+  {
+    "id": "ley-20940",
+    "nombre": "Ley 20.940: Moderniza el sistema de relaciones laborales (2016)",
+    "idLey": 20940,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo"
+  },
+  {
+    "id": "ley-21220",
+    "nombre": "Ley 21.220: Trabajo a distancia y teletrabajo (2020)",
+    "idLey": 21220,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo"
+  },
+  {
+    "id": "ley-21271",
+    "nombre": "Ley 21.271: Protección de niños, niñas y adolescentes en el trabajo (2020)",
+    "idLey": 21271,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo"
+  },
+  {
+    "id": "ley-21327",
+    "nombre": "Ley 21.327: Modernización de la Dirección del Trabajo (2021)",
+    "idLey": 21327,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo"
+  },
+  {
+    "id": "ley-21431",
+    "nombre": "Ley 21.431: Trabajadores de plataformas digitales (2022)",
+    "idLey": 21431,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo"
+  },
+  {
+    "id": "ley-21561",
+    "nombre": "Ley 21.561: Reduce la jornada a 40 horas (2023)",
+    "idLey": 21561,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo",
+    "idNorma": 1191554
+  },
+  {
+    "id": "ley-21645",
+    "nombre": "Ley 21.645: Conciliación de la vida personal, familiar y laboral (2023)",
+    "idLey": 21645,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo"
+  },
+  {
+    "id": "ley-21643",
+    "nombre": "Ley 21.643: Ley Karin: acoso laboral, sexual y violencia en el trabajo (2024)",
+    "idLey": 21643,
+    "rol": "modificatoria",
+    "modifica": "codigo-trabajo",
+    "idNorma": 1200096
   }
 ]

@@ -54,6 +54,8 @@ def main() -> int:
         "",
     ]
     for n in normas:
+        if n.get("rol") == "modificatoria":
+            continue
         nid = n["id"]
         ruta = RAIZ / "fuentes" / nid / "articulos.json"
         anotados = hechas.get(nid, {})
