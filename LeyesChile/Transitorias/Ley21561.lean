@@ -80,9 +80,11 @@ def horasMensualesPlataformas (f : Fecha) : Nat :=
   if quintoAnio.leq f then 172 else if tercerAnio.leq f then 174
   else if primerAnio.leq f then 176 else 180
 
-private def sinRepetir : List String → List String
-  | [] => []
-  | x :: xs => x :: sinRepetir (xs.filter (fun y => y != x))
+private def sinRepetirAux : List String → List String → List String
+  | [], acc => acc.reverse
+  | x :: xs, acc => if acc.contains x then sinRepetirAux xs acc else sinRepetirAux xs (x :: acc)
+
+private def sinRepetir (xs : List String) : List String := sinRepetirAux xs []
 
 /-- Artículos del Código cuyo texto consolidado aún no rige en la fecha `f`. -/
 def articulosConTextoNoVigente (f : Fecha) : List String :=
