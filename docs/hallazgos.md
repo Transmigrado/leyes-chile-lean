@@ -428,3 +428,21 @@ probaron en Lean cuatro hallazgos:
 - **Art. 177, plazo del finiquito:** "diez días hábiles" sin decir cuáles. Con
   separación el 21-12-2026 vence el 4-1-2027 (lunes a sábado) o el 6-1-2027
   (lunes a viernes). Es una cuarta aparición de la ambigüedad sobre el día hábil.
+
+## Sentencias del Tribunal Constitucional (`Jurisprudencia/TribunalConstitucional.lean`)
+
+Primeras tres sentencias registradas: roles 12.372-21, 13.511-22 y 16.651-25,
+sobre los arts. 162 y 472 del Código.
+
+- **Las tres cumplen la regla de quórum** del art. 93 n.º 6 de la Constitución
+  (mayoría de los miembros en ejercicio).
+- **Un empate rechaza.** En la 16.651-25 (arts. 472 del Código y 8 de la Ley
+  17.322) la votación fue 4 a 4 y el requerimiento se rechazó: el Presidente no
+  dirime en inaplicabilidad (Ley 17.997, art. 8 g). Se prueba en general.
+- **Las ausencias cuentan como votos por rechazar:** la mayoría se calcula sobre
+  los miembros en ejercicio, no sobre los presentes.
+- **Mayoría y disidencia de la 12.372-21 coinciden en los hechos.** La mayoría
+  dijo que la sanción del art. 162 es proporcional porque su duración depende
+  de que el empleador pague; la disidencia, que crea una deuda ilimitada y
+  creciente. En el modelo se prueban ambas a la vez: el desacuerdo es de
+  valoración, no de lógica ni de hechos.

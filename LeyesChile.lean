@@ -21,3 +21,4 @@ import LeyesChile.Transitorias.Ley21561
 import LeyesChile.Cruces.SeguroCesantia
 import LeyesChile.Cruces.Constitucion
 import LeyesChile.Cruces.Nacionalidad
+import LeyesChile.Jurisprudencia.TribunalConstitucional

@@ -81,7 +81,7 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [ ] Quórums de aprobación de leyes y de reformas constitucionales, modelados
       por fecha (verificados en la fuente, porque cambiaron en reformas recientes)
 
-- [ ] Sentencias del Tribunal Constitucional (después del art. 19 n.º 16):
+- [~] Sentencias del Tribunal Constitucional (3 registradas) (después del art. 19 n.º 16):
       cumplimiento de plazos y quórums del procedimiento, conexión con las
       lecturas ya formalizadas, coherencia entre sentencias y validez lógica
       del razonamiento declarado. Empezar por sentencias sobre artículos ya
