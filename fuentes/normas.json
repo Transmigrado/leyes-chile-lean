@@ -16,7 +16,8 @@
     "nombre": "Ley 21.220: Trabajo a distancia y teletrabajo (2020)",
     "idLey": 21220,
     "rol": "modificatoria",
-    "modifica": "codigo-trabajo"
+    "modifica": "codigo-trabajo",
+    "idNorma": 1143741
   },
   {
     "id": "ley-21271",
@@ -30,7 +31,8 @@
     "nombre": "Ley 21.327: Modernización de la Dirección del Trabajo (2021)",
     "idLey": 21327,
     "rol": "modificatoria",
-    "modifica": "codigo-trabajo"
+    "modifica": "codigo-trabajo",
+    "idNorma": 1158983
   },
   {
     "id": "ley-21431",

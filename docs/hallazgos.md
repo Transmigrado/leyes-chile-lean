@@ -197,3 +197,26 @@ desafuero judicial del art. 174.
   nunca abarata la hora extra (`reduccion_no_abarata_hora_extra`). Con un sueldo
   de $1.000.000 pasa de $7.954 (44 h) a $8.333 (42 h), según la fórmula
   administrativa de la Dirección del Trabajo.
+
+## Disposiciones transitorias de las leyes modificatorias (`Transitorias/Ley21561.lean`)
+
+El texto consolidado del Código no incluye los artículos transitorios de las
+leyes que lo modifican. El importador ahora trae esas leyes y genera
+[transitorias.md](transitorias.md). Del art. 1° transitorio de la Ley 21.561 se
+probaron en Lean cuatro hallazgos:
+
+- **Hoy (21-12-2026), 17 artículos del Código tienen un texto consolidado que
+  todavía no es la regla vigente** (`diecisiete_articulos_no_vigentes_hoy`):
+  22, 22 bis, 31, 34 bis, 106, 109, 149, 152 ter D, 152 quáter Y, 25, 25 bis,
+  25 ter, 26 bis, 28, 38, 88 y 26. Ocho de ellos (25, 25 bis, 25 ter, 26 bis,
+  28 inc. 1, 38, 88 y 152 ter D inc. 1) sólo rigen desde el 26-04-2028.
+- **Todo el texto consolidado rige desde el 26-04-2028** (`todo_rige_desde_2028`).
+- **La derogación del art. 375 rige desde el 26-04-2024**: desde entonces la
+  remisión del art. 199 bis inc. 6 a ese artículo está rota
+  (`art375_derogado_desde_2024`).
+- **El art. 25 bis inc. 1 aparece en dos grupos con fechas distintas** (un año y
+  quinto año) (`art25bis_inc1_con_dos_fechas`). Probablemente son dos
+  modificaciones distintas al mismo inciso, pero el transitorio no lo aclara.
+- **Divisor de las plataformas digitales (art. 152 quáter Y inc. 4):** hoy es
+  174 horas mensuales (176 → 174 → 172), no el 172 del texto consolidado.
+  Corrige un hallazgo anterior que comparaba con 172.
