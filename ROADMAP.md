@@ -99,10 +99,15 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 
 ## Fase 5 — Otras áreas
 
-- [ ] Ley sobre Impuesto a la Renta: tramos del impuesto de segunda categoría
-- [ ] Ley del Consumidor (19.496): garantía legal, derecho a retracto, plazos
+- [x] Ley sobre Impuesto a la Renta: tramos del impuesto de segunda categoría
+- [x] Ley del Consumidor (19.496): garantía legal, derecho a retracto, plazos
 - [ ] Código Civil: capacidad, plazos, sucesión (mitad legitimaria, cuarta de
       mejoras, cuarta de libre disposición)
+
+- [ ] **Validador de documentos.** Extraer hechos y conclusión de un documento
+      legal y probar que la conclusión es la que exige el modelo: finiquitos y
+      cartas de despido primero; luego liquidaciones de sueldo, sentencias
+      laborales, contratos de trabajo y contratos colectivos
 
 ## Fase 6 — Validación y difusión
 
