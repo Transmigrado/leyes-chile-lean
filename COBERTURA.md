@@ -9,14 +9,14 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 32 de 717 (4.5%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 35 de 717 (4.9%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO I | 342 | 342 `██████████` | 21 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
-| Libro: LIBRO III | 77 | 77 `██████████` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
 | Libro: LIBRO V | 116 | 116 `██████████` | 2 `░░░░░░░░░░` |
 | Artículos transitorios | 23 | 23 `██████████` | 2 `█░░░░░░░░░` |
@@ -46,6 +46,9 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **195**: LeyesChile/Trabajo/Maternidad.lean
 - **196**: LeyesChile/Trabajo/Maternidad.lean
 - **201**: LeyesChile/Trabajo/Maternidad.lean
+- **227**: LeyesChile/Trabajo/Sindicatos.lean
+- **235**: LeyesChile/Trabajo/Sindicatos.lean
+- **249**: LeyesChile/Trabajo/Sindicatos.lean
 - **312**: LeyesChile/Trabajo/Caducidad.lean
 - **435**: LeyesChile/Trabajo/Caducidad.lean
 - **511**: LeyesChile/Trabajo/Caducidad.lean
