@@ -1,0 +1,45 @@
+name: Importar BCN y medir cobertura
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fuentes/normas.json"
+      - "scripts/**"
+      - "LeyesChile/**"
+      - ".github/workflows/importar.yml"
+  schedule:
+    - cron: "17 9 * * 1"   # lunes: detectar reformas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: importar
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Importar textos desde la BCN
+        run: python scripts/importar_bcn.py
+      - name: Medir cobertura
+        run: python scripts/cobertura.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fuentes COBERTURA.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Importación BCN y cobertura ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main
+            git push
+          fi

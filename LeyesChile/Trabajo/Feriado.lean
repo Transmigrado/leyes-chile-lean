@@ -27,6 +27,8 @@ Texto relevante (resumen):
   (ver `anteriores_sobre_tope`), así que la ambigüedad no tiene efecto práctico.
 -/
 
+-- @fuente codigo-trabajo: 67, 68
+
 namespace LeyesChile.Trabajo
 
 /-- Hechos relevantes para el feriado. -/

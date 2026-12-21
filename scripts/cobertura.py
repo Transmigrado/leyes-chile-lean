@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Mide la cobertura de la formalización.
+
+Cruza los artículos importados (fuentes/<norma>/articulos.json) con las
+anotaciones de los archivos Lean:
+
+    -- @fuente codigo-trabajo: 161, 162, 163, t7
+
+y genera COBERTURA.md con el avance total y por libro.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from collections import OrderedDict
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+RE_FUENTE = re.compile(r"@fuente\s+([a-z0-9-]+)\s*:\s*([^\n]+)")
+
+
+def anotaciones() -> dict[str, dict[str, list[str]]]:
+    """norma -> articulo -> archivos Lean que lo formalizan."""
+    res: dict[str, dict[str, list[str]]] = {}
+    for f in sorted((RAIZ / "LeyesChile").rglob("*.lean")):
+        rel = str(f.relative_to(RAIZ))
+        for m in RE_FUENTE.finditer(f.read_text(encoding="utf-8")):
+            norma = m.group(1)
+            for art in m.group(2).split(","):
+                art = art.strip().lower().replace(" ", "-")
+                if art:
+                    res.setdefault(norma, {}).setdefault(art, []).append(rel)
+    return res
+
+
+def barra(p: float, ancho: int = 20) -> str:
+    llenos = round(p * ancho)
+    return "█" * llenos + "░" * (ancho - llenos)
+
+
+def main() -> int:
+    normas = json.loads((RAIZ / "fuentes" / "normas.json").read_text(encoding="utf-8"))
+    hechas = anotaciones()
+    lineas = [
+        "# Cobertura",
+        "",
+        "Artículos con al menos una regla formalizada (anotación `@fuente` en el",
+        "código Lean) sobre los artículos vigentes importados desde la BCN.",
+        "Generado por `scripts/cobertura.py`; no editar a mano.",
+        "",
+    ]
+    for n in normas:
+        nid = n["id"]
+        ruta = RAIZ / "fuentes" / nid / "articulos.json"
+        anotados = hechas.get(nid, {})
+        lineas.append(f"## {n['nombre']}")
+        lineas.append("")
+        if not ruta.exists():
+            lineas.append(f"Texto aún no importado. Artículos anotados: {len(anotados)}.")
+            lineas.append("")
+            continue
+        arts = [a for a in json.loads(ruta.read_text(encoding="utf-8"))
+                if not a["id"].startswith("sin-numero")]
+        vigentes = [a for a in arts if str(a.get("derogado", "")).lower() not in ("derogado", "true", "si")]
+        ids = {a["id"] for a in vigentes}
+        cubiertos = ids & set(anotados)
+        total = len(ids)
+        p = len(cubiertos) / total if total else 0.0
+        lineas.append(f"**{len(cubiertos)} de {total} artículos ({p:.1%})** `{barra(p)}`")
+        lineas.append("")
+
+        por_libro: "OrderedDict[str, list[str]]" = OrderedDict()
+        for a in vigentes:
+            libro = a["ubicacion"][0] if a["ubicacion"] else "(sin ubicación)"
+            por_libro.setdefault(libro, []).append(a["id"])
+        lineas.append("| Parte | Cubiertos | Total | Avance |")
+        lineas.append("|---|---:|---:|---|")
+        for libro, lista in por_libro.items():
+            c = len(set(lista) & cubiertos)
+            t = len(set(lista))
+            lineas.append(f"| {libro} | {c} | {t} | `{barra(c / t if t else 0, 10)}` |")
+        lineas.append("")
+
+        desconocidos = sorted(set(anotados) - ids)
+        if desconocidos:
+            lineas.append("Anotaciones que no coinciden con ningún artículo vigente "
+                          "(revisar numeración o derogación): " + ", ".join(desconocidos))
+            lineas.append("")
+        if cubiertos:
+            lineas.append("<details><summary>Artículos cubiertos</summary>")
+            lineas.append("")
+            for aid in sorted(cubiertos, key=lambda s: (s.startswith("t"), len(s), s)):
+                lineas.append(f"- **{aid}**: " + ", ".join(sorted(set(anotados[aid]))))
+            lineas.append("")
+            lineas.append("</details>")
+            lineas.append("")
+
+    (RAIZ / "COBERTURA.md").write_text("\n".join(lineas), encoding="utf-8")
+    print("\n".join(lineas[:12]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

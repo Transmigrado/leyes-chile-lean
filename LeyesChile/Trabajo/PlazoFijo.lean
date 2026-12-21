@@ -20,6 +20,8 @@ Texto relevante (resumen):
 3. La regla de la segunda renovación se prueba como teorema general.
 -/
 
+-- @fuente codigo-trabajo: 159
+
 namespace LeyesChile.Trabajo
 
 open LeyesChile

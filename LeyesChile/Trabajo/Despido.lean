@@ -33,6 +33,8 @@ Artículos formalizados (resumen):
   favor de la segunda lectura, pero el texto admite ambas.
 -/
 
+-- @fuente codigo-trabajo: 161, 162, 163, 168, 172, t7
+
 namespace LeyesChile.Trabajo
 
 open LeyesChile
