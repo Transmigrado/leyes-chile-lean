@@ -72,7 +72,7 @@ cobertura actualizada.
 La Constitución está por encima de las demás leyes: un conflicto con ella no
 se resuelve por especialidad ni por fecha, sino a su favor.
 
-- [ ] Jerarquía de normas en el núcleo: rango de cada norma y un tipo de
+- [x] Jerarquía de normas en el núcleo: rango de cada norma y un tipo de
       conflicto "posible inconstitucionalidad" cuando una ley contradice la
       Constitución
 - [ ] Cruces del art. 19 con el Código del Trabajo: libertad de trabajo (n.º 16)

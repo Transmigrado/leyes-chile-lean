@@ -376,3 +376,24 @@ probaron en Lean cuatro hallazgos:
   único que modifica el Código más un transitorio. La vigencia de la 21.271
   quedó condicionada a la publicación de un reglamento (primer día del mes
   siguiente), no a una fecha fija.
+
+## Constitución y jerarquía (`Nucleo/Deontico.lean`, `Cruces/Constitucion.lean`)
+
+- **Jerarquía en el núcleo.** Los conflictos entre normas de distinto rango
+  (Constitución, ley, reglamento, resolución) se clasifican ahora como
+  `jerarquia`, prevalece la superior y la especialidad deja de aplicarse entre
+  ellas. Un conflicto con la Constitución se marca como posible
+  inconstitucionalidad. Las 2.242 normas del Código del Trabajo son de rango
+  legal, así que su análisis no cambia.
+- **Art. 19 n.º 19 frente al art. 227.** La Constitución asegura el derecho de
+  sindicarse "en los casos y forma que señale la ley", así que un quórum no es
+  inconstitucional por sí mismo. Pero con la lectura literal del art. 227, en
+  empresas de 8 a 24 trabajadores el sindicato de empresa puede constituirse y
+  nunca durar más de un año, cualquiera sea el número de afiliados. Con la
+  lectura armónica, en toda empresa de 8 a 50 trabajadores puede constituirse y
+  durar. La lectura literal vacía el derecho para ese grupo de empresas; juzgar
+  si eso es inconstitucional corresponde a un abogado o al Tribunal
+  Constitucional.
+- **Ley Karin como caso de jerarquía.** Que el reglamento convierta los "días"
+  de la ley en días hábiles es una relación entre normas de distinto rango: si
+  se leyera como contradicción, prevalecería la ley.

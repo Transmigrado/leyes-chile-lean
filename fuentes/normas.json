@@ -1,5 +1,11 @@
 [
   {
+    "id": "constitucion",
+    "nombre": "Constitución Política de la República (DTO 100, 2005)",
+    "idNorma": 242302,
+    "rol": "constitucion"
+  },
+  {
     "id": "codigo-trabajo",
     "nombre": "Código del Trabajo (DFL 1, 2002)",
     "idNorma": 207436

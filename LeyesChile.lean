@@ -18,3 +18,4 @@ import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
 import LeyesChile.Transitorias.Ley21561
 import LeyesChile.Cruces.SeguroCesantia
+import LeyesChile.Cruces.Constitucion

@@ -225,6 +225,8 @@ def conflicto(a, b, excl=()):
             and not any(e in b["condiciones"] for e in a["excepciones"])
             and not any(e in a["condiciones"] for e in b["excepciones"])
             and not excluyen(excl, a["condiciones"], b["condiciones"])):
+        if a.get("rango", "ley") != b.get("rango", "ley"):
+            return "jerarquia"
         ab, ba = incluidas(a["condiciones"], b["condiciones"]), incluidas(b["condiciones"], a["condiciones"])
         if ab and ba:
             return "antinomia"

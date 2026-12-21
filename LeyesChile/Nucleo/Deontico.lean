@@ -13,6 +13,10 @@ Sobre una lista de normas se definen dos análisis mecánicos:
   (**especialidad**); si se cruzan sin incluirse, hay casos en que ambas rigen a
   la vez y el texto no dice cuál prevalece (**solapamiento**). Los pares de
   condiciones declarados excluyentes no generan conflicto.
+  Si las normas tienen distinto rango (Constitución, ley, reglamento,
+  resolución), el conflicto es de **jerarquía** y prevalece la superior, cualquiera
+  sean sus condiciones: un conflicto con la Constitución es una posible
+  inconstitucionalidad y no se resuelve por especialidad.
 * `remisionesRotas`: remisiones internas a artículos que no existen o no están
   vigentes.
 
@@ -36,6 +40,29 @@ inductive Modalidad where
   | otra
   deriving Repr, DecidableEq
 
+/-- Rango de la fuente de una norma. El orden de los constructores es el orden
+    jerárquico: `constitucion` es el más alto. -/
+inductive Rango where
+  | constitucion
+  | ley
+  | reglamento
+  | resolucion
+  deriving Repr, DecidableEq
+
+/-- Nivel numérico del rango: menor es superior. -/
+def Rango.nivel : Rango → Nat
+  | .constitucion => 0
+  | .ley => 1
+  | .reglamento => 2
+  | .resolucion => 3
+
+/-- ¿Está `a` por encima de `b`? -/
+def Rango.superior (a b : Rango) : Bool := a.nivel < b.nivel
+
+/-- La Constitución está por encima de todo otro rango. -/
+theorem constitucion_suprema (r : Rango) (h : r ≠ .constitucion) : Rango.superior .constitucion r = true := by
+  cases r <;> simp_all [Rango.superior, Rango.nivel]
+
 structure Norma where
   articulo : String
   inciso : Nat
@@ -45,6 +72,8 @@ structure Norma where
   condiciones : List String
   excepciones : List String
   remiteA : List String
+  /-- Rango de la fuente; las normas del Código del Trabajo son de rango legal. -/
+  rango : Rango := .ley
   deriving Repr
 
 /-- Modalidades incompatibles sobre una misma conducta. -/
@@ -59,6 +88,9 @@ inductive TipoConflicto where
   | antinomia
   | especialidad
   | solapamiento
+  /-- Normas de distinto rango: prevalece la superior. Con la Constitución,
+      posible inconstitucionalidad. -/
+  | jerarquia
   deriving Repr, DecidableEq
 
 /-- Todas las condiciones de `xs` están en `ys`. -/
@@ -75,7 +107,8 @@ def conflicto? (excl : List (String × String)) (a b : Norma) : Option TipoConfl
       && !(a.excepciones.any (fun e => b.condiciones.contains e))
       && !(b.excepciones.any (fun e => a.condiciones.contains e))
       && !(excluyen excl a.condiciones b.condiciones) then
-    if incluidas a.condiciones b.condiciones && incluidas b.condiciones a.condiciones then
+    if a.rango != b.rango then some .jerarquia
+    else if incluidas a.condiciones b.condiciones && incluidas b.condiciones a.condiciones then
       some .antinomia
     else if incluidas a.condiciones b.condiciones || incluidas b.condiciones a.condiciones then
       some .especialidad
@@ -88,6 +121,19 @@ def conflictos (excl : List (String × String)) : List Norma → List (String ×
   | a :: rest =>
       rest.filterMap (fun b => (conflicto? excl a b).map (fun t => (a.articulo, b.articulo, t)))
         ++ conflictos excl rest
+
+/-- Artículo que prevalece en un conflicto, si el criterio lo determina:
+    la norma superior (jerarquía) o la más específica (especialidad). -/
+def prevalece (excl : List (String × String)) (a b : Norma) : Option String :=
+  match conflicto? excl a b with
+  | some .jerarquia => some (if Rango.superior a.rango b.rango then a.articulo else b.articulo)
+  | some .especialidad =>
+      some (if incluidas a.condiciones b.condiciones then b.articulo else a.articulo)
+  | _ => none
+
+/-- ¿Es el conflicto una posible inconstitucionalidad? -/
+def posibleInconstitucionalidad (excl : List (String × String)) (a b : Norma) : Bool :=
+  conflicto? excl a b == some .jerarquia && (a.rango == .constitucion || b.rango == .constitucion)
 
 /-- Una remisión es interna si es un id de artículo: empieza con dígito, o con `t` y dígito. -/
 def esInterna (r : String) : Bool :=
@@ -127,5 +173,18 @@ example : conflicto? [] nA nA = none := by decide
 example : conflicto? [] nA nE = some .solapamiento := by decide
 example : conflicto? [("c1", "c2")] nA nE = none := by decide
 example : remisionesRotas [nA] ["5"] = [("x", "999")] := by decide
+
+-- Jerarquía: un reglamento que prohíbe lo que la ley obliga cede ante la ley,
+-- aunque sus condiciones sean más específicas.
+private def nR : Norma := { nC with articulo := "r", rango := .reglamento }
+example : conflicto? [] nA nR = some .jerarquia := by decide
+example : prevalece [] nA nR = some "x" := by decide
+example : posibleInconstitucionalidad [] nA nR = false := by decide
+-- Una norma constitucional contra una ley: posible inconstitucionalidad, y prevalece la Constitución.
+private def nK : Norma := { nB with articulo := "cpr-19", rango := .constitucion }
+example : posibleInconstitucionalidad [] nA nK = true := by decide
+example : prevalece [] nA nK = some "cpr-19" := by decide
+-- Entre normas del mismo rango se mantiene la especialidad.
+example : prevalece [] nA nC = some "z" := by decide
 
 end LeyesChile.Estructura

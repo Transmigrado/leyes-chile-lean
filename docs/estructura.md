@@ -122,3 +122,13 @@ misma conducta al mismo sujeto:
   específica prevalece);
 - **solapamiento**: las condiciones se cruzan sin contenerse; existen casos en
   que ambas rigen y el texto no dice cuál prevalece.
+
+## Jerarquía de normas
+
+Cada `Norma` tiene un `rango`: `constitucion`, `ley`, `reglamento` o
+`resolucion` (por omisión, `ley`). Si dos normas en conflicto tienen distinto
+rango, el conflicto es de tipo `jerarquia` y prevalece la superior, cualquiera
+sean sus condiciones: la especialidad sólo se aplica entre normas del mismo
+rango. `posibleInconstitucionalidad` marca los conflictos de jerarquía en que
+una de las normas es constitucional. En el JSON estructural, el campo opcional
+`"rango"` tiene el mismo significado.
