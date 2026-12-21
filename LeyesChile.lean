@@ -17,6 +17,7 @@ import LeyesChile.Trabajo.HorasExtra
 import LeyesChile.Trabajo.Terminacion
 import LeyesChile.Trabajo.NegociacionColectiva
 import LeyesChile.Trabajo.Procedimiento
+import LeyesChile.Trabajo.Compatibilidad
 import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
 import LeyesChile.Transitorias.Ley21561

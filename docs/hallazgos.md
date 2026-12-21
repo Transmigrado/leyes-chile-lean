@@ -571,3 +571,9 @@ declarados, y Lean entrega la lista exacta de observaciones:
 Un finiquito correcto da cero observaciones; uno con cinco errores, exactamente
 esas cinco. No verifica la verdad de los hechos ni conceptos aún no formalizados
 (vacaciones proporcionales, remuneraciones pendientes).
+
+## Compatibilidad de indemnizaciones (`Trabajo/Compatibilidad.lean`)
+
+- **Art. 176:** entre indemnizaciones incompatibles el trabajador elige, y el
+  empleador nunca paga más que la mayor. La incompatibilidad sólo alcanza a la
+  parte de cargo del empleador: lo que pague un tercero se suma sin restricción.

@@ -57,7 +57,7 @@ cobertura actualizada.
 - [x] **Art. 162: aviso y nulidad del despido** (cotizaciones impagas):
       remuneraciones hasta la convalidación
 - [x] Art. 168: plazo de caducidad (60 días hábiles, suspensión, máximo 90)
-- [ ] Arts. 169-178: pago, finiquito, compatibilidad de indemnizaciones (art. 176)  (hecho: art. 177; falta art. 176)
+- [x] Arts. 169-178: pago, finiquito, compatibilidad de indemnizaciones (arts. 176 y 177)
 
 ## Fase 3 — Código del Trabajo, Libros II a V
 
