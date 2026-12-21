@@ -1,0 +1,21 @@
+name: Verificación Lean
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          lint: false
+      - name: Sin `sorry` (ninguna prueba pendiente)
+        run: |
+          if grep -rn --include='*.lean' -w 'sorry' LeyesChile LeyesChile.lean; then
+            echo "Hay pruebas pendientes (sorry)."; exit 1
+          fi

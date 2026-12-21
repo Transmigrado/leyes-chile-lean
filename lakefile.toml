@@ -1,0 +1,6 @@
+name = "leyes-chile"
+version = "0.1.0"
+defaultTargets = ["LeyesChile"]
+
+[[lean_lib]]
+name = "LeyesChile"
