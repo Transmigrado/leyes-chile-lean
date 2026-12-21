@@ -412,3 +412,19 @@ probaron en Lean cuatro hallazgos:
   proporción", pero la ley no dice si se excluyen al contar los 25 de la
   excepción. Con 30 trabajadores, 6 especialistas y 10 extranjeros, la regla se
   incumple en una lectura y no rige en la otra.
+
+## Inasistencias, fuero y finiquito (`Trabajo/Terminacion.lean`)
+
+- **Art. 160 n.º 3, "dos días seguidos":** faltar un viernes y el lunes siguiente
+  configura la causal si "seguidos" son días de trabajo, y no si son días
+  calendario.
+- **Art. 160 n.º 3, "igual período de tiempo":** si es el mes calendario, faltar
+  el 28-1, el 2-2 y el 4-2 no configura la causal; con una ventana de 30 días, sí.
+  A la inversa, faltar el 1, el 15 y el 31 de enero la configura por mes
+  calendario y no por 30 días. Ninguna lectura incluye a la otra.
+- **Art. 174:** al trabajador con fuero no se le puede despedir por necesidades
+  de la empresa ni por desahucio; sólo por conducta propia (art. 160) o por
+  vencimiento del plazo o término de la obra (art. 159 n.º 4 y 5).
+- **Art. 177, plazo del finiquito:** "diez días hábiles" sin decir cuáles. Con
+  separación el 21-12-2026 vence el 4-1-2027 (lunes a sábado) o el 6-1-2027
+  (lunes a viernes). Es una cuarta aparición de la ambigüedad sobre el día hábil.

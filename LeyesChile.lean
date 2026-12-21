@@ -14,6 +14,7 @@ import LeyesChile.Trabajo.LeyKarin
 import LeyesChile.Trabajo.Sindicatos
 import LeyesChile.Trabajo.Descansos
 import LeyesChile.Trabajo.HorasExtra
+import LeyesChile.Trabajo.Terminacion
 import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
 import LeyesChile.Transitorias.Ley21561
