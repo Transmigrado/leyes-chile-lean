@@ -358,3 +358,21 @@ probaron en Lean cuatro hallazgos:
   según cuántos se cambien por sábados.
 - **Art. 39:** todo período de 14 días contiene exactamente dos domingos, así que
   una jornada bisemanal da siempre al menos tres días compensatorios.
+
+## Horas extraordinarias y teletrabajo (`Trabajo/HorasExtra.lean`)
+
+- **El día del teletrabajador no alcanza (arts. 28, 31, 34 y 152 quáter J).**
+  10 horas ordinarias + 2 extraordinarias + media hora de colación + 12 horas de
+  desconexión suman 24,5 horas. En un día de jornada máxima, quien distribuye
+  libremente su horario sólo puede hacer 1,5 horas extraordinarias. La
+  desconexión recorta horas extraordinarias sólo en días de más de 9,5 horas
+  ordinarias.
+- **La Ley de 40 horas reduce el canje de horas extraordinarias por feriado
+  (art. 32).** El tope es de cinco días hábiles al año, y cada hora extraordinaria
+  vale 1,5 horas de feriado. Como el día vale la jornada diaria, el máximo
+  canjeable baja de 30 horas (45 semanales en 5 días) a 26 horas y 40 minutos
+  (40 semanales).
+- **Importación de las leyes 21.271 y 21.645:** revisada; ambas son un artículo
+  único que modifica el Código más un transitorio. La vigencia de la 21.271
+  quedó condicionada a la publicación de un reglamento (primer día del mes
+  siguiente), no a una fecha fija.
