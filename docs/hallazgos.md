@@ -458,3 +458,17 @@ sobre los arts. 162 y 472 del Código.
   dictar una ley orgánica exigían los mismos votos** (4/7).
 - **Interpretar la Constitución por ley exige siempre lo mismo que reformarla en
   general:** las dos reformas los movieron juntos.
+
+## 40 horas frente a jornadas especiales (`Cruces/JornadasEspeciales.lean`)
+
+Cifras del texto consolidado, que rige por completo desde el 26-4-2028.
+
+- **Buses interurbanos (art. 25):** 180 horas mensuales equivalen a unas 41,4
+  horas semanales, sobre las 40 del régimen general.
+- **Las dos alternativas del art. 25 bis no son equivalentes:** 40 horas
+  semanales promedio, o 180 mensuales con 6 días de descanso anual adicional.
+  Aun valorando cada día de descanso al máximo (180/21 horas), la segunda
+  equivale a unas 40,4 horas semanales.
+- **El mes de 40 horas se calcula de tres formas:** 172 horas (divisor de
+  plataformas, art. 152 quáter Y), 171,43 (fórmula de la Dirección del Trabajo,
+  30/7 semanas) y 173,8 (año real). Ninguna coincide.
