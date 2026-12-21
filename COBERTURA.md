@@ -9,17 +9,17 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 25 de 717 (3.5%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 27 de 717 (3.8%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 20 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 21 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 4 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO V | 116 | 116 `██████████` | 0 `░░░░░░░░░░` |
-| Artículos transitorios | 23 | 23 `██████████` | 1 `░░░░░░░░░░` |
+| Artículos transitorios | 23 | 23 `██████████` | 2 `█░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
@@ -35,18 +35,20 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **50**: LeyesChile/Trabajo/Remuneraciones.lean
 - **57**: LeyesChile/Trabajo/Remuneraciones.lean
 - **58**: LeyesChile/Trabajo/Remuneraciones.lean
-- **67**: LeyesChile/Trabajo/Feriado.lean
+- **67**: LeyesChile/Trabajo/Feriado.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **68**: LeyesChile/Trabajo/Feriado.lean
-- **159**: LeyesChile/Trabajo/PlazoFijo.lean
+- **159**: LeyesChile/Trabajo/ObraFaena.lean, LeyesChile/Trabajo/PlazoFijo.lean
 - **161**: LeyesChile/Trabajo/Despido.lean
 - **162**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/NulidadDespido.lean
-- **163**: LeyesChile/Trabajo/Despido.lean
+- **163**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **168**: LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
 - **195**: LeyesChile/Trabajo/Maternidad.lean
 - **196**: LeyesChile/Trabajo/Maternidad.lean
 - **201**: LeyesChile/Trabajo/Maternidad.lean
+- **10-bis**: LeyesChile/Trabajo/ObraFaena.lean
 - **197-bis**: LeyesChile/Trabajo/Maternidad.lean
 - **t7**: LeyesChile/Trabajo/Despido.lean
+- **t23**: LeyesChile/Trabajo/ObraFaena.lean
 
 </details>

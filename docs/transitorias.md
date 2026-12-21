@@ -6,7 +6,7 @@ los cambios (por ejemplo, la reducción gradual a 40 horas).
 
 ## Ley 20.940: Moderniza el sistema de relaciones laborales (2016)
 
-22 artículos importados, 9 transitorios.
+23 artículos importados, 9 transitorios.
 
 ### Art. 1 transitorio
 
@@ -55,7 +55,7 @@ los cambios (por ejemplo, la reducción gradual a 40 horas).
 
 ## Ley 21.220: Trabajo a distancia y teletrabajo (2020)
 
-3 artículos importados, 3 transitorios.
+4 artículos importados, 3 transitorios.
 
 ### Art. 1 transitorio
 
@@ -73,11 +73,17 @@ los cambios (por ejemplo, la reducción gradual a 40 horas).
 
 ## Ley 21.271: Protección de niños, niñas y adolescentes en el trabajo (2020)
 
-0 artículos importados, 0 transitorios.
+2 artículos importados, 1 transitorios.
+
+### Art. 1 transitorio
+
+- **Plazos:** plazo de noventa días contado desde la publicación de esta ley
+- **Artículos mencionados:** 15
+- **Inicio del texto:** Artículo transitorio.- La presente ley entrará en vigencia el primer día del mes siguiente al de la publicación del reglamento a que se refiere el inciso final del artículo 15 incorporado por la presente ley, el cual deberá dictarse en el plazo de noventa días contado desde la publicación de esta ley.".
 
 ## Ley 21.327: Modernización de la Dirección del Trabajo (2021)
 
-30 artículos importados, 16 transitorios.
+31 artículos importados, 16 transitorios.
 
 ### Art. 1 transitorio
 
@@ -171,7 +177,7 @@ los cambios (por ejemplo, la reducción gradual a 40 horas).
 
 ## Ley 21.431: Trabajadores de plataformas digitales (2022)
 
-3 artículos importados, 3 transitorios.
+4 artículos importados, 3 transitorios.
 
 ### Art. 1 transitorio
 
@@ -188,7 +194,7 @@ los cambios (por ejemplo, la reducción gradual a 40 horas).
 
 ## Ley 21.561: Reduce la jornada a 40 horas (2023)
 
-11 artículos importados, 9 transitorios.
+12 artículos importados, 9 transitorios.
 
 ### Art. 1 transitorio
 
@@ -236,11 +242,16 @@ los cambios (por ejemplo, la reducción gradual a 40 horas).
 
 ## Ley 21.645: Conciliación de la vida personal, familiar y laboral (2023)
 
-0 artículos importados, 0 transitorios.
+2 artículos importados, 1 transitorios.
+
+### Art. 1 transitorio
+
+- **Plazos:** en vigencia treinta días después de su publicación en el Diario Oficial
+- **Inicio del texto:** Artículo transitorio.- La presente ley entrará en vigencia treinta días después de su publicación en el Diario Oficial.".
 
 ## Ley 21.643: Ley Karin: acoso laboral, sexual y violencia en el trabajo (2024)
 
-7 artículos importados, 2 transitorios.
+8 artículos importados, 2 transitorios.
 
 ### Art. 1 transitorio
 
