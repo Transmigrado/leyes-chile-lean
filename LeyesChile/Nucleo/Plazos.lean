@@ -62,6 +62,45 @@ def sumarHabiles (c : Calendario) (fer : List Nat) (d : Nat) : Nat → Nat
   | 0 => d
   | k + 1 => sumarHabiles c fer (siguienteHabil c fer d 30) k
 
+/-- El siguiente día hábil es posterior al día dado. -/
+theorem siguienteHabil_ge (c : Calendario) (fer : List Nat) (d f : Nat) :
+    d + 1 ≤ siguienteHabil c fer d f := by
+  induction f generalizing d with
+  | zero => simp [siguienteHabil]
+  | succ f ih =>
+    unfold siguienteHabil
+    split
+    · omega
+    · have := ih (d + 1)
+      omega
+
+/-- **Sumar `k` días hábiles nunca da una fecha anterior a sumar `k` días corridos.** -/
+theorem sumarHabiles_ge (c : Calendario) (fer : List Nat) (d k : Nat) :
+    d + k ≤ sumarHabiles c fer d k := by
+  induction k generalizing d with
+  | zero => simp [sumarHabiles]
+  | succ k ih =>
+    simp only [sumarHabiles]
+    have h1 := ih (siguienteHabil c fer d 30)
+    have h2 := siguienteHabil_ge c fer d 30
+    omega
+
+/-- Forma de computar un plazo de días. -/
+inductive Computo where
+  | corridos
+  | habiles (c : Calendario)
+  deriving Repr, DecidableEq
+
+def sumarDias (cp : Computo) (fer : List Nat) (d k : Nat) : Nat :=
+  match cp with
+  | .corridos => d + k
+  | .habiles c => sumarHabiles c fer d k
+
+theorem habiles_no_acortan (c : Calendario) (fer : List Nat) (d k : Nat) :
+    sumarDias .corridos fer d k ≤ sumarDias (.habiles c) fer d k := by
+  simp only [sumarDias]
+  exact sumarHabiles_ge c fer d k
+
 /-- El sábado 2-1-2027 es hábil judicial pero no administrativo. -/
 example : esHabil .judicial [] (Fecha.dia0 ⟨2027, 1, 2⟩) = true ∧
     esHabil .administrativo [] (Fecha.dia0 ⟨2027, 1, 2⟩) = false := by decide
