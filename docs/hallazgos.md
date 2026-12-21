@@ -554,3 +554,20 @@ propiedades rotas.
 - **Con uno o dos hijos el cónyuge recibe la mitad:** la regla especial del hijo
   único hace que su cuota no cambie al nacer un segundo hijo (la regla general
   del doble le daría dos tercios con un hijo).
+
+## Validador de documentos: finiquitos (`Documentos/Finiquito.lean`)
+
+Primer validador. Un finiquito se describe por sus hechos y sus montos
+declarados, y Lean entrega la lista exacta de observaciones:
+
+- indemnización por años de servicio o sustitutiva del aviso inferior a la que
+  corresponde;
+- otorgamiento fuera de los 10 días hábiles del art. 177, distinguiendo si sólo
+  es tardío cuando los sábados se cuentan como hábiles;
+- despido por el art. 161 durante una licencia;
+- despido de un trabajador con fuero por una causal que el juez no puede autorizar;
+- cotizaciones impagas, con las que el despido no produce efecto (art. 162).
+
+Un finiquito correcto da cero observaciones; uno con cinco errores, exactamente
+esas cinco. No verifica la verdad de los hechos ni conceptos aún no formalizados
+(vacaciones proporcionales, remuneraciones pendientes).
