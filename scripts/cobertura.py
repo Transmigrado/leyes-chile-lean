@@ -63,7 +63,7 @@ def main() -> int:
             continue
         arts = [a for a in json.loads(ruta.read_text(encoding="utf-8"))
                 if not a["id"].startswith("sin-numero")]
-        vigentes = [a for a in arts if str(a.get("derogado", "")).lower() not in ("derogado", "true", "si")]
+        vigentes = [a for a in arts if a.get("vigente", True)]
         ids = {a["id"] for a in vigentes}
         cubiertos = ids & set(anotados)
         total = len(ids)

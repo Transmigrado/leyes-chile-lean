@@ -8,12 +8,13 @@ cobertura actualizada.
 
 ## Fase 0 — Infraestructura (prioridad: sin esto no escala)
 
-- [ ] **0.1 Importador BCN (Ley Chile).** Script que descarga el texto y las
+- [x] **0.1 Importador BCN (Ley Chile).** Script que descarga el texto y las
       versiones históricas de una norma y lo guarda en `fuentes/<norma>/<artículo>.md`
       con fecha de versión. Corre en GitHub Actions o en local.
 - [ ] **0.2 Trazabilidad.** Cada `Regla` y cada definición apunta a norma, artículo,
-      inciso y versión. Convención de comentario `-- @fuente CT 163 inc 2 v2024-04-26`.
-- [ ] **0.3 Medidor de cobertura.** Script que cruza `fuentes/` con las anotaciones
+      inciso y versión. Convención actual: `-- @fuente codigo-trabajo: 161, 163, t7` por módulo; falta
+      bajar al nivel de inciso y versión.
+- [x] **0.3 Medidor de cobertura.** Script que cruza `fuentes/` con las anotaciones
       `@fuente` y genera `COBERTURA.md` (artículos formalizados / totales, por libro).
 - [ ] **0.4 Clasificación de artículos.** Etiquetar cada artículo como:
       computable, deóntico, procedimental (plazos), definición, remisión o

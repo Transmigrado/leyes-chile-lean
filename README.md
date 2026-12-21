@@ -64,6 +64,17 @@ docs/
   (resuelta por la Corte Suprema en 2025) y se prueba que no hay recargo con
   menos de un año de servicio.
 
+## Fuentes y cobertura
+
+- `fuentes/normas.json` lista las normas a importar (por `idNorma` de la BCN).
+- `scripts/importar_bcn.py` descarga el XML oficial de Ley Chile y extrae cada
+  artículo con su ubicación y vigencia a `fuentes/<norma>/articulos.json`.
+- Cada módulo Lean declara qué artículos formaliza con
+  `-- @fuente codigo-trabajo: 161, 163, t7` (`t` = transitorio).
+- `scripts/cobertura.py` cruza ambas cosas y genera [COBERTURA.md](COBERTURA.md).
+- El workflow *Importar BCN y medir cobertura* corre en cada cambio y cada lunes,
+  para detectar reformas.
+
 ## Compilar
 
 ```bash

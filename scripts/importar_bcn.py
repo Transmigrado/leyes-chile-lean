@@ -35,17 +35,26 @@ SUFIJOS = (
     "undecies|duodecies|terdecies|quaterdecies|quindecies"
 )
 RE_ARTICULO = re.compile(
-    r"^\s*art(?:[ií]culo|\.)\s*([0-9]+)\s*(?:[°ºo]\.?)?\s*((?:" + SUFIJOS + r")(?:\s+[a-z](?![a-z]))?)?",
+    r"^\s*art(?:[ií]culo|\.)\s*([0-9]+)\s*(?:\.?\s*[°ºo](?![a-zñ])\.?)?"   # número y ordinal (1.o, 7°)
+    r"(?:\s*-\s*([a-zñ]{1,2})(?![a-zñ]))?"                                  # letra: 145-A, 183-AC
+    r"\s*((?:" + SUFIJOS + r")(?:\s+[a-zñ](?![a-zñ]))?(?:\s+(?:" + SUFIJOS + r"))?)?",  # bis, quáter G, quáter O bis
     re.IGNORECASE,
 )
+RE_SIN_CONTENIDO = re.compile(r"^[^\n]{0,60}?[.-]\s*(derogado|eliminado|suprimido)\s*\.?\s*$", re.IGNORECASE)
+RE_TRANSITORIOS = re.compile(r"^\s*(?:disposiciones|articulos)\s+transitori", re.IGNORECASE)
 
 
 def sin_tildes(s: str) -> str:
-    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+    """Quita tildes conservando la ñ (152 quáter Ñ ≠ 152 quáter N)."""
+    s = s.replace("ñ", "\x00").replace("Ñ", "\x01")
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+    return s.replace("\x00", "ñ").replace("\x01", "Ñ")
 
 
-def normalizar_id(numero: str, sufijo: str | None, transitorio: bool) -> str:
+def normalizar_id(numero: str, letra: str | None, sufijo: str | None, transitorio: bool) -> str:
     partes = [numero]
+    if letra:
+        partes.append(letra.lower())
     if sufijo:
         partes += sin_tildes(sufijo).lower().split()
     base = "-".join(partes)
@@ -91,38 +100,45 @@ def nombre_parte(el: ET.Element) -> str:
 def extraer(raiz: ET.Element, diag: list[str]) -> list[dict]:
     articulos: list[dict] = []
     tipos: dict[str, int] = {}
+    # Una vez que aparece el encabezado "ARTICULOS TRANSITORIOS", todo lo que
+    # sigue es transitorio (en la BCN ese encabezado es una parte suelta).
+    estado = {"transitorio": False}
 
-    def recorrer(el: ET.Element, ruta: list[str], transitorio: bool) -> None:
+    def recorrer(el: ET.Element, ruta: list[str]) -> None:
         for h in el:
             if local(h.tag) == "EstructuraFuncional":
                 tipo = h.attrib.get("tipoParte", "")
                 tipos[tipo] = tipos.get(tipo, 0) + 1
                 txt = texto_directo(h)
+                plano = sin_tildes(txt)
+                if RE_TRANSITORIOS.match(plano) or "transitori" in sin_tildes(tipo).lower():
+                    estado["transitorio"] = True
                 if tipo.lower().startswith("art"):
-                    m = RE_ARTICULO.match(sin_tildes(txt))
-                    if m:
-                        aid = normalizar_id(m.group(1), m.group(2), transitorio)
-                    else:
-                        aid = f"sin-numero-{h.attrib.get('idParte', len(articulos))}"
+                    m = RE_ARTICULO.match(plano)
+                    if not m:
+                        recorrer(h, ruta)
+                        continue  # encabezado sin número, no es un artículo
+                    aid = normalizar_id(m.group(1), m.group(2), m.group(3), estado["transitorio"])
                     articulos.append(
                         {
                             "id": aid,
                             "idParte": h.attrib.get("idParte"),
                             "fechaVersion": h.attrib.get("fechaVersion"),
                             "derogado": h.attrib.get("derogado"),
-                            "ubicacion": ruta,
+                            "vigente": h.attrib.get("derogado") != "derogado"
+                            and not RE_SIN_CONTENIDO.match(plano.strip()),
+                            "ubicacion": ruta or (["Artículos transitorios"] if estado["transitorio"] else []),
                             "texto": txt,
                         }
                     )
-                    recorrer(h, ruta, transitorio)
+                    recorrer(h, ruta)
                 else:
                     titulo = (nombre_parte(h) or txt.split("\n", 1)[0])[:120].strip()
-                    trans = transitorio or "transitori" in sin_tildes(titulo).lower()
-                    recorrer(h, ruta + [f"{tipo}: {titulo}"], trans)
+                    recorrer(h, ruta + [f"{tipo}: {titulo}"])
             else:
-                recorrer(h, ruta, transitorio)
+                recorrer(h, ruta)
 
-    recorrer(raiz, [], False)
+    recorrer(raiz, [])
     diag.append(f"tipos de parte: {tipos}")
     diag.append(f"articulos extraidos: {len(articulos)}")
     return articulos
