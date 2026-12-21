@@ -315,3 +315,16 @@ probaron en Lean cuatro hallazgos:
 - **Fuente:** la tabla de porcentajes de las prestaciones (arts. 15 y 25 de la
   Ley 19.728) está publicada en la BCN como **imagen**, no como texto; no puede
   leerse automáticamente.
+
+## Ley Karin (`Trabajo/LeyKarin.lean`)
+
+- **Un reglamento fija el cómputo de un plazo legal.** Los arts. 211-C y 211-E
+  hablan sólo de "días" (3, 30 y 15). Por regla general (art. 50 del Código
+  Civil) serían corridos, pero el reglamento (D.S. 21 de 2024, art. 1) y la
+  Dirección del Trabajo los cuentan como hábiles administrativos. Se prueba en
+  general que contar días hábiles nunca acorta un plazo (`sumarHabiles_ge`,
+  `karin_habiles_no_acortan`). Con una denuncia el 21-12-2026, el procedimiento
+  completo termina el 8-3-2027 en días corridos y el 12-4-2027 en hábiles.
+- **Asimetría:** el silencio de la Inspección sobre un informe interno valida sus
+  conclusiones, pero el art. 211-C no fija consecuencia alguna si la propia
+  Inspección excede los treinta días en una investigación que conduce ella.
