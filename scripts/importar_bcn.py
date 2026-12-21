@@ -133,13 +133,16 @@ def extraer(raiz: ET.Element, diag: list[str]) -> list[dict]:
                 tipo = h.attrib.get("tipoParte", "")
                 tipos[tipo] = tipos.get(tipo, 0) + 1
                 txt = texto_directo(h)
-                plano = sin_tildes(txt)
+                plano = sin_tildes(txt).lstrip(' \t\n"“”\'')
                 if RE_TRANSITORIOS.match(plano) or "transitori" in sin_tildes(tipo).lower():
                     estado["transitorio"] = True
                 if tipo.lower().startswith("art"):
                     m = RE_ARTICULO.match(plano)
                     mo = None if m else RE_ARTICULO_ORDINAL.match(plano)
-                    if m:
+                    solo_transitorio = re.match(r"^\s*art[ií]culo\s+transitorio\b", plano, re.IGNORECASE)
+                    if solo_transitorio and not m and not mo:
+                        aid = "t1"
+                    elif m:
                         cola = plano[m.end():m.end() + 30].lower()
                         trans = estado["transitorio"] or "transitori" in cola
                         aid = normalizar_id(m.group(1), m.group(2), m.group(3), trans)
