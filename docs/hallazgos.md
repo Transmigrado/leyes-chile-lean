@@ -345,3 +345,16 @@ probaron en Lean cuatro hallazgos:
 - **Salto en el umbral de 250 (arts. 235 y 249):** al pasar de 249 a 250
   afiliados, las horas sindicales mínimas del directorio con fuero suben de 18
   a 40 semanales (de 3×6 a 5×8).
+
+## Descanso dominical (`Trabajo/Descansos.lean`)
+
+- **Art. 36: la hora de término del descanso no rige en hoteles y restaurantes.**
+  La ventana general (21:00 a 6:00) mide justo las 33 horas del inc. 3. Pero en
+  hoteles, restaurantes y bares el trabajo termina a las 00:00 o más tarde, así
+  que las 33 horas llevan el descanso hasta las 9:00 como mínimo, y hasta las
+  12:00 con la extensión de tres horas. El "6:00" del inc. 1 nunca se les aplica
+  (`hotel_descansa_mas`).
+- **Comercio (arts. 38 y 38 bis):** entre 28 y 31 domingos de descanso al año,
+  según cuántos se cambien por sábados.
+- **Art. 39:** todo período de 14 días contiene exactamente dos domingos, así que
+  una jornada bisemanal da siempre al menos tres días compensatorios.
