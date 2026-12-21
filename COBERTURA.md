@@ -8,6 +8,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Constitución Política de la República (DTO 100, 2005)
 
+- **Versión más reciente de un artículo en el texto importado:** 2026-04-16
 - **Nivel 1, lectura estructural:** 0 de 168 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
 - **Nivel 2, semántica con teoremas:** 5 de 168 (3.0%) `█░░░░░░░░░░░░░░░░░░░`
 
@@ -41,6 +42,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Código del Trabajo (DFL 1, 2002)
 
+- **Versión más reciente de un artículo en el texto importado:** 2026-07-23
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
 - **Nivel 2, semántica con teoremas:** 60 de 717 (8.4%) `██░░░░░░░░░░░░░░░░░░`
 
@@ -121,6 +123,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Ley 19.728: Seguro obligatorio de cesantía (2001)
 
+- **Versión más reciente de un artículo en el texto importado:** 2027-04-01
 - **Nivel 1, lectura estructural:** 0 de 81 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
 - **Nivel 2, semántica con teoremas:** 2 de 81 (2.5%) `░░░░░░░░░░░░░░░░░░░░`
 
@@ -141,24 +144,32 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Ley sobre Impuesto a la Renta (DL 824, 1974)
 
+- **Versión más reciente de un artículo en el texto importado:** 2026-10-17
 - **Nivel 1, lectura estructural:** 0 de 132 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 132 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 1 de 132 (0.8%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | (sin ubicación) | 17 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Doble Articulado: del Artículo 1 | 115 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Doble Articulado: del Artículo 1 | 115 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
 | Artículos transitorios | 16 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **43**: LeyesChile/Renta/SegundaCategoria.lean
+
+</details>
 
 ## Ley 19.496 sobre Protección de los Derechos de los Consumidores
 
+- **Versión más reciente de un artículo en el texto importado:** 2021-04-20
 - **Nivel 1, lectura estructural:** 0 de 78 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 78 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 2 de 78 (2.6%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: "T I T U L O  I | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: T I T U L O  II | 29 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: T I T U L O  II | 29 | 0 `░░░░░░░░░░` | 2 `█░░░░░░░░░` |
 | Título: T I T U L O  III | 24 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TITULO IV | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: Título V | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
@@ -166,8 +177,16 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 | Título: T�tulo final | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Disposición Transitoria: Disposiciones transitorias | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 
+<details><summary>Artículos cubiertos</summary>
+
+- **21**: LeyesChile/Consumidor/Garantia.lean
+- **3-bis**: LeyesChile/Consumidor/Garantia.lean
+
+</details>
+
 ## Código Civil (DFL 1, 2000)
 
+- **Versión más reciente de un artículo en el texto importado:** 2025-08-28
 - **Nivel 1, lectura estructural:** 0 de 2515 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
 - **Nivel 2, semántica con teoremas:** 0 de 2515 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
 

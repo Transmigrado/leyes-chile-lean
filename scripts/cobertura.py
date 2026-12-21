@@ -68,6 +68,9 @@ def main() -> int:
         arts = [a for a in json.loads(ruta.read_text(encoding="utf-8"))
                 if not a["id"].startswith("sin-numero")]
         vigentes = [a for a in arts if a.get("vigente", True)]
+        fechas = [a.get("fechaVersion", "") for a in arts if a.get("fechaVersion", "") < "2200"]
+        if fechas:
+            lineas.append(f"- **Versión más reciente de un artículo en el texto importado:** {max(fechas)}")
         ids = {a["id"] for a in vigentes}
         cubiertos = ids & set(anotados)
         nivel1 = set()

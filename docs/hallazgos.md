@@ -525,3 +525,22 @@ propiedades rotas.
 - Proyectos ilustrativos: bajar a 36 horas semanales no lo arregla; bajar el
   máximo diario a 9,5 horas lo arregla sin romper nada; bajarlo a 7 horas rompe
   otra propiedad (40 horas ya no caben en cinco días).
+
+## Impuesto único de segunda categoría (`Renta/SegundaCategoria.lean`)
+
+- **Ganar más nunca deja menos después de impuestos:** probado para toda renta.
+- **El régimen de los obreros agrícolas (3,5 % sobre lo que exceda de 10 UTM, sin
+  créditos) cobra más a quien gana poco y menos a quien gana mucho.** Con 13,5
+  UTM, exentas para cualquier otro trabajador, pagan impuesto; hasta unas 30,9
+  UTM pagan más que con la escala general; desde ahí pagan menos y la diferencia
+  crece sin límite.
+
+## Ley del Consumidor (`Consumidor/Garantia.lean`)
+
+- **El texto que entrega la BCN está desactualizado:** el servicio XML devuelve
+  la Ley 19.496 en su versión del 20-4-2021, con garantía de "tres meses", aunque
+  la Ley 21.398 la amplió a seis para compras desde el 24-3-2022. El modelo usa
+  ambos según la fecha, y `COBERTURA.md` muestra ahora la versión de cada texto
+  importado para detectar casos así.
+- **Una garantía voluntaria de hasta seis meses dejó de agregar algo:** antes
+  duplicaba el plazo legal; hoy no lo cambia.
