@@ -1,0 +1,88 @@
+# Hoja de ruta
+
+Marcar `[x]` al completar. Cada tarea de formalización termina con: código que
+compila, teoremas sin `sorry`, entrada en `docs/hallazgos.md` si aparece algo, y
+cobertura actualizada.
+
+---
+
+## Fase 0 — Infraestructura (prioridad: sin esto no escala)
+
+- [ ] **0.1 Importador BCN (Ley Chile).** Script que descarga el texto y las
+      versiones históricas de una norma y lo guarda en `fuentes/<norma>/<artículo>.md`
+      con fecha de versión. Corre en GitHub Actions o en local.
+- [ ] **0.2 Trazabilidad.** Cada `Regla` y cada definición apunta a norma, artículo,
+      inciso y versión. Convención de comentario `-- @fuente CT 163 inc 2 v2024-04-26`.
+- [ ] **0.3 Medidor de cobertura.** Script que cruza `fuentes/` con las anotaciones
+      `@fuente` y genera `COBERTURA.md` (artículos formalizados / totales, por libro).
+- [ ] **0.4 Clasificación de artículos.** Etiquetar cada artículo como:
+      computable, deóntico, procedimental (plazos), definición, remisión o
+      programático (no formalizable).
+- [ ] **0.5 Núcleo deóntico.** Obligación / prohibición / permiso sobre conductas;
+      detección de conflicto `O(p) ∧ F(p)` y de permisos vacíos.
+- [ ] **0.6 Núcleo de plazos.** Días hábiles vs. corridos, calendario de feriados
+      legales, suspensión e interrupción de plazos.
+- [ ] **0.7 Grafo de remisiones.** Extraer "conforme al artículo X" y detectar
+      ciclos, remisiones a artículos derogados o inexistentes.
+- [ ] **0.8 Pipeline asistido por IA.** Plantilla de prompt artículo → Lean, CI
+      verifica, una persona marca la formalización como `validada`.
+- [ ] **0.9 Guía de estilo.** Cómo modelar hechos, conceptos abiertos,
+      excepciones y ambigüedades (`docs/metodologia.md`).
+
+## Fase 1 — Código del Trabajo, Libro I: contrato individual
+
+- [x] Feriado anual y progresivo (arts. 67-68)
+- [x] Contrato a plazo fijo (art. 159 n°4)
+- [x] Indemnizaciones por término (arts. 161-163, 168, 172, 7° trans.)
+- [ ] Definiciones y contrato (arts. 1-12): empleador, trabajador, subordinación
+      como concepto abierto
+- [ ] **Jornada (arts. 21-40 bis) + Ley 21.561 (40 horas).** Reducción escalonada
+      45 → 44 → 42 → 40 horas: primer caso real de vigencia temporal
+- [ ] Horas extraordinarias (arts. 30-33): recargo del 50 %, máximo diario
+- [ ] Descansos y domingos (arts. 34-40)
+- [ ] **Remuneraciones y gratificación (arts. 41-52).** Art. 47 (30 % utilidades)
+      vs. art. 50 (25 % con tope 4,75 IMM): dos regímenes alternativos
+- [ ] Protección de remuneraciones (arts. 54-62): descuentos y sus límites
+- [ ] Teletrabajo (arts. 152 quáter G y ss.)
+
+## Fase 2 — Término del contrato (cerrar el capítulo)
+
+- [ ] Art. 159 n°5: obra o faena e indemnización proporcional
+- [ ] Art. 160: causales disciplinarias (como conceptos abiertos)
+- [ ] **Art. 162: aviso y nulidad del despido** (cotizaciones impagas):
+      remuneraciones hasta la convalidación
+- [ ] Art. 168: plazo de caducidad (60 días hábiles, suspensión, máximo 90)
+- [ ] Arts. 169-178: pago, finiquito, compatibilidad de indemnizaciones (art. 176)
+
+## Fase 3 — Código del Trabajo, Libros II a V
+
+- [ ] Libro II: protección a la maternidad (pre/postnatal, fuero, sala cuna)
+- [ ] Libro II: Ley Karin (acoso laboral y sexual, procedimiento y plazos)
+- [ ] Libro III: sindicatos (quórums de constitución, fuero sindical)
+- [ ] Libro IV: negociación colectiva (plazos, votación de huelga, servicios mínimos)
+- [ ] Libro V: procedimiento laboral (plazos, recursos)
+
+## Fase 4 — Cruce entre leyes (donde están las contradicciones reales)
+
+- [ ] **Seguro de cesantía (Ley 19.728):** imputación del aporte del empleador a la
+      indemnización del art. 163
+- [ ] Ley 16.744 (accidentes del trabajo) vs. licencias y despido
+- [ ] Ley 21.561 vs. jornadas especiales y excepciones del art. 22
+- [ ] Verificador de reformas: probar qué casos cambian entre dos versiones de un artículo
+- [ ] Búsqueda automática de conflictos entre normas de distintas leyes sobre los
+      mismos hechos
+
+## Fase 5 — Otras áreas
+
+- [ ] Ley sobre Impuesto a la Renta: tramos del impuesto de segunda categoría
+- [ ] Ley del Consumidor (19.496): garantía legal, derecho a retracto, plazos
+- [ ] Código Civil: capacidad, plazos, sucesión (mitad legitimaria, cuarta de
+      mejoras, cuarta de libre disposición)
+- [ ] Constitución: quórums de aprobación de leyes
+
+## Fase 6 — Validación y difusión
+
+- [ ] Revisión de las formalizaciones por un abogado laboralista
+- [ ] Contrastar hallazgos con dictámenes de la Dirección del Trabajo
+- [ ] Informe o paper de hallazgos
+- [ ] Sitio web: calculadoras verificadas generadas desde el código Lean
