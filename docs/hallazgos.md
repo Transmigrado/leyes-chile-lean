@@ -512,3 +512,16 @@ Cifras del texto consolidado, que rige por completo desde el 26-4-2028.
 - **Art. 496:** como el umbral de 15 ingresos mínimos se calcula sin la sanción
   por nulidad del despido, una demanda puede ir por procedimiento monitorio aunque
   lo reclamado lo triplique.
+
+## Verificador de reformas (`Verificador/Reformas.lean`)
+
+Reúne los números de la jornada (horas semanales, máximo diario, horas extra,
+colación, desconexión, días mínimos, jornada de adolescentes) y cinco
+propiedades que una reforma debe conservar. Lean entrega la lista exacta de
+propiedades rotas.
+
+- **La ley que rige desde 2028 ya rompe una:** el día del teletrabajador con
+  horario libre no alcanza.
+- Proyectos ilustrativos: bajar a 36 horas semanales no lo arregla; bajar el
+  máximo diario a 9,5 horas lo arregla sin romper nada; bajarlo a 7 horas rompe
+  otra propiedad (40 horas ya no caben en cinco días).

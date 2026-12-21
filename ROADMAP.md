@@ -21,7 +21,7 @@ cobertura actualizada.
       programático (no formalizable).
 - [x] **0.5 Núcleo deóntico.** Obligación / prohibición / permiso sobre conductas;
       detección de conflicto `O(p) ∧ F(p)` y de permisos vacíos.
-- [ ] **0.6 Núcleo de plazos.** Días hábiles vs. corridos, calendario de feriados
+- [x] **0.6 Núcleo de plazos.** Días hábiles vs. corridos, calendario de feriados
       legales, suspensión e interrupción de plazos.
 - [ ] **0.7 Grafo de remisiones.** Extraer "conforme al artículo X" y detectar
       ciclos, remisiones a artículos derogados o inexistentes.
@@ -31,7 +31,7 @@ cobertura actualizada.
       excepciones y ambigüedades (`docs/metodologia.md`).
 
 - [x] **Lectura estructural (nivel 1) de los 717 artículos vigentes** del Código del Trabajo
-- [ ] **Normalizar conductas** entre libros y repetir el análisis de conflictos
+- [x] **Normalizar conductas** entre libros y repetir el análisis de conflictos
 - [ ] Recuperar los artículos cortados en la fuente (38, 40 bis E, 152 ter D, 156)
 
 ## Fase 1 — Código del Trabajo, Libro I: contrato individual
@@ -41,31 +41,31 @@ cobertura actualizada.
 - [x] Indemnizaciones por término (arts. 161-163, 168, 172, 7° trans.)
 - [ ] Definiciones y contrato (arts. 1-12): empleador, trabajador, subordinación
       como concepto abierto
-- [ ] **Jornada (arts. 21-40 bis) + Ley 21.561 (40 horas).** Reducción escalonada
+- [x] **Jornada (arts. 21-40 bis) + Ley 21.561 (40 horas).** Reducción escalonada
       45 → 44 → 42 → 40 horas: primer caso real de vigencia temporal
-- [ ] Horas extraordinarias (arts. 30-33): recargo del 50 %, máximo diario
-- [ ] Descansos y domingos (arts. 34-40)
-- [ ] **Remuneraciones y gratificación (arts. 41-52).** Art. 47 (30 % utilidades)
+- [x] Horas extraordinarias (arts. 30-33): recargo del 50 %, máximo diario
+- [x] Descansos y domingos (arts. 34-40)
+- [x] **Remuneraciones y gratificación (arts. 41-52).** Art. 47 (30 % utilidades)
       vs. art. 50 (25 % con tope 4,75 IMM): dos regímenes alternativos
-- [ ] Protección de remuneraciones (arts. 54-62): descuentos y sus límites
-- [ ] Teletrabajo (arts. 152 quáter G y ss.)
+- [x] Protección de remuneraciones (arts. 54-62): descuentos y sus límites
+- [x] Teletrabajo (arts. 152 quáter G y ss.)
 
 ## Fase 2 — Término del contrato (cerrar el capítulo)
 
-- [ ] Art. 159 n°5: obra o faena e indemnización proporcional
-- [ ] Art. 160: causales disciplinarias (como conceptos abiertos)
-- [ ] **Art. 162: aviso y nulidad del despido** (cotizaciones impagas):
+- [x] Art. 159 n°5: obra o faena e indemnización proporcional
+- [x] Art. 160: causales disciplinarias (como conceptos abiertos)
+- [x] **Art. 162: aviso y nulidad del despido** (cotizaciones impagas):
       remuneraciones hasta la convalidación
-- [ ] Art. 168: plazo de caducidad (60 días hábiles, suspensión, máximo 90)
-- [ ] Arts. 169-178: pago, finiquito, compatibilidad de indemnizaciones (art. 176)
+- [x] Art. 168: plazo de caducidad (60 días hábiles, suspensión, máximo 90)
+- [x] Arts. 169-178: pago, finiquito, compatibilidad de indemnizaciones (art. 176)
 
 ## Fase 3 — Código del Trabajo, Libros II a V
 
-- [ ] Libro II: protección a la maternidad (pre/postnatal, fuero, sala cuna)
-- [ ] Libro II: Ley Karin (acoso laboral y sexual, procedimiento y plazos)
-- [ ] Libro III: sindicatos (quórums de constitución, fuero sindical)
-- [ ] Libro IV: negociación colectiva (plazos, votación de huelga, servicios mínimos)
-- [ ] Libro V: procedimiento laboral (plazos, recursos)
+- [x] Libro II: protección a la maternidad (pre/postnatal, fuero, sala cuna)
+- [x] Libro II: Ley Karin (acoso laboral y sexual, procedimiento y plazos)
+- [x] Libro III: sindicatos (quórums de constitución, fuero sindical)
+- [x] Libro IV: negociación colectiva (plazos, votación de huelga, servicios mínimos)
+- [x] Libro V: procedimiento laboral (plazos, recursos)
 
 ## Fase 3b — Constitución (después del Libro I)
 
@@ -75,13 +75,13 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [x] Jerarquía de normas en el núcleo: rango de cada norma y un tipo de
       conflicto "posible inconstitucionalidad" cuando una ley contradice la
       Constitución
-- [ ] Cruces del art. 19 con el Código del Trabajo: libertad de trabajo (n.º 16)
+- [x] Cruces del art. 19 con el Código del Trabajo: libertad de trabajo (n.º 16)
       y derecho de sindicación (n.º 19), empezando por los hallazgos de los arts.
       227 (caducidad del sindicato en empresas pequeñas) y 152 quáter J
 - [x] Quórums de aprobación de leyes y de reformas constitucionales, modelados
       por fecha (verificados en la fuente, porque cambiaron en reformas recientes)
 
-- [~] Sentencias del Tribunal Constitucional (3 registradas) (después del art. 19 n.º 16):
+- [x] Sentencias del Tribunal Constitucional (3 registradas) (después del art. 19 n.º 16):
       cumplimiento de plazos y quórums del procedimiento, conexión con las
       lecturas ya formalizadas, coherencia entre sentencias y validez lógica
       del razonamiento declarado. Empezar por sentencias sobre artículos ya
@@ -89,11 +89,11 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 
 ## Fase 4 — Cruce entre leyes (donde están las contradicciones reales)
 
-- [ ] **Seguro de cesantía (Ley 19.728):** imputación del aporte del empleador a la
+- [x] **Seguro de cesantía (Ley 19.728):** imputación del aporte del empleador a la
       indemnización del art. 163
-- [ ] Ley 16.744 (accidentes del trabajo) vs. licencias y despido
-- [ ] Ley 21.561 vs. jornadas especiales y excepciones del art. 22
-- [ ] Verificador de reformas: probar qué casos cambian entre dos versiones de un artículo
+- [x] Ley 16.744 (accidentes del trabajo) vs. licencias y despido
+- [x] Ley 21.561 vs. jornadas especiales y excepciones del art. 22
+- [x] Verificador de reformas: probar qué casos cambian entre dos versiones de un artículo
 - [ ] Búsqueda automática de conflictos entre normas de distintas leyes sobre los
       mismos hechos
 
