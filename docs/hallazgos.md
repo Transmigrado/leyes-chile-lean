@@ -484,3 +484,18 @@ Cifras del texto consolidado, que rige por completo desde el 26-4-2028.
   sigue operando.
 - **Despido por invalidez (art. 161 bis):** el incremento del 50 % queda entre
   el 30 % del despido económico injustificado y el 80 % del disciplinario.
+
+## Negociación colectiva (`Trabajo/NegociacionColectiva.lean`)
+
+- **Art. 337: con prórroga, la aceptación tácita puede no existir.** El texto
+  excluye la aceptación del día 20 si hubo prórroga y dice que "la sanción"
+  operará al día siguiente de vencida. Si "la sanción" es la aceptación tácita,
+  opera ese día (día 21 con prórroga completa, pero día 14 con una prórroga de 3
+  días: la prórroga puede adelantar la aceptación). Si es sólo la multa, con
+  prórroga el silencio del empleador nunca vale aceptación.
+- **Art. 324: un contrato colectivo puede regir menos de dos años.** La duración
+  mínima se cuenta desde el vencimiento del anterior, pero si hubo huelga el
+  contrato sólo rige desde su firma: con 30 días de huelga, un contrato de dos
+  años rige 700 días.
+- **Arts. 348 y 350:** la huelga empieza siempre después de vencido el
+  instrumento, entre uno y cinco días después.
