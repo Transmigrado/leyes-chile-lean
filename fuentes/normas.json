@@ -63,5 +63,11 @@
     "rol": "modificatoria",
     "modifica": "codigo-trabajo",
     "idNorma": 1200096
+  },
+  {
+    "id": "ley-19728",
+    "nombre": "Ley 19.728: Seguro obligatorio de cesantía (2001)",
+    "idLey": 19728,
+    "rol": "complementaria"
   }
 ]
