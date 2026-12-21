@@ -59,14 +59,14 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **14**: LeyesChile/Trabajo/Jornada.lean
 - **19**: LeyesChile/Cruces/Nacionalidad.lean
 - **20**: LeyesChile/Cruces/Nacionalidad.lean
-- **22**: LeyesChile/Cruces/JornadasEspeciales.lean, LeyesChile/Trabajo/Jornada.lean
+- **22**: LeyesChile/Cruces/JornadasEspeciales.lean, LeyesChile/Trabajo/Jornada.lean, LeyesChile/Verificador/Reformas.lean
 - **25**: LeyesChile/Cruces/JornadasEspeciales.lean
-- **28**: LeyesChile/Trabajo/Jornada.lean
+- **28**: LeyesChile/Trabajo/Jornada.lean, LeyesChile/Verificador/Reformas.lean
 - **29**: LeyesChile/Trabajo/Jornada.lean
 - **30**: LeyesChile/Trabajo/Jornada.lean
-- **31**: LeyesChile/Trabajo/HorasExtra.lean, LeyesChile/Trabajo/Jornada.lean
+- **31**: LeyesChile/Trabajo/HorasExtra.lean, LeyesChile/Trabajo/Jornada.lean, LeyesChile/Verificador/Reformas.lean
 - **32**: LeyesChile/Trabajo/HorasExtra.lean, LeyesChile/Trabajo/Jornada.lean
-- **34**: LeyesChile/Trabajo/HorasExtra.lean
+- **34**: LeyesChile/Trabajo/HorasExtra.lean, LeyesChile/Verificador/Reformas.lean
 - **36**: LeyesChile/Trabajo/Descansos.lean
 - **38**: LeyesChile/Trabajo/Descansos.lean
 - **39**: LeyesChile/Trabajo/Descansos.lean
@@ -112,7 +112,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **38-bis**: LeyesChile/Trabajo/Descansos.lean
 - **161-bis**: LeyesChile/Cruces/LicenciaDespido.lean
 - **197-bis**: LeyesChile/Trabajo/Maternidad.lean
-- **152-quater-j**: LeyesChile/Trabajo/HorasExtra.lean
+- **152-quater-j**: LeyesChile/Trabajo/HorasExtra.lean, LeyesChile/Verificador/Reformas.lean
 - **152-quater-y**: LeyesChile/Cruces/JornadasEspeciales.lean
 - **t7**: LeyesChile/Trabajo/Despido.lean
 - **t23**: LeyesChile/Trabajo/ObraFaena.lean
