@@ -1,0 +1,4471 @@
+[
+ {
+  "articulo": "303",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "negociar_de_buena_fe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes deben negociar de buena fe, respetando obligaciones y plazos y sin obstaculizar el entendimiento."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "considerar_unico_empleador",
+    "condiciones": [
+     "direccion_laboral_comun"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "3"
+    ],
+    "resumen": "Para negociar, la calidad de empleador único entre varias empresas se determina según el artículo 3."
+   }
+  ]
+ },
+ {
+  "articulo": "304",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se puede negociar colectivamente en empresas privadas y en las que el Estado tenga aportes o participación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "empresa_dependiente_ministerio_defensa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No hay negociación colectiva en empresas dependientes de Defensa ni donde leyes especiales la prohíban."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "presupuesto_financiado_mas_50_porcentaje_por_estado"
+    ],
+    "excepciones": [
+     "establecimiento_particular_subvencionado",
+     "establecimiento_tecnico_profesional_dl_3166"
+    ],
+    "remite_a": [],
+    "cantidad": "50 porcentaje",
+    "resumen": "Tampoco en entidades financiadas por el Estado en más de la mitad en alguno de los dos últimos años."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "establecimiento_particular_subvencionado"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "dl-3476",
+     "dl-3166"
+    ],
+    "resumen": "La exclusión por financiamiento estatal no alcanza a colegios subvencionados ni a liceos técnicos administrados por corporaciones."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "competencia",
+    "sujeto": "ministerio",
+    "conducta": "determinar_negociacion_por_establecimiento",
+    "condiciones": [
+     "empresa_con_participacion_estatal_mayoritaria"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Ministerio de Economía fija en qué empresas con mayoría estatal se negocia por establecimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "305",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "trabajador_con_facultades_generales_de_administracion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No negocian colectivamente quienes representan al empleador con facultades generales de administración."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "personal_de_confianza_con_mando_superior"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En micro y pequeña empresa, tampoco el personal de confianza con cargos superiores de mando."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "dejar_constancia_impedimento_negociar_en_contrato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El impedimento debe constar por escrito en el contrato; si no consta, el trabajador puede negociar."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "trabajador",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "sin_constancia_en_contrato"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "A falta de constancia escrita, se entiende que el trabajador está habilitado para negociar."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "reclamar_impedimento_negociar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "504"
+    ],
+    "cantidad": "15 dias_corridos",
+    "resumen": "El trabajador o su sindicato pueden reclamar a la Inspección; lo resuelto se impugna judicialmente en 15 días."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "excusarse_negociar_con_aprendices",
+    "condiciones": [
+     "micro_pequena_o_mediana_empresa",
+     "contrato_de_aprendizaje"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las mipymes pueden excusarse de negociar con trabajadores con contrato de aprendizaje."
+   }
+  ]
+ },
+ {
+  "articulo": "306",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "definir_materias_negociacion_colectiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Son materia de negociación los asuntos de interés común, en especial remuneraciones, beneficios y condiciones de trabajo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_materias_adicionales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden negociarse acuerdos de conciliación familiar, igualdad de género, capacitación, bienestar y solución de controversias."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_acuerdos_extension_y_pactos_especiales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "322"
+    ],
+    "resumen": "También pueden negociarse acuerdos de extensión y pactos sobre condiciones especiales de trabajo."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "negociar_facultades_de_administracion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No se negocian materias que limiten la facultad del empleador de organizar y dirigir la empresa, ni materias ajenas."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "empresa_principal",
+    "conducta": "ejecutar_servicio_subcontratado_en_huelga",
+    "condiciones": [
+     "huelga_en_contratista"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante huelga en contratista, la empresa principal puede ejecutar por sí o por tercero el servicio interrumpido."
+   }
+  ]
+ },
+ {
+  "articulo": "307",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "estar_afecto_a_mas_de_un_contrato_colectivo",
+    "condiciones": [
+     "mismo_empleador"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un trabajador no puede regirse por dos contratos colectivos con el mismo empleador."
+   }
+  ]
+ },
+ {
+  "articulo": "308",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "micro_o_pequena_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "18 meses",
+    "resumen": "Sólo se negocia tras 18, 12 o 6 meses de actividad según sea micro/pequeña, mediana o gran empresa."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "mediana_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "12 meses",
+    "resumen": "En la mediana empresa el plazo mínimo de funcionamiento para negociar es de 12 meses."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "6 meses",
+    "resumen": "En la gran empresa el plazo mínimo de funcionamiento para negociar es de 6 meses."
+   }
+  ]
+ },
+ {
+  "articulo": "309",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_negociacion",
+    "condiciones": [
+     "afiliado_sindicato_en_negociacion_reglada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias_corridos",
+    "resumen": "Los afiliados gozan de fuero desde 10 días antes del proyecto hasta 30 días después del contrato o fallo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_negociacion",
+    "condiciones": [
+     "afiliacion_durante_negociacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "Quien se afilia durante el proceso goza de fuero desde que se comunica su afiliación al empleador."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "solicitar_desafuero",
+    "condiciones": [
+     "contrato_plazo_fijo_u_obra_vence_durante_fuero"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No se requiere desafuero si el contrato a plazo u obra vence durante el periodo de fuero."
+   }
+  ]
+ },
+ {
+  "articulo": "310",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "acceder_beneficios_instrumento_colectivo",
+    "condiciones": [
+     "afiliado_sindicato_suscriptor"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El afiliado se rige por el instrumento que suscribió su sindicato mientras esté vigente y accede a sus beneficios."
+   }
+  ]
+ },
+ {
+  "articulo": "311",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "nulidad",
+    "sujeto": "partes",
+    "conducta": "disminuir_beneficios_instrumento_colectivo_por_contrato_individual",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El contrato individual no puede reducir lo que corresponde al trabajador según su instrumento colectivo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "reemplazar_clausulas_contrato_individual",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las cláusulas del instrumento colectivo sustituyen en lo pertinente a las del contrato individual."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "modificar_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El instrumento colectivo vigente sólo se modifica por acuerdo del empleador y los sindicatos que lo firmaron."
+   }
+  ]
+ },
+ {
+  "articulo": "312",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "computar_plazos_libro_iv",
+    "condiciones": [],
+    "excepciones": [
+     "351"
+    ],
+    "remite_a": [
+     "351"
+    ],
+    "resumen": "Los plazos del Libro IV son de días corridos, salvo los de la mediación obligatoria."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "computar_plazos_libro_iv",
+    "condiciones": [
+     "vencimiento_en_dia_inhabil"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si un plazo vence en sábado, domingo o festivo, se prorroga al siguiente día hábil."
+   }
+  ]
+ },
+ {
+  "articulo": "313",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "actuar_como_ministro_de_fe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Además de inspectores, actúan como ministros de fe notarios, oficiales del Registro Civil, funcionarios designados y secretarios municipales."
+   }
+  ]
+ },
+ {
+  "articulo": "314",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_no_reglado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Empleadores y sindicatos pueden negociar en cualquier momento, sin procedimiento, condiciones por tiempo determinado."
+   }
+  ]
+ },
+ {
+  "articulo": "315",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_financiera_sindicato",
+    "condiciones": [
+     "gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "La gran empresa entrega anualmente a sus sindicatos balance y estados financieros dentro de 30 días de disponibles."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_financiera_sindicato",
+    "condiciones": [
+     "gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "También entrega la información pública que debe dar a la Superintendencia, dentro de 30 días."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_financiera_sindicato",
+    "condiciones": [
+     "gran_empresa",
+     "sindicato_nuevo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "225"
+    ],
+    "cantidad": "30 dias_corridos",
+    "resumen": "Para sindicatos nuevos, el plazo de 30 días se cuenta desde la comunicación de su constitución."
+   }
+  ]
+ },
+ {
+  "articulo": "316",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_para_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La empresa debe entregar a sindicatos con derecho a negociar la información necesaria para preparar la negociación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_para_negociacion",
+    "condiciones": [
+     "gran_o_mediana_empresa",
+     "requerimiento_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "315",
+     "318"
+    ],
+    "cantidad": "90 dias_corridos",
+    "resumen": "Grandes y medianas empresas, a solicitud dentro de 90 días previos al vencimiento, entregan planillas, beneficios, costos e inversiones."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "sindicato",
+    "conducta": "solicitar_informacion_para_negociacion",
+    "condiciones": [
+     "micro_o_pequena_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "90 dias_corridos",
+    "resumen": "En micro y pequeña empresa el sindicato sólo pide planillas de socios y la información de las letras b) y c)."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "solicitar_planilla_remuneraciones",
+    "condiciones": [
+     "autorizacion_estatutaria_o_individual"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La planilla de remuneraciones sólo se pide si lo autorizan los estatutos o cada trabajador."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "solicitar_informacion_para_negociacion",
+    "condiciones": [
+     "sin_instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin instrumento colectivo vigente, la información puede pedirse en cualquier momento."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_para_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "La empresa tiene 30 días desde el requerimiento para entregar la información."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "derecho",
+    "sujeto": "comision_negociadora",
+    "conducta": "solicitar_informacion_para_negociacion",
+    "condiciones": [
+     "grupo_negociador",
+     "autorizacion_de_representados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La comisión de un grupo negociador puede pedir planillas y beneficios de sus representados, a entregar en 5 días."
+   }
+  ]
+ },
+ {
+  "articulo": "317",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "sindicato",
+    "conducta": "solicitar_informacion_remuneraciones_por_cargo",
+    "condiciones": [
+     "gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "154"
+    ],
+    "resumen": "Sindicatos de gran empresa pueden pedir una vez al año remuneraciones por cargo según el registro del 154 N°6."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_remuneraciones_por_cargo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "La información se entrega en forma innominada dentro de 30 días."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "solicitar_informacion_remuneraciones_por_cargo",
+    "condiciones": [
+     "mediana_empresa",
+     "antes_de_negociacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En mediana empresa sólo puede pedirse como información previa a la negociación."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_remuneraciones_por_cargo",
+    "condiciones": [
+     "cinco_o_mas_trabajadores_por_cargo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "154-bis"
+    ],
+    "resumen": "Sólo se entrega si hay cinco o más trabajadores por cargo y se resguarda la reserva individual."
+   }
+  ]
+ },
+ {
+  "articulo": "318",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "entregar_informacion_financiera_sindicato",
+    "condiciones": [
+     "micro_pequena_o_mediana_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "Las mipymes entregan anualmente a sus sindicatos los ingresos y egresos declarados al SII, dentro de 30 días de la declaración."
+   }
+  ]
+ },
+ {
+  "articulo": "319",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "sindicato",
+    "conducta": "requerir_informacion_via_administrativa",
+    "condiciones": [
+     "incumplimiento_entrega_informacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el empleador no entrega la información, el sindicato puede pedir a la Inspección que lo requiera."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "sindicato",
+    "conducta": "requerir_informacion_via_judicial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "504"
+    ],
+    "resumen": "Fracasada la gestión administrativa, el sindicato puede acudir al tribunal laboral."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "ordenar_entrega_informacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal ordena en su primera resolución la entrega de la información bajo apercibimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "320",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "definir_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Define instrumento colectivo como convención que fija condiciones comunes de trabajo por tiempo determinado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "definir_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "385"
+    ],
+    "resumen": "El fallo arbitral también es un instrumento colectivo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "registrar_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Los instrumentos colectivos constan por escrito y se registran en la Inspección dentro de 5 días."
+   }
+  ]
+ },
+ {
+  "articulo": "321",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "incluir_menciones_minimas_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Todo instrumento colectivo debe indicar partes, estipulaciones detalladas, vigencia y si hubo acuerdo de extensión."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "constituir_comision_bipartita",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El instrumento puede crear una comisión bipartita de seguimiento o mecanismos de solución de controversias."
+   }
+  ]
+ },
+ {
+  "articulo": "322",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "comunicar_por_escrito_al_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Una comunicación al empleador, no identificada en el artículo, debe hacerse por correo electrónico con copia a la Inspección."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "pactar_extension_de_beneficios",
+    "condiciones": [
+     "trabajador_no_afiliado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden extender beneficios a no afiliados, quienes deben aceptarla y pagar total o parcialmente la cuota sindical."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "pagar_cuota_sindical",
+    "condiciones": [
+     "trabajador_no_afiliado",
+     "acepta_extension_de_beneficios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El no afiliado que accede a beneficios extendidos debe pagar la cuota fijada en el acuerdo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "pactar_extension_de_beneficios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El acuerdo de extensión debe usar criterios objetivos, generales y no arbitrarios."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "aplicar_reajuste_ipc_a_todos",
+    "condiciones": [
+     "reajuste_ipc_incluido_en_respuesta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador puede aplicar a todos el reajuste por IPC pactado, si lo incluyó en su respuesta al proyecto."
+   }
+  ]
+ },
+ {
+  "articulo": "323",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_libremente_a_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El trabajador puede afiliarse y desafiliarse libremente de cualquier sindicato."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "pagar_cuota_sindical",
+    "condiciones": [
+     "cambio_o_desafiliacion_sindical",
+     "instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quien cambia o deja su sindicato sigue afecto a su instrumento vigente y paga la cuota íntegra hasta su término."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "permanecer_afecto_a_negociacion",
+    "condiciones": [
+     "negociacion_iniciada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Iniciada la negociación, los involucrados quedan afectos a ella y al instrumento que resulte."
+   }
+  ]
+ },
+ {
+  "articulo": "324",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "fijar_duracion_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 anios",
+    "resumen": "Contratos colectivos, acuerdos de grupo negociador y fallos arbitrales duran entre dos y tres años."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "fijar_duracion_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La vigencia corre desde el día siguiente al vencimiento del anterior o, sin anterior, desde la suscripción."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "fijar_duracion_instrumento_colectivo",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "45 dias_corridos",
+    "resumen": "Si hubo huelga, la vigencia corre desde la firma o reanudación, aunque la duración se cuente desde el vencimiento previo o el día 45."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "fijar_duracion_instrumento_colectivo",
+    "condiciones": [
+     "convenio_colectivo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 anios",
+    "resumen": "Los convenios colectivos tienen la duración que pacten las partes, con un máximo de tres años."
+   }
+  ]
+ },
+ {
+  "articulo": "325",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "mantener_clausulas_tras_extincion_instrumento",
+    "condiciones": [
+     "instrumento_colectivo_extinguido"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extinguido el instrumento, sus cláusulas pasan a los contratos individuales, salvo reajustes, incrementos, derechos colectivos y pactos especiales."
+   }
+  ]
+ },
+ {
+  "articulo": "326",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "ejecutar_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "463"
+    ],
+    "resumen": "Las copias del instrumento con obligaciones líquidas y exigibles tienen mérito ejecutivo ante cobranza laboral."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "sancionar_incumplimiento_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "506",
+     "503"
+    ],
+    "resumen": "La Inspección multa el incumplimiento del instrumento colectivo según el artículo 506."
+   }
+  ]
+ },
+ {
+  "articulo": "327",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La negociación reglada comienza con la presentación del proyecto de contrato colectivo al empleador."
+   }
+  ]
+ },
+ {
+  "articulo": "328",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El proyecto debe indicar cláusulas, vigencia, comisión negociadora, domicilios y la nómina de afiliados."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "fundamentar_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sindicato puede explicar y documentar los fundamentos de su propuesta."
+   }
+  ]
+ },
+ {
+  "articulo": "329",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "entregar_copia_proyecto_a_inspeccion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Copia del proyecto con constancia de recepción del empleador se entrega a la Inspección dentro de 5 días."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "requerir_notificacion_proyecto_a_inspeccion",
+    "condiciones": [
+     "empleador_rehusa_recibir_proyecto"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias_corridos",
+    "resumen": "Si el empleador se niega a recibir, el sindicato pide a la Inspección en 3 días que lo notifique."
+   }
+  ]
+ },
+ {
+  "articulo": "330",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "comision_negociadora",
+    "conducta": "representar_sindicato_en_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La comisión negociadora sindical, formada por el directorio, representa al sindicato; si son varios, por los directores designados."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "designar_asesores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los sindicatos pueden designar hasta tres asesores para asistir a las negociaciones."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "integrar_trabajadora_en_comision_negociadora",
+    "condiciones": [
+     "sindicato_con_afiliacion_femenina",
+     "comision_sin_trabajadoras"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si hay afiliadas y ninguna mujer en la comisión, debe integrarse una representante elegida según estatutos o asamblea."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "integrar_trabajadora_en_comision_negociadora",
+    "condiciones": [
+     "micro_o_pequena_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En micro y pequeña empresa la trabajadora reemplaza a uno de los integrantes por derecho propio."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_fuero_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "309"
+    ],
+    "cantidad": "90 dias_corridos",
+    "resumen": "El fuero de la trabajadora así integrada se extiende hasta 90 días tras el contrato o fallo arbitral."
+   }
+  ]
+ },
+ {
+  "articulo": "331",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_durante_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "323"
+    ],
+    "resumen": "Iniciada la negociación, el no afiliado puede afiliarse y queda incorporado a ella, salvo la regla del 323."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_durante_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Sólo se incorporan quienes se afilien hasta el quinto día desde la presentación del proyecto."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "informar_nuevas_afiliaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 dias_corridos",
+    "resumen": "El sindicato informa al empleador las nuevas afiliaciones dentro de 2 días."
+   }
+  ]
+ },
+ {
+  "articulo": "332",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [
+     "sin_instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "308"
+    ],
+    "resumen": "Sin instrumento vigente, el sindicato puede presentar proyecto en cualquier tiempo, respetando el 308."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "fijar_periodo_sin_negociacion",
+    "condiciones": [
+     "sin_instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "60 dias_corridos",
+    "resumen": "Sin instrumento vigente, la empresa puede fijar hasta 60 días al año en que no se inicia negociación."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "comunicar_periodo_sin_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "12 meses",
+    "resumen": "Esa declaración se comunica a la Inspección y a los trabajadores y rige doce meses."
+   }
+  ]
+ },
+ {
+  "articulo": "333",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [
+     "instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "60 dias_corridos",
+    "resumen": "Con instrumento vigente, el proyecto se presenta entre 60 y 45 días antes de su vencimiento."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [
+     "presentacion_anticipada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "60 dias_corridos",
+    "resumen": "El proyecto presentado anticipadamente se tiene por presentado 60 días antes del vencimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "334",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "mantener_clausulas_tras_extincion_instrumento",
+    "condiciones": [
+     "proyecto_no_presentado_o_tardio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin proyecto oportuno, el instrumento se extingue al vencer y sus cláusulas subsisten en los contratos, con las exclusiones del 325."
+   }
+  ]
+ },
+ {
+  "articulo": "335",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "responder_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias_corridos",
+    "resumen": "El empleador responde al proyecto dentro de 10 días, prorrogables de común acuerdo por 10 más."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "responder_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La respuesta debe abordar todas las cláusulas propuestas e indicar un correo electrónico."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "fundamentar_respuesta_proyecto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador puede explicar y documentar los fundamentos de su respuesta."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "designar_comision_negociadora_empresa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "330"
+    ],
+    "resumen": "El empleador designa una comisión negociadora de hasta tres apoderados de la empresa y puede nombrar asesores."
+   }
+  ]
+ },
+ {
+  "articulo": "336",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "incluir_piso_negociacion_en_respuesta",
+    "condiciones": [
+     "instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con instrumento vigente, el piso son sus mismas estipulaciones, excluidos reajustes, incrementos, pactos especiales, bonos de firma y extensión."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_beneficios_inferiores_a_los_habituales",
+    "condiciones": [
+     "sin_instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin instrumento vigente, la respuesta es el piso y no puede ofrecer menos que los beneficios regulares ya otorgados."
+   }
+  ]
+ },
+ {
+  "articulo": "337",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "responder_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "406"
+    ],
+    "resumen": "La falta de respuesta oportuna se sanciona con multa según el inciso primero del artículo 406."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "empleador",
+    "conducta": "aceptar_proyecto_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [
+     "prorroga_acordada_335"
+    ],
+    "remite_a": [
+     "335"
+    ],
+    "cantidad": "20 dias_corridos",
+    "resumen": "Si al día 20 no hay respuesta, se entiende aceptado el proyecto, salvo prórroga acordada."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "presuncion",
+    "sujeto": "empleador",
+    "conducta": "incluir_piso_negociacion_en_respuesta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si la respuesta omite el piso de la negociación, éste se entiende incorporado."
+   }
+  ]
+ },
+ {
+  "articulo": "338",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "remitir_respuesta_a_inspeccion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "El empleador envía copia de la respuesta a la Inspección dentro de 5 días, con comprobante de recepción."
+   }
+  ]
+ },
+ {
+  "articulo": "339",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "empleador",
+    "conducta": "impugnar_nomina_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador puede impugnar la inclusión de trabajadores en la nómina por no ajustarse al Código."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "partes",
+    "conducta": "reclamar_proyecto_o_respuesta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden reclamar contra el proyecto o la respuesta por infracción al Libro IV."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "reclamar_proyecto_o_respuesta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "306"
+    ],
+    "resumen": "No cabe reclamar que la otra parte infringió los límites materiales de la negociación."
+   }
+  ]
+ },
+ {
+  "articulo": "340",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "resolver_impugnaciones_y_reclamaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "339"
+    ],
+    "resumen": "La Inspección tramita las impugnaciones y reclamaciones del artículo anterior."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "impugnar_nomina_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador formula todas sus impugnaciones en la respuesta al proyecto, con antecedentes."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "comision_negociadora",
+    "conducta": "reclamar_proyecto_o_respuesta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La comisión sindical reclama en una sola presentación dentro de 5 días desde la respuesta."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "citar_audiencia_reclamaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La Inspección cita a audiencia dentro de 5 días por correo electrónico."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "resolver_impugnaciones_y_reclamaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "El inspector resuelve en 5 días; si afecta a más de mil trabajadores, resuelve el Director del Trabajo."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "interponer_reposicion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "504"
+    ],
+    "cantidad": "3 dias_corridos",
+    "resumen": "Sólo procede reposición en tres días, resuelta en tres y reclamable judicialmente en cinco."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "continuar_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las impugnaciones y reclamaciones no suspenden la negociación colectiva."
+   }
+  ]
+ },
+ {
+  "articulo": "341",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "reunirse_para_negociar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tras la respuesta, las partes se reúnen libremente y sin formalidades para buscar acuerdo directo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_materias_adicionales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden negociar todo lo del proyecto y la respuesta, otras materias acordadas y modificar el piso."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "rebajar_piso_negociacion",
+    "condiciones": [
+     "condiciones_economicas_lo_justifican"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "336"
+    ],
+    "resumen": "Pueden acordar rebajar el piso si la situación económica de la empresa lo justifica."
+   }
+  ]
+ },
+ {
+  "articulo": "342",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "comision_negociadora",
+    "conducta": "suscribir_contrato_con_piso_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En cualquier momento, incluso en huelga, la comisión sindical puede exigir firmar contrato con el piso de la negociación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "negarse_a_suscribir_piso_negociacion",
+    "condiciones": [],
+    "excepciones": [
+     "341"
+    ],
+    "remite_a": [
+     "341"
+    ],
+    "cantidad": "18 meses",
+    "resumen": "El empleador no puede rechazarlo salvo piso rebajado; ese contrato dura 18 meses desde la comunicación."
+   }
+  ]
+ },
+ {
+  "articulo": "343",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "partes",
+    "conducta": "solicitar_asistencia_tecnica",
+    "condiciones": [
+     "micro_o_pequena_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En micro, pequeña o mediana empresa que negocia por primera vez, las partes pueden pedir asistencia técnica a la Dirección."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "informar_procedimiento_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección informa procedimiento, plazos, derechos y obligaciones de la negociación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "asistir_reunion_asistencia_tecnica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La asistencia a la reunión de asistencia técnica es obligatoria para ambas partes."
+   }
+  ]
+ },
+ {
+  "articulo": "344",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_mediacion_voluntaria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Vencido el plazo de respuesta, las partes pueden pedir de común acuerdo mediación de la Dirección del Trabajo."
+   }
+  ]
+ },
+ {
+  "articulo": "345",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "declarar_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La huelga es un derecho de ejercicio colectivo de los trabajadores."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "reemplazar_trabajadores_en_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se prohíbe reemplazar a los trabajadores en huelga."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "trabajar_durante_huelga",
+    "condiciones": [
+     "trabajador_no_involucrado_en_huelga"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La huelga no afecta la libertad de trabajo de los no involucrados ni sus funciones convenidas."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "reemplazar_trabajadores_en_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El reemplazo es práctica desleal grave y la Inspección puede exigir el retiro inmediato de los reemplazantes."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "denunciar_reemplazo_en_huelga",
+    "condiciones": [
+     "empleador_no_retira_reemplazantes"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "485",
+     "486",
+     "492"
+    ],
+    "resumen": "Si el empleador no retira reemplazantes, la Inspección lo denuncia por tutela; el tribunal ordena el retiro de inmediato."
+   }
+  ]
+ },
+ {
+  "articulo": "346",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "presentar_ultima_oferta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 dias_corridos",
+    "resumen": "El empleador puede presentar una última oferta firmada, al menos 2 días antes del periodo de votación de huelga."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "empleador",
+    "conducta": "presentar_ultima_oferta",
+    "condiciones": [
+     "sin_ultima_oferta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin última oferta, vale la propuesta formal más cercana al plazo o, en su defecto, la respuesta."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "informar_ultima_oferta_a_trabajadores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador puede comunicar por escrito la última oferta a todos los trabajadores involucrados."
+   }
+  ]
+ },
+ {
+  "articulo": "347",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "comision_negociadora",
+    "conducta": "convocar_votacion_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La comisión sindical convoca a votar la huelga con al menos 5 días de anticipación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "votar_huelga",
+    "condiciones": [
+     "votacion_frustrada_por_causa_ajena"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Si la votación falla por causas ajenas al sindicato, tiene 5 días adicionales."
+   }
+  ]
+ },
+ {
+  "articulo": "348",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "votar_huelga",
+    "condiciones": [
+     "instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Con instrumento vigente, la huelga se vota en sus últimos cinco días de vigencia."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "votar_huelga",
+    "condiciones": [
+     "sin_instrumento_colectivo_vigente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "45 dias_corridos",
+    "resumen": "Sin instrumento vigente, se vota en los últimos cinco de los 45 días desde la presentación del proyecto."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "postergar_votacion_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden ampliar la negociación y postergar la votación, prorrogando el contrato; el acuerdo escrito va a la Inspección."
+   }
+  ]
+ },
+ {
+  "articulo": "349",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "facilitar_votacion_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "255"
+    ],
+    "resumen": "El empleador facilita la votación de huelga y otorga los permisos necesarios."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "comision_negociadora",
+    "conducta": "organizar_votacion_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La comisión sindical organiza la votación sin alterar el funcionamiento normal de la empresa."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "realizar_asambleas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El día de la votación el sindicato puede hacer asambleas."
+   }
+  ]
+ },
+ {
+  "articulo": "350",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "votar_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La votación es personal, secreta, ante ministro de fe, con votos por última oferta o huelga."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "votar_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "50 porcentaje",
+    "resumen": "Huelga o última oferta requieren mayoría absoluta de los representados, descontando ausentes por licencia, feriado o trabajo externo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "hacer_efectiva_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Aprobada, la huelga se hace efectiva al inicio de la jornada del quinto día siguiente."
+   }
+  ]
+ },
+ {
+  "articulo": "351",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_mediacion_obligatoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "4 dias_corridos",
+    "resumen": "Dentro de 4 días de acordada la huelga, cualquier parte puede pedir mediación obligatoria del Inspector."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "citar_partes_mediacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Inspector puede citar a las partes cuantas veces estime para acercar posiciones."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "terminar_mediacion_obligatoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_habiles",
+    "resumen": "Tras 5 días hábiles sin acuerdo termina la mediación y la huelga se hace efectiva; prorrogable 5 días."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "levantar_acta_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "De cada audiencia de mediación se levanta acta firmada."
+   }
+  ]
+ },
+ {
+  "articulo": "352",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "sindicato",
+    "conducta": "suscribir_contrato_con_piso_negociacion",
+    "condiciones": [
+     "votacion_sin_quorum"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "342"
+    ],
+    "cantidad": "3 dias_corridos",
+    "resumen": "Si no se alcanza quórum de huelga, el sindicato puede exigir en 3 días contrato con el piso."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "sindicato",
+    "conducta": "aceptar_ultima_oferta",
+    "condiciones": [
+     "votacion_sin_quorum"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no ejerce esa opción, se entiende que acepta la última oferta del empleador."
+   }
+  ]
+ },
+ {
+  "articulo": "353",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "354"
+    ],
+    "resumen": "Hecha efectiva la huelga, el empleador puede declarar cierre temporal total o parcial."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El cierre temporal es impedir a todos los trabajadores el acceso a la empresa una vez iniciada la huelga."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [
+     "trabajadores_negociando_en_establecimiento"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es total o parcial; el parcial exige trabajadores negociando en el establecimiento cerrado."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los establecimientos no cerrados siguen funcionando normalmente."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "305"
+    ],
+    "resumen": "El cierre no afecta a gerentes y demás trabajadores sin derecho a negociar."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "El cierre no puede exceder 30 días desde la huelga ni su término."
+   }
+  ]
+ },
+ {
+  "articulo": "354",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "declarar_lock_out",
+    "condiciones": [
+     "huelga_afecta_mas_50_porcentaje_o_paraliza_actividades_imprescindibles"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "50 porcentaje",
+    "resumen": "Sólo procede si la huelga afecta a más del 50% o paraliza actividades imprescindibles."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "calificar_procedencia_lock_out",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "504"
+    ],
+    "cantidad": "3 dias_corridos",
+    "resumen": "Ante reclamo, la Inspección califica los hechos en 3 días; su resolución es reclamable judicialmente."
+   }
+  ]
+ },
+ {
+  "articulo": "355",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "suspender_contrato_de_trabajo",
+    "condiciones": [
+     "huelga_o_lock_out"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Durante huelga o cierre, el contrato se suspende: no hay deber de trabajar ni de remunerar."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "efectuar_trabajos_temporales",
+    "condiciones": [
+     "huelga_o_lock_out"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los trabajadores en huelga o cierre pueden trabajar temporalmente fuera sin terminar el contrato."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "pagar_cotizaciones_voluntariamente",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Durante la huelga los involucrados pueden pagar voluntariamente sus cotizaciones."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "pagar_cotizaciones_previsionales",
+    "condiciones": [
+     "lock_out",
+     "trabajador_no_en_huelga"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En cierre temporal, el empleador paga las cotizaciones de los afectados que no están en huelga."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "usar_recinto_empresa_como_sede",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Durante la huelga, el local de la empresa no es sede sindical."
+   }
+  ]
+ },
+ {
+  "articulo": "356",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "presentar_nueva_oferta",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "346"
+    ],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Iniciada la huelga, la empresa puede presentar nueva oferta, votada en 5 días; aceptarla exige mayoría absoluta."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "votar_nueva_oferta",
+    "condiciones": [
+     "micro_o_pequena_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 dias_corridos",
+    "resumen": "En micro y pequeña empresa la votación de la nueva oferta es dentro de 2 días."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "presentar_nueva_oferta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "346"
+    ],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Rechazada, el empleador puede ofrecer otra tras 5 días, sucesivamente hasta su aprobación."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "votar_nueva_oferta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "350"
+    ],
+    "resumen": "El quórum se calcula con los descuentos del inciso segundo del artículo 350."
+   }
+  ]
+ },
+ {
+  "articulo": "357",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_reincorporacion_individual",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador no puede ofrecer ni aceptar reincorporaciones individuales salvo en las condiciones del artículo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "reincorporarse_individualmente",
+    "condiciones": [
+     "gran_o_mediana_empresa",
+     "ultima_oferta_con_piso_reajustado"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "346"
+    ],
+    "cantidad": "16 dias_corridos",
+    "resumen": "En gran y mediana empresa, desde el día 16 de huelga si la última oferta mantiene lo vigente reajustado por IPC."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "reincorporarse_individualmente",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "ultima_oferta_con_piso_reajustado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "6 dias_corridos",
+    "resumen": "En micro y pequeña empresa, con esa oferta, desde el sexto día de huelga."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "reincorporarse_individualmente",
+    "condiciones": [
+     "sin_ultima_oferta_con_piso_reajustado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "Sin esa oferta, desde el día 30 en gran y mediana empresa, y desde el 16 en micro y pequeña."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "reincorporarse_individualmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "323"
+    ],
+    "resumen": "Quien se reincorpora lo hace según la última oferta y deja de estar afecto a la negociación en curso."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "reincorporarse_individualmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La reincorporación individual no afecta la huelga de los demás."
+   }
+  ]
+ },
+ {
+  "articulo": "358",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "reunirse_para_negociar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Durante la huelga las partes pueden reanudar negociaciones libremente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "suspender_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden suspender temporalmente la huelga por acuerdo depositado en la Inspección; también se suspende el cierre."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "terminar_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La firma del contrato colectivo pone fin de pleno derecho a la huelga."
+   }
+  ]
+ },
+ {
+  "articulo": "359",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "comision_negociadora",
+    "conducta": "proveer_servicios_minimos",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Durante la huelga la comisión sindical debe proveer personal para servicios mínimos de protección, seguridad y utilidad pública."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "pagar_remuneracion",
+    "condiciones": [
+     "integrante_equipo_emergencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El equipo de emergencia se forma con involucrados en la negociación y se remunera por el tiempo trabajado."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "comision_negociadora",
+    "conducta": "proveer_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los servicios mínimos se mantienen el tiempo necesario y para sus fines."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "contratar_servicios_minimos",
+    "condiciones": [
+     "sindicato_no_provee_equipo_emergencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el sindicato no provee el equipo, la empresa puede cubrir los servicios mínimos, incluso contratando, informando a la Inspección."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "exceder_numero_equipo_emergencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las medidas del empleador no pueden superar el número no provisto, salvo autorización fundada de la Inspección."
+   }
+  ]
+ },
+ {
+  "articulo": "360",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "calificar_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Servicios mínimos y equipos de emergencia se califican antes de iniciar la negociación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "calificar_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La calificación identifica los servicios mínimos y el número y competencias del equipo de emergencia."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proponer_calificacion_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "180 dias_corridos",
+    "resumen": "El empleador propone la calificación a todos los sindicatos al menos 180 días antes del vencimiento del instrumento."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "proponer_calificacion_servicios_minimos",
+    "condiciones": [
+     "sindicato_recien_constituido"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "225"
+    ],
+    "cantidad": "15 dias_corridos",
+    "resumen": "Sin sindicato previo, propone dentro de 15 días desde la constitución; mientras, no puede iniciarse la negociación."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [
+     "servicios_minimos_no_calificados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No puede iniciarse la negociación mientras no estén calificados los servicios mínimos requeridos."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "responder_calificacion_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias_corridos",
+    "resumen": "Los sindicatos tienen 15 días para responder la propuesta."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "acordar_calificacion_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "Las partes tienen 30 días desde la propuesta para lograr acuerdo."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "depositar_acta_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "El acuerdo consta en acta firmada por todos y se deposita en la Inspección dentro de 5 días."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "requerir_calificacion_direccion_regional",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Sin acuerdo total, cualquiera puede pedir la intervención de la Dirección Regional en 5 días."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "determinar_direccion_regional_competente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con faenas en varias regiones, decide la regional del requirente; si hay varias, la Dirección Nacional elige."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "oir_partes_y_pedir_informe_tecnico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección Regional oye a las partes, pide informe técnico al regulador y puede inspeccionar."
+   },
+   {
+    "inciso": 11,
+    "modalidad": "plazo",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "calificar_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "45 dias_corridos",
+    "resumen": "La resolución fundada se dicta en 45 días, se notifica en 5 y sólo se reclama ante el Director Nacional."
+   },
+   {
+    "inciso": 12,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "publicar_estandares_servicios_minimos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada abril la Dirección publica los estándares técnicos usados para calificar servicios mínimos."
+   },
+   {
+    "inciso": 13,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "revisar_calificacion_servicios_minimos",
+    "condiciones": [
+     "circunstancias_sobrevinientes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La calificación puede revisarse por circunstancias sobrevinientes, mediante solicitud fundada."
+   }
+  ]
+ },
+ {
+  "articulo": "361",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proponer_equipo_emergencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En su respuesta, el empleador propone qué afiliados integrarán los equipos de emergencia."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "comision_negociadora",
+    "conducta": "responder_propuesta_equipo_emergencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "48 horas",
+    "resumen": "La comisión sindical responde en 48 horas; su silencio equivale a aceptación."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "solicitar_pronunciamiento_equipo_emergencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Ante rechazo o discrepancia, el empleador pide a la Inspección resolver en 5 días; ésta resuelve en 10, sólo con reposición."
+   }
+  ]
+ },
+ {
+  "articulo": "362",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "declarar_huelga",
+    "condiciones": [
+     "empresa_servicio_esencial"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No pueden declarar huelga los trabajadores de empresas de utilidad pública o cuya paralización cause grave daño."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "ministerio",
+    "conducta": "calificar_empresas_sin_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 anios",
+    "resumen": "Cada dos años, en julio, tres ministerios califican por resolución conjunta qué empresas no pueden ir a huelga."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "formular_observaciones_calificacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias_corridos",
+    "resumen": "La contraparte tiene 15 días para formular observaciones a la solicitud."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_revision_calificacion",
+    "condiciones": [
+     "causa_sobreviniente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Una empresa calificada sólo sale de la lista por causa sobreviniente a petición de parte."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "reclamar_calificacion_ante_corte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "402"
+    ],
+    "resumen": "La resolución se publica en el Diario Oficial y se reclama ante la Corte de Apelaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "363",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "decretar_reanudacion_de_faenas",
+    "condiciones": [
+     "huelga_o_lock_out_causa_grave_dano"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal laboral puede decretar, a petición de parte, la reanudación de faenas ante huelga o cierre gravemente dañinos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "partes",
+    "conducta": "solicitar_reanudacion_de_faenas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "496",
+     "497"
+    ],
+    "resumen": "Empresas, Dirección del Trabajo o sindicatos piden la reanudación por procedimiento monitorio, sin reclamo administrativo previo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "reanudar_faenas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La reanudación se hace en las condiciones vigentes al presentarse el proyecto."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "notificar_sentencia_reanudacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "387"
+    ],
+    "resumen": "La sentencia ejecutoriada se notifica a la Dirección del Trabajo para efectos del arbitraje."
+   }
+  ]
+ },
+ {
+  "articulo": "364",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "afiliado_sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los afiliados a un sindicato interempresa pueden negociar con su empleador por el procedimiento reglado con modificaciones."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "cumplir_quorum_para_negociar",
+    "condiciones": [
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "227"
+    ],
+    "resumen": "El interempresa debe agrupar trabajadores del mismo rubro y reunir en la empresa el quórum del artículo 227."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "negociar_no_reglado",
+    "condiciones": [
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "314"
+    ],
+    "resumen": "El sindicato interempresa también puede negociar en forma no reglada."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "excusarse_negociar_con_sindicato_interempresa",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias_corridos",
+    "resumen": "En micro y pequeña empresa negociar con el interempresa es voluntario; acepte o rechace, debe manifestarlo en 10 días."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "presentar_proyecto_contrato_colectivo",
+    "condiciones": [
+     "empleador_rechaza_negociar_con_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el empleador rehúsa, los afiliados pueden negociar como sindicato de empresa, cumpliendo el quórum."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "negociar_con_sindicato_interempresa",
+    "condiciones": [
+     "gran_o_mediana_empresa",
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En mediana y gran empresa, la negociación de los afiliados se realiza por medio del sindicato interempresa."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "definicion",
+    "sujeto": "comision_negociadora",
+    "conducta": "representar_sindicato_en_negociacion",
+    "condiciones": [
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La comisión del interempresa la forman directores y delegados que trabajan en la empresa."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "designar_asesores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "330"
+    ],
+    "resumen": "Ambas partes pueden concurrir con asesores según el artículo 330."
+   }
+  ]
+ },
+ {
+  "articulo": "365",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "trabajador_eventual_temporada_u_obra"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "314"
+    ],
+    "resumen": "Eventuales, de temporada y de obra transitoria sólo negocian en forma no reglada o por este procedimiento especial."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "negociar_procedimiento_especial",
+    "condiciones": [
+     "obra_o_faena_mas_de_12_meses"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "309",
+     "345"
+    ],
+    "cantidad": "12 meses",
+    "resumen": "La empresa sólo está obligada a este procedimiento si la obra dura más de 12 meses; sin fuero ni prohibición de reemplazo."
+   }
+  ]
+ },
+ {
+  "articulo": "366",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_convenio_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El procedimiento especial comienza con un proyecto de convenio por un periodo, temporada u obra determinada."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_convenio_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "330"
+    ],
+    "resumen": "El proyecto debe identificar organización, comisión y domicilio, cláusulas, ámbito y obra o periodo."
+   }
+  ]
+ },
+ {
+  "articulo": "367",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "presentar_proyecto_convenio_colectivo",
+    "condiciones": [
+     "obra_iniciada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sindicato puede presentar el proyecto a una o más empresas una vez iniciada la obra."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "entregar_copia_proyecto_a_inspeccion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Copia firmada por la empresa se entrega a la Inspección dentro de 5 días."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "requerir_notificacion_proyecto_a_inspeccion",
+    "condiciones": [
+     "empleador_rehusa_recibir_proyecto"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias_corridos",
+    "resumen": "Si la empresa no firma, el sindicato puede pedir a la Inspección en 3 días que lo notifique."
+   }
+  ]
+ },
+ {
+  "articulo": "368",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "responder_proyecto_convenio_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "372"
+    ],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La empresa responde en 5 días con copia a la Inspección, identificándose y proponiendo cláusulas, incluso pactos especiales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "decidir_negociacion_conjunta_o_separada",
+    "condiciones": [
+     "proyecto_a_varias_empresas"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el proyecto se dirige a varias empresas, cada una decide y comunica si negocia conjunta o separadamente."
+   }
+  ]
+ },
+ {
+  "articulo": "369",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "reunirse_para_negociar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes se reúnen cuantas veces sea necesario, con asesores, para lograr acuerdo."
+   }
+  ]
+ },
+ {
+  "articulo": "370",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_mediacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cualquier parte puede pedir mediación de la Inspección; la asistencia a las audiencias es obligatoria."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "mediar_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_habiles",
+    "resumen": "La mediación dura 5 días hábiles, prorrogables de común acuerdo."
+   }
+  ]
+ },
+ {
+  "articulo": "371",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "incorporar_convenio_a_contratos_individuales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El convenio integra los contratos individuales de los afiliados, incluidos los que se afilien después."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "registrar_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Los convenios colectivos se registran en la Inspección dentro de 5 días."
+   }
+  ]
+ },
+ {
+  "articulo": "372",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "pactar_condiciones_especiales_de_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "374"
+    ],
+    "resumen": "Los convenios del procedimiento especial pueden incluir pactos sobre condiciones especiales de trabajo."
+   }
+  ]
+ },
+ {
+  "articulo": "373",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_convenio_provision_puestos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "142"
+    ],
+    "resumen": "Los convenios de provisión de puestos de trabajo portuarios pueden negociarse por este procedimiento."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "extender_remuneracion_convenio_provision",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "142"
+    ],
+    "resumen": "El convenio beneficia a afiliados en nómina; a los no incluidos sólo se extiende la remuneración del turno, salvo acuerdo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "negociar_convenio_provision_puestos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "142"
+    ],
+    "resumen": "El contenido de estos convenios se rige íntegramente por el artículo 142."
+   }
+  ]
+ },
+ {
+  "articulo": "374",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "pactar_condiciones_especiales_de_trabajo",
+    "condiciones": [
+     "afiliacion_sindical_30_porcentaje_o_mas"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 porcentaje",
+    "resumen": "Con afiliación de al menos 30%, los sindicatos pueden acordar pactos sobre condiciones especiales de trabajo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "aprobar_pacto_condiciones_especiales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se pactan en forma directa y se aprueban según estatutos o por mayoría absoluta en asamblea ante ministro de fe."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "pactar_condiciones_especiales_de_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 anios",
+    "resumen": "Los pactos duran como máximo tres años."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "aplicar_pacto_condiciones_especiales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se aplican a los representados por los sindicatos firmantes, salvo exclusión expresa de quienes lo pidan."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "aplicar_pacto_condiciones_especiales",
+    "condiciones": [
+     "trabajador_no_afiliado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Aplicarlos a no afiliados requiere su consentimiento expreso y escrito."
+   }
+  ]
+ },
+ {
+  "articulo": "376",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "pactar_jornada_mixta_responsabilidades_familiares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los sindicatos pueden pactar jornadas que combinen trabajo presencial y remoto para trabajadores con responsabilidades familiares."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "responder_solicitud_pacto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "El trabajador lo pide por escrito; el empleador responde por escrito en 30 días y puede aceptar o rechazar."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "suscribir_anexo_contrato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Aceptada la solicitud, se firma anexo con lugar, ajustes de jornada, sistemas de control y duración."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "volver_a_condiciones_originales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "El trabajador puede volver unilateralmente a sus condiciones originales avisando con 30 días."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "pactar_jornada_mixta_responsabilidades_familiares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estos pactos pueden extenderse a estudiantes, mujeres, personas con discapacidad u otras categorías acordadas."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "pactar_reduccion_jornada_vacaciones_escolares",
+    "condiciones": [
+     "cuidador_menor_14_o_dependiente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden pactar que cuidadores de menores de 14 o dependientes reduzcan transitoriamente su jornada en vacaciones escolares."
+   }
+  ]
+ },
+ {
+  "articulo": "377",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "registrar_pacto_condiciones_especiales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "El empleador registra electrónicamente el pacto ante la Dirección dentro de 5 días."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "regular_registro_pactos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Director del Trabajo fija por resolución la forma del registro y normas de verificación."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "publicar_modelos_de_pacto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección pone a disposición modelos tipo de pactos."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_pactos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La fiscalización de los pactos corresponde a la Dirección del Trabajo."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "dejar_sin_efecto_pacto",
+    "condiciones": [
+     "pacto_incumple_requisitos_o_seguridad"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "446"
+    ],
+    "resumen": "El Director puede dejar sin efecto pactos que incumplan requisitos o infrinjan gravemente normas de seguridad; reclamable judicialmente."
+   }
+  ]
+ },
+ {
+  "articulo": "377-bis",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:mediador",
+    "conducta": "definir_mediacion_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Define mediación laboral como sistema en que un tercero imparcial sin poder decisorio ayuda a las partes a acordar."
+   }
+  ]
+ },
+ {
+  "articulo": "378",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "designar_mediador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-2-1967:29"
+    ],
+    "resumen": "Hay mediación voluntaria si las partes piden mediador o la Dirección cita de oficio, conforme a su ley orgánica."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "otro:mediador",
+    "conducta": "mediar_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias_corridos",
+    "resumen": "La mediación voluntaria dura como máximo 10 días desde la notificación del mediador."
+   }
+  ]
+ },
+ {
+  "articulo": "379",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:mediador",
+    "conducta": "requerir_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El mediador puede pedir antecedentes, visitar lugares de trabajo y asesorarse por organismos o expertos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:mediador",
+    "conducta": "designar_asesor_experto",
+    "condiciones": [
+     "caso_calificado",
+     "acuerdo_de_partes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con acuerdo de partes y autorización del Director, el mediador puede tener asesor experto de una nómina."
+   }
+  ]
+ },
+ {
+  "articulo": "380",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:mediador",
+    "conducta": "presentar_informe_mediacion",
+    "condiciones": [
+     "sin_acuerdo_en_plazo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin acuerdo en plazo, el mediador cierra su gestión con un informe a las partes."
+   }
+  ]
+ },
+ {
+  "articulo": "381",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_mediacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conflictos colectivos sin procedimiento especial pueden someterse a mediación laboral."
+   }
+  ]
+ },
+ {
+  "articulo": "382",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_mediacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cualquier parte puede pedir mediación a la Inspección, que también puede intervenir de oficio."
+   }
+  ]
+ },
+ {
+  "articulo": "383",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "citar_partes_mediacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Inspección puede fijar las audiencias necesarias para llegar a acuerdo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "requerir_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede pedir asesoría e información a entidades y ordenar medidas para contar con información."
+   }
+  ]
+ },
+ {
+  "articulo": "384",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "presentar_informe_mediacion",
+    "condiciones": [
+     "mediacion_fracasada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si fracasa la mediación, la Inspección emite un informe público sobre el conflicto y las posturas."
+   }
+  ]
+ },
+ {
+  "articulo": "385",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "definir_arbitraje",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El arbitraje somete la negociación colectiva a un tribunal arbitral cuya decisión se llama laudo o fallo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "ministerio",
+    "conducta": "reglamentar_arbitraje",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un reglamento de Trabajo y Hacienda regula designación, contratación de árbitros y registro."
+   }
+  ]
+ },
+ {
+  "articulo": "386",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "someter_negociacion_a_arbitraje",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden someter voluntariamente la negociación a arbitraje en cualquier momento."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "someter_negociacion_a_arbitraje",
+    "condiciones": [
+     "huelga_prohibida_o_reanudacion_de_faenas"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "362",
+     "363"
+    ],
+    "resumen": "El arbitraje es obligatorio si la huelga está prohibida o se ordenó reanudar faenas."
+   }
+  ]
+ },
+ {
+  "articulo": "387",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "integrar_tribunal_arbitral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal arbitral es colegiado y tiene tres árbitros."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "citar_audiencia_designacion_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La Dirección Regional cita dentro de quinto día a audiencia para designar el tribunal, con o sin las partes."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "designar_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se nombran tres titulares y dos suplentes de la Nómina; sin acuerdo, la Dirección los elige o sortea."
+   }
+  ]
+ },
+ {
+  "articulo": "388",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "notificar_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "La Dirección Regional notifica a los árbitros y los cita a constituir el tribunal dentro de quinto día."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:arbitro_laboral",
+    "conducta": "jurar_cumplimiento_cometido",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los árbitros juran ante el Director Regional y el tribunal fija su procedimiento."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "citar_audiencia_propuestas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Constituido, el tribunal cita en 5 días a las partes para presentar su última propuesta."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "aplicar_codigo_organico_de_tribunales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "cot:75",
+     "cot:76",
+     "cot:77",
+     "cot:78",
+     "cot:79",
+     "cot:80",
+     "cot:83",
+     "cot:85",
+     "cot:89"
+    ],
+    "resumen": "Se aplican al tribunal arbitral diversas normas del Código Orgánico de Tribunales en lo compatible."
+   }
+  ]
+ },
+ {
+  "articulo": "389",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "requerir_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal arbitral puede pedir antecedentes, visitar, asesorarse y citar a las partes para fallar fundadamente."
+   }
+  ]
+ },
+ {
+  "articulo": "390",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "fallar_por_propuesta_de_una_parte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal debe acoger íntegramente la propuesta de una de las partes."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "celebrar_contrato_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hasta la notificación del fallo, las partes pueden celebrar directamente el contrato colectivo."
+   }
+  ]
+ },
+ {
+  "articulo": "391",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "dictar_fallo_arbitral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_habiles",
+    "resumen": "El tribunal falla en 30 días hábiles desde su constitución, prorrogables 10; el fallo no admite recursos."
+   }
+  ]
+ },
+ {
+  "articulo": "392",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "estado",
+    "conducta": "pagar_remuneracion_arbitros",
+    "condiciones": [],
+    "excepciones": [
+     "gran_empresa"
+    ],
+    "remite_a": [],
+    "resumen": "Los árbitros se pagan según arancel anual de la Dirección, con cargo fiscal salvo en gran empresa."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "pagar_remuneracion_arbitros",
+    "condiciones": [
+     "gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el arbitraje afecta a una gran empresa, ésta paga a los árbitros."
+   }
+  ]
+ },
+ {
+  "articulo": "393",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "llevar_registro_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La secretaría arbitral funciona en la Dirección del Trabajo, que lleva el registro de árbitros."
+   }
+  ]
+ },
+ {
+  "articulo": "394",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:arbitro_laboral",
+    "conducta": "inscribirse_registro_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 anios",
+    "resumen": "Pueden inscribirse profesionales con 8 semestres, 5 años de experiencia, sin inhabilidad, condena aflictiva ni cargo público."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "otro:arbitro_laboral",
+    "conducta": "permanecer_en_registro_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los árbitros siguen inscritos mientras mantengan los requisitos."
+   }
+  ]
+ },
+ {
+  "articulo": "395",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "verificar_requisitos_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección revisa los requisitos de postulantes al Registro."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "pagar_remuneracion_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección paga los honorarios de los árbitros cuando corresponda."
+   }
+  ]
+ },
+ {
+  "articulo": "396",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "contratar_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección contrata a honorarios a cada árbitro, pagaderos contra entrega del fallo en plazo."
+   }
+  ]
+ },
+ {
+  "articulo": "397",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:arbitro_laboral",
+    "conducta": "aplicar_causales_implicancia_recusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "cot:195",
+     "cot:196"
+    ],
+    "resumen": "Rigen para los árbitros las implicancias y recusaciones del COT, leyendo abogados como asesores."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "definir_partes_para_implicancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Para estos efectos son partes el empleador, sus representantes y apoderados, directores sindicales y comisión."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "competencia",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "declarar_implicancia_o_recusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal, sin el árbitro afectado, las declara de oficio o a petición de parte."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "alegar_implicancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La implicancia puede alegarse en cualquier tiempo."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "alegar_recusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_habiles",
+    "resumen": "La recusación se declara o deduce dentro de 5 días hábiles desde la constitución."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "alegar_recusacion",
+    "condiciones": [
+     "causal_sobreviniente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si la causal es sobreviniente, el plazo corre desde que se conoce."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "derecho",
+    "sujeto": "partes",
+    "conducta": "apelar_ante_director_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_habiles",
+    "resumen": "Si se rechaza, la parte apela en 5 días hábiles ante el Director del Trabajo."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "dictar_fallo_arbitral",
+    "condiciones": [
+     "implicancia_o_recusacion_pendiente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La apelación no suspende el arbitraje, pero no puede fallarse sin resolverla."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "obligacion",
+    "sujeto": "otro:tribunal_arbitral",
+    "conducta": "notificar_resolucion_implicancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo resuelto se notifica por carta certificada."
+   }
+  ]
+ },
+ {
+  "articulo": "398",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "publicar_registro_arbitros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Registro es público e incluye regiones, casos y honorarios de cada árbitro."
+   }
+  ]
+ },
+ {
+  "articulo": "399",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_cuestiones_libro_iv",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conoce el juzgado laboral del domicilio del demandado o del lugar de servicios, a elección del demandante."
+   }
+  ]
+ },
+ {
+  "articulo": "400",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "reemplazar_trabajadores_en_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "345",
+     "406"
+    ],
+    "resumen": "El tribunal puede ordenar indemnizar el daño por reemplazo de huelguistas, además de la multa del 406."
+   }
+  ]
+ },
+ {
+  "articulo": "401",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "suspender_negociacion_colectiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "476"
+    ],
+    "resumen": "El tribunal puede suspender fundadamente la negociación en curso; la resolución es apelable."
+   }
+  ]
+ },
+ {
+  "articulo": "402",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "reclamar_calificacion_ante_corte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "362"
+    ],
+    "cantidad": "15 dias_corridos",
+    "resumen": "La empresa o afectados reclaman ante la Corte de Apelaciones dentro de 15 días desde la publicación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "reclamar_calificacion_ante_corte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El reclamo debe precisar la resolución, normas infringidas, la infracción y el perjuicio."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "hacerse_parte_en_reclamo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La empresa y los sindicatos pueden hacerse parte en el reclamo."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "decretar_orden_de_no_innovar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte puede ordenar no innovar ante daño irreparable o declarar inadmisible el reclamo defectuoso."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "ministerio",
+    "conducta": "informar_reclamo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias_corridos",
+    "resumen": "Los ministros firmantes informan en 10 días."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "rectificar_calificacion_empresas_sin_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si acoge, la Corte ordena rectificar la resolución incluyendo o excluyendo a la empresa."
+   }
+  ]
+ },
+ {
+  "articulo": "403",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "entorpecer_negociacion_colectiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "406"
+    ],
+    "resumen": "Son prácticas desleales del empleador las acciones que entorpecen la negociación colectiva."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "vulnerar_buena_fe_en_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal vulnerar la buena fe afectando el normal desarrollo de la negociación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "negarse_a_negociar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal negarse a recibir a la comisión sindical o a negociar en plazo."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "incumplir_entrega_de_informacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "315"
+    ],
+    "resumen": "Es práctica desleal no entregar oportuna y auténticamente la información de los artículos 315 y siguientes."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "reemplazar_trabajadores_en_huelga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "345"
+    ],
+    "resumen": "Es práctica desleal reemplazar a trabajadores en huelga en la negociación reglada."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "modificar_turnos_durante_huelga",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador puede ajustar turnos y horarios para que los no huelguistas cumplan sus funciones, sin que sea reemplazo."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "trasladar_trabajadores_para_reemplazar_huelguistas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal cambiar de establecimiento a no huelguistas para reemplazar a los huelguistas."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_beneficios_individuales_durante_negociacion",
+    "condiciones": [
+     "negociacion_en_curso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal ofrecer o convenir individualmente mejoras a sindicalizados durante su negociación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ejercer_fuerza_durante_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal usar fuerza física o moral durante la negociación."
+   }
+  ]
+ },
+ {
+  "articulo": "404",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "entorpecer_negociacion_colectiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "406"
+    ],
+    "resumen": "Son prácticas desleales de trabajadores o sindicatos las acciones que entorpecen la negociación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "vulnerar_buena_fe_en_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal sindical vulnerar la buena fe en la negociación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "acordar_practicas_atentatorias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal acordar actos contra la negociación o presionar al empleador para cometerlos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "divulgar_informacion_confidencial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal divulgar a terceros información confidencial recibida del empleador."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "incumplir_provision_equipos_emergencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "359"
+    ],
+    "resumen": "Es práctica desleal no proveer los equipos de emergencia acordados o fijados."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "ejercer_fuerza_durante_negociacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal usar fuerza física o moral durante la negociación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "impedir_ingreso_durante_huelga",
+    "condiciones": [
+     "huelga_hecha_efectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal impedir por la fuerza el ingreso de directivos o no huelguistas durante la huelga."
+   }
+  ]
+ },
+ {
+  "articulo": "405",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empresa_principal",
+    "conducta": "contratar_huelguistas_de_contratista",
+    "condiciones": [
+     "huelga_en_contratista"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica desleal que la empresa principal contrate a huelguistas de su contratista o subcontratista."
+   }
+  ]
+ },
+ {
+  "articulo": "406",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "entorpecer_negociacion_colectiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "300 utm",
+    "resumen": "Las prácticas desleales se multan entre 5 y 300 UTM según tamaño de empresa."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "graduar_multa_practica_desleal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La multa se gradúa por gravedad y número de trabajadores involucrados o afiliados."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "incumplir_instrumento_colectivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "403",
+     "404"
+    ],
+    "cantidad": "100 utm",
+    "resumen": "Incumplir el instrumento y las letras d) de 403 y 404 se multa por trabajador, entre 1 y 100 UTM."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "incumplir_instrumento_colectivo",
+    "condiciones": [
+     "reincidencia",
+     "gran_o_mediana_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "506"
+    ],
+    "resumen": "La reincidencia en mediana y gran empresa se sanciona según el inciso sexto del artículo 506."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "ministerio",
+    "conducta": "administrar_fondo_formacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las multas van al Fondo de Formación Sindical administrado por el Ministerio del Trabajo."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "responder_penalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las multas no excluyen la responsabilidad penal si la conducta es delito o falta."
+   }
+  ]
+ },
+ {
+  "articulo": "407",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "conocer_practicas_desleales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "485"
+    ],
+    "resumen": "Las prácticas desleales se tramitan por el procedimiento de tutela del Libro V."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "sindicato",
+    "conducta": "denunciar_practicas_desleales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sindicatos o empleador pueden ejercer las acciones por prácticas desleales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "denunciar_practicas_desleales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Inspección debe denunciar las prácticas desleales que conozca."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "publicar_nomina_infractores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección registra las condenas y publica semestralmente la nómina de infractores; el tribunal le envía los fallos."
+   }
+  ]
+ },
+ {
+  "articulo": "408",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "negociar_no_reglado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Federaciones y confederaciones pueden pactar libremente convenios o pactos con empleadores o sus gremios."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "excusarse_negociar_con_federacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias_corridos",
+    "resumen": "Para el empleador o gremio siempre es voluntario negociar; decide y responde por escrito en 30 días."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "pactar_condiciones_especiales_de_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "306",
+     "374"
+    ],
+    "resumen": "Los convenios tratan materias del 306; los pactos siguen el Título VI sin el quórum del 374; duración libre."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "aplicar_convenio_federacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El convenio sólo obliga a empleadores que lo concordaron o que adhieren después."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "depositar_convenio_en_direccion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_corridos",
+    "resumen": "Convenios y pactos se depositan en la Dirección en 5 días; ésta lleva registro público."
+   }
+  ]
+ },
+ {
+  "articulo": "409",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "aprobar_convenio_federacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "50 porcentaje",
+    "resumen": "Se aplican a afiliados de sindicatos base previa aprobación en asamblea según estatutos o por mayoría absoluta."
+   }
+  ]
+ },
+ {
+  "articulo": "410",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "pactar_extension_de_beneficios",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "sin_sindicato_con_derecho_a_negociar"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En micro y pequeña empresa sin sindicato, el convenio puede extenderse a quienes acepten y paguen la cuota sindical."
+   }
+  ]
+ },
+ {
+  "articulo": "411",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "aplicar_pacto_condiciones_especiales",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "convenio_extendido_vigente",
+     "aprobacion_mayoria_absoluta"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "410"
+    ],
+    "cantidad": "50 porcentaje",
+    "resumen": "En esas empresas el pacto se aplica si hay convenio extendido vigente y lo aprueba la mayoría absoluta ante ministro de fe."
+   }
+  ]
+ }
+]

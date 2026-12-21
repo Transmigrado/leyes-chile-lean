@@ -66,9 +66,11 @@ def parte_de(a: dict) -> str | None:
 def limpiar(texto: str) -> str:
     lineas = []
     for ln in texto.splitlines():
-        if re.match(r"^\s{20,}\S", ln):  # línea que sólo tiene una nota al margen
+        if re.match(r"^\s{40,}\S", ln):  # línea que sólo tiene una nota al margen
             continue
-        ln = re.sub(r"(?<=\S)\s{3,}\S.*$", "", ln)  # nota al margen al final de la línea
+        # Nota al margen: sólo si el hueco empieza en la columna 40 o más
+        # (las letras "a)   texto" tienen huecos al comienzo y son texto legal).
+        ln = re.sub(r"^(.{40,}?\S)\s{3,}\S.*$", r"\1", ln)
         lineas.append(ln.rstrip())
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lineas)).strip()
 

@@ -1,0 +1,3320 @@
+[
+ {
+  "articulo": "212",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "sector_privado_o_empresa_del_estado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los trabajadores privados y de empresas estatales pueden formar sindicatos sin autorización previa, sujetos a ley y estatutos."
+   }
+  ]
+ },
+ {
+  "articulo": "213",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "organizacion_sindical",
+    "conducta": "constituir_organizacion_grado_superior",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los sindicatos pueden formar federaciones, confederaciones y centrales, y entrar o salir de ellas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "organizacion_sindical",
+    "conducta": "afiliarse_organizacion_internacional",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También pueden crear organizaciones internacionales y afiliarse o desafiliarse según estatutos y derecho internacional."
+   }
+  ]
+ },
+ {
+  "articulo": "214",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_a_sindicato",
+    "condiciones": [
+     "trabajador_menor_de_edad"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los menores de edad se afilian y participan en la dirección sindical sin autorización."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_a_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La afiliación sindical es voluntaria, personal e indelegable."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "obligar_afiliacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Nadie puede ser forzado a afiliarse para trabajar, ni impedírsele desafiliarse."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "impedir_desafiliacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tampoco puede impedirse la desafiliación de un sindicato."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_a_sindicato",
+    "condiciones": [
+     "ya_afiliado_a_otro_sindicato_mismo_empleo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un trabajador no puede estar en dos sindicatos a la vez por el mismo empleo."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "afiliarse_organizacion_grado_superior",
+    "condiciones": [
+     "ya_afiliada_a_otra_del_mismo_nivel"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Una organización no puede pertenecer a dos organizaciones superiores del mismo nivel."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "nulidad",
+    "sujeto": "trabajador",
+    "conducta": "afiliarse_a_sindicato",
+    "condiciones": [
+     "afiliacion_multiple"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La afiliación posterior anula la anterior; si son simultáneas o indeterminables, todas quedan sin efecto."
+   }
+  ]
+ },
+ {
+  "articulo": "215",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "condicionar_empleo_a_afiliacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No puede condicionarse el empleo a afiliarse o desafiliarse de un sindicato."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "impedir_afiliacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se prohíbe impedir o dificultar la afiliación sindical."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "despedir_trabajador",
+    "condiciones": [
+     "causa_afiliacion_o_actividad_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se prohíbe despedir o perjudicar al trabajador por su afiliación o actividad sindical."
+   }
+  ]
+ },
+ {
+  "articulo": "216",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "definir_tipos_de_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Clasifica los sindicatos según sus afiliados: de empresa, interempresa, independientes y eventuales o transitorios."
+   }
+  ]
+ },
+ {
+  "articulo": "217",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:funcionario_empresa_estado_defensa",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "empresa_estado_dependiente_ministerio_defensa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Funcionarios de empresas estatales ligadas a Defensa pueden sindicarse según este Libro, sin perjuicio del Libro IV."
+   }
+  ]
+ },
+ {
+  "articulo": "218",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "definir_ministro_de_fe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Enumera quiénes son ministros de fe para el Libro III, incluidos secretarios municipales en subsidio."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "elegir_ministro_de_fe",
+    "condiciones": [
+     "constitucion_de_sindicato"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los trabajadores eligen al ministro de fe para constituir el sindicato; en otros casos rige la ley o el estatuto."
+   }
+  ]
+ },
+ {
+  "articulo": "219",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "ministerio",
+    "conducta": "determinar_negociacion_por_establecimiento",
+    "condiciones": [
+     "empresa_con_participacion_estatal_mayoritaria"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los establecimientos de empresas estatales que negocien separadamente se consideran empresas para este título."
+   }
+  ]
+ },
+ {
+  "articulo": "220",
+  "clase": "programatico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "organizacion_sindical",
+    "conducta": "representar_afiliados_negociacion_colectiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fin sindical: representar a afiliados en la negociación colectiva y hacer cumplir los instrumentos colectivos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "organizacion_sindical",
+    "conducta": "representar_trabajadores_derechos_individuales",
+    "condiciones": [
+     "requerimiento_del_afiliado"
+    ],
+    "excepciones": [
+     "derechos_de_instrumento_colectivo",
+     "infraccion_que_afecta_generalidad_de_socios"
+    ],
+    "remite_a": [],
+    "resumen": "Representa derechos de contratos individuales a petición del socio, salvo derechos colectivos o infracciones generales."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "percibir_remuneraciones_de_afiliados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los sindicatos nunca pueden cobrar las remuneraciones de sus afiliados."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "organizacion_sindical",
+    "conducta": "denunciar_infracciones_laborales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Vigila el cumplimiento de leyes laborales y previsionales, denuncia infracciones y actúa en juicios."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "organizacion_sindical",
+    "conducta": "actuar_como_parte_practicas_desleales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede ser parte en juicios por prácticas desleales y representar el interés social afectado."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "organizacion_sindical",
+    "conducta": "realizar_actividades_estatutarias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fines asistenciales, educativos, de prevención, previsionales, de empleo y otros lícitos según estatutos."
+   }
+  ]
+ },
+ {
+  "articulo": "221",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "constituir_sindicato_ante_ministro_de_fe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "227",
+     "228"
+    ],
+    "resumen": "El sindicato se constituye en asamblea con el quórum legal ante ministro de fe."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "constituir_sindicato_ante_ministro_de_fe",
+    "condiciones": [
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Para sindicato interempresa, sólo un inspector del trabajo puede ser ministro de fe."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:asamblea_sindical",
+    "conducta": "aprobar_estatutos_y_elegir_directorio",
+    "condiciones": [
+     "votacion_secreta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En la asamblea se aprueban estatutos y elige directorio en voto secreto, levantándose acta."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "concurre_constitucion_sindicato_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fuero desde diez días antes hasta treinta después de la asamblea constitutiva, máximo cuarenta días.",
+    "cantidad": "40 dias"
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "concurre_constitucion_sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fuero desde la solicitud de ministro de fe hasta treinta días después; asamblea dentro de diez días.",
+    "cantidad": "30 dias"
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "constituye_sindicato_transitorios_o_eventuales"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "243"
+    ],
+    "resumen": "Fuero hasta el día siguiente a la asamblea, con tope de quince días, para sindicatos de eventuales.",
+    "cantidad": "15 dias"
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "238"
+    ],
+    "resumen": "A estos fueros de constitución se aplica la regla del inciso tercero del artículo 238."
+   }
+  ]
+ },
+ {
+  "articulo": "222",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "depositar_acta_constitucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio deposita en la Inspección el acta y dos copias de estatutos dentro de quince días.",
+    "cantidad": "15 dias"
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "inscribir_sindicato_en_registro",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Inspección inscribe el sindicato en su registro; las actuaciones están exentas de impuestos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "adquirir_personalidad_juridica",
+    "condiciones": [
+     "deposito_del_acta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sindicato obtiene personalidad jurídica desde el depósito del acta."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "celebrar_nueva_asamblea_constitutiva",
+    "condiciones": [
+     "deposito_fuera_de_plazo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin depósito oportuno debe repetirse la asamblea constitutiva."
+   }
+  ]
+ },
+ {
+  "articulo": "223",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "negarse_a_certificar_acta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "222"
+    ],
+    "resumen": "El ministro de fe no puede negarse a certificar el acta y copias; debe autenticar al menos tres copias."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "entregar_copias_registradas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Inspección entrega las copias con número de registro tras el depósito."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "formular_observaciones_constitucion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Inspección puede observar la constitución o estatutos dentro de noventa días corridos del depósito.",
+    "cantidad": "90 dias_corridos"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "subsanar_observaciones_o_reclamar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sindicato debe corregir o reclamar judicialmente en sesenta días, so pena de caducar su personalidad jurídica.",
+    "cantidad": "60 dias"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "modificar_estatutos_por_observacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio puede introducir las modificaciones estatutarias requeridas por la Inspección o el tribunal."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_reclamo_observaciones_sindicales",
+    "condiciones": [
+     "unica_instancia_sin_forma_de_juicio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez resuelve en única instancia; la Inspección informa en diez días hábiles.",
+    "cantidad": "10 dias_habiles"
+   },
+   {
+    "inciso": 5,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "caducar_personalidad_juridica_sindical",
+    "condiciones": [
+     "reclamacion_rechazada",
+     "defectos_no_subsanados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si rechaza el reclamo, ordena subsanar en plazo bajo apercibimiento de caducidad."
+   }
+  ]
+ },
+ {
+  "articulo": "224",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "asamblea_constitutiva_realizada"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "235",
+     "243"
+    ],
+    "resumen": "Los directores con fuero lo tienen desde la asamblea constitutiva."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "deposito_fuera_de_plazo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "222"
+    ],
+    "resumen": "El fuero cesa si el acta no se deposita a tiempo."
+   }
+  ]
+ },
+ {
+  "articulo": "225",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "comunicar_constitucion_y_directorio_al_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio informa por escrito al empleador la constitución y los aforados dentro de tres días hábiles.",
+    "cantidad": "3 dias_habiles"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "comunicar_constitucion_y_directorio_al_empleador",
+    "condiciones": [
+     "eleccion_de_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La misma comunicación procede en cada elección de directorio."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "comunicar_constitucion_y_directorio_al_empleador",
+    "condiciones": [
+     "sindicato_interempresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "229"
+    ],
+    "resumen": "En interempresa se comunica por carta certificada, también la elección de delegado sindical."
+   }
+  ]
+ },
+ {
+  "articulo": "226",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_empresa",
+    "condiciones": [
+     "predio_agricola"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada predio agrícola, o los colindantes de un mismo empleador, es una empresa para efectos sindicales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "predio_de_persona_juridica_agricola"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "227"
+    ],
+    "resumen": "Trabajadores de predios de personas jurídicas agrícolas pueden sindicarse con el resto de la empresa cumpliendo quórums."
+   }
+  ]
+ },
+ {
+  "articulo": "227",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "reunir_quorum_constitucion_sindical",
+    "condiciones": [
+     "empresa_mas_de_50_trabajadores",
+     "minimo_25_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En empresas de más de 50 trabajadores se requieren 25 que sean al menos el 10%.",
+    "cantidad": "10 porcentaje"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "empresa_sin_sindicato_vigente",
+     "minimo_8_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin sindicato vigente bastan ocho, completando el quórum en un año o caduca la personalidad jurídica.",
+    "cantidad": "1 anios"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "empresa_hasta_50_trabajadores",
+     "minimo_8_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "305"
+    ],
+    "resumen": "En empresas de 50 o menos bastan ocho que sean la mitad, descontando a quienes no negocian.",
+    "cantidad": "50 porcentaje"
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "sindicato_de_establecimiento",
+     "minimo_25_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Por establecimiento: 25 trabajadores que representen al menos el 30% del establecimiento.",
+    "cantidad": "30 porcentaje"
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "constituir_organizacion_sindical",
+    "condiciones": [
+     "minimo_250_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Doscientos cincuenta trabajadores pueden siempre constituir sindicato, sin importar el porcentaje."
+   }
+  ]
+ },
+ {
+  "articulo": "228",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "reunir_quorum_constitucion_sindical",
+    "condiciones": [
+     "sindicato_no_de_empresa",
+     "minimo_25_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "227"
+    ],
+    "resumen": "Sindicatos distintos de los de empresa requieren al menos veinticinco trabajadores."
+   }
+  ]
+ },
+ {
+  "articulo": "229",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "elegir_delegado_sindical",
+    "condiciones": [
+     "afiliados_a_sindicato_interempresa_o_eventuales",
+     "minimo_8_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Afiliados de una empresa eligen uno, dos o tres delegados según tramos de 8-50, 51-75 y 76 o más."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "elegir_delegado_sindical",
+    "condiciones": [
+     "director_sindical_elegido_en_la_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los directores elegidos en la empresa se descuentan del número de delegados."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "otro:delegado_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "243"
+    ],
+    "resumen": "Los delegados sindicales tienen fuero."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "elegir_delegado_sindical",
+    "condiciones": [
+     "ante_ministro_de_fe"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "225"
+    ],
+    "resumen": "La elección se hace ante ministro de fe y se comunica al empleador con copia a la Inspección."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "informar_alteracion_numero_afiliados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cambios de afiliados no alteran delegados hasta la siguiente elección; se informa a la Dirección en cinco días hábiles.",
+    "cantidad": "5 dias_habiles"
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "otro:delegado_sindical",
+    "conducta": "durar_mandato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El mandato del delegado dura lo que digan los estatutos o, en silencio, lo de los directores."
+   }
+  ]
+ },
+ {
+  "articulo": "230",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "mantener_afiliacion_sindical",
+    "condiciones": [
+     "sindicato_interempresa_o_eventuales",
+     "sin_prestar_servicios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En sindicatos interempresa o de eventuales se puede seguir afiliado aunque no se esté trabajando."
+   }
+  ]
+ },
+ {
+  "articulo": "231",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "regular_contenido_minimo_estatuto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El estatuto debe regular afiliación, derechos, elegibilidad, reforma, fusión, disciplina y una denominación no exclusiva."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "otro:presidente_sindicato",
+    "conducta": "convocar_asamblea",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Asambleas ordinarias según estatutos; las extraordinarias las convoca el presidente o el 20% de los socios.",
+    "cantidad": "20 porcentaje"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "garantizar_cuota_genero_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El estatuto debe asegurar al menos un tercio de directoras, o la proporción de afiliadas si es menor."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "resguardar_libertad_de_opinion_y_voto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El estatuto protege la opinión y el voto; puede ponderar votos si hay trabajadores no permanentes."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "llevar_registro_de_socios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La organización debe mantener actualizado su registro de miembros."
+   }
+  ]
+ },
+ {
+  "articulo": "232",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "regular_contenido_minimo_estatuto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "218"
+    ],
+    "resumen": "Los estatutos fijan órganos electorales, votos por miembro y resguardo de minorías; son públicos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "rendir_cuenta_anual",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio rinde cuenta anual con informe de la comisión revisora y garantiza acceso a información."
+   }
+  ]
+ },
+ {
+  "articulo": "233",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "reformar_estatutos",
+    "condiciones": [
+     "sesion_extraordinaria"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "221",
+     "222",
+     "223"
+    ],
+    "resumen": "La reforma estatutaria se aprueba en sesión extraordinaria siguiendo, en lo aplicable, el trámite constitutivo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "reformar_estatutos",
+    "condiciones": [
+     "mayoria_absoluta_afiliados_al_dia",
+     "votacion_secreta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Requiere mayoría absoluta de socios al día en cuotas, en voto secreto y personal."
+   }
+  ]
+ },
+ {
+  "articulo": "233-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:asamblea_sindical",
+    "conducta": "acordar_fusion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La asamblea puede acordar fusionarse; el directorio nuevo se elige en diez días y el patrimonio se traspasa.",
+    "cantidad": "10 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "234",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "representar_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-procedimiento-civil:8"
+    ],
+    "resumen": "El directorio representa judicial y extrajudicialmente al sindicato; al presidente se aplica una regla procesal civil."
+   }
+  ]
+ },
+ {
+  "articulo": "235",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "sindicato",
+    "conducta": "integrar_directorio",
+    "condiciones": [
+     "sindicato_empresa_menos_de_25_afiliados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sindicato de empresa con menos de 25 socios tiene un único director-presidente con fuero."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "sindicato",
+    "conducta": "integrar_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En los demás casos, el estatuto fija el número de directores."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "mas_altas_mayorias"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "243",
+     "249",
+     "250",
+     "251"
+    ],
+    "resumen": "Sólo las más altas mayorías, tres a nueve según tamaño, tienen fuero y permisos."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "presencia_en_dos_o_mas_regiones",
+     "minimo_3000_afiliados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con presencia en varias regiones y 3.000 o más socios se suman dos directores aforados."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "plazo",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "durar_mandato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El mandato dura entre dos y cuatro años, con reelección posible.",
+    "cantidad": "4 anios"
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "celebrar_nueva_eleccion",
+    "condiciones": [
+     "directorio_sin_quorum_funcionamiento"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si los directores no alcanzan para funcionar, debe elegirse de nuevo."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "designar_delegado_reemplazante",
+    "condiciones": [
+     "trabajadores_embarcados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sindicatos de gente de mar pueden permitir delegados reemplazantes sin fuero."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "ceder_horas_de_trabajo_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "249"
+    ],
+    "resumen": "Directores aforados pueden ceder permisos a directores sin permisos, avisando con tres días hábiles.",
+    "cantidad": "3 dias_habiles"
+   }
+  ]
+ },
+ {
+  "articulo": "236",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "cumplir_requisitos_estatutarios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "229"
+    ],
+    "resumen": "Los requisitos para ser director o delegado sindical los fijan los estatutos."
+   }
+  ]
+ },
+ {
+  "articulo": "237",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "trabajador",
+    "conducta": "ser_candidato_directorio",
+    "condiciones": [
+     "primera_eleccion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En la primera elección son candidatos todos los asistentes a la constitución que cumplan requisitos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "presentar_candidatura",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Después, candidaturas según estatutos o, en silencio, por escrito entre quince y dos días antes."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:secretario_directorio",
+    "conducta": "comunicar_candidatura_a_inspeccion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El secretario informa a la Inspección cada candidatura en dos días hábiles.",
+    "cantidad": "2 dias_habiles"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "resultar_elegido",
+    "condiciones": [
+     "mas_altas_mayorias"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ganan las más altas mayorías; empates según estatuto o nueva elección entre empatados."
+   }
+  ]
+ },
+ {
+  "articulo": "238",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "candidato_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "243"
+    ],
+    "resumen": "Candidatos tienen fuero desde el aviso de elección hasta ella; aviso con no más de quince días.",
+    "cantidad": "15 dias"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "renovacion_parcial_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se aplica también a elecciones parciales del directorio."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "candidato_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Este fuero puede gozarse sólo dos veces por año calendario en una empresa."
+   }
+  ]
+ },
+ {
+  "articulo": "239",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "votar_ante_ministro_de_fe",
+    "condiciones": [
+     "eleccion_o_censura_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Elecciones y censuras son secretas y ante ministro de fe."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "celebrar_asamblea",
+    "condiciones": [
+     "dia_de_votacion"
+    ],
+    "excepciones": [
+     "221"
+    ],
+    "remite_a": [],
+    "resumen": "Ese día no puede haber asamblea, salvo la constitutiva."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "regular_contenido_minimo_estatuto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El estatuto fija la antigüedad requerida para votar elecciones y censuras."
+   }
+  ]
+ },
+ {
+  "articulo": "243",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [],
+    "excepciones": [
+     "censura",
+     "sancion_judicial",
+     "renuncia_al_sindicato",
+     "termino_empresa",
+     "caducidad_personalidad_juridica"
+    ],
+    "remite_a": [
+     "223",
+     "227"
+    ],
+    "resumen": "Fuero de directores desde la elección hasta seis meses tras cesar, salvo censura, sanción, renuncia o caducidad.",
+    "cantidad": "6 meses"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ejercer_ius_variandi",
+    "condiciones": [
+     "director_sindical_aforado"
+    ],
+    "excepciones": [
+     "caso_fortuito_o_fuerza_mayor"
+    ],
+    "remite_a": [
+     "12"
+    ],
+    "resumen": "Mientras dure el fuero el empleador no puede alterar funciones o lugar de trabajo del director."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "otro:delegado_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estas reglas se extienden a los delegados sindicales."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "otro:representante_comite_paritario",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "empresa_obligada_comite_paritario"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un representante titular de los trabajadores en el comité paritario goza de fuero; se comunica al día siguiente."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "otro:representante_comite_paritario",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "varios_comites_paritarios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con varios comités, fuero en el permanente o el primero, y en faenas de más de 250 personas."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "contrato_plazo_fijo_u_obra",
+     "sindicato_eventuales_o_comite_paritario"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con contrato a plazo u obra, el fuero dura sólo lo que el contrato, sin desafuero."
+   }
+  ]
+ },
+ {
+  "articulo": "244",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "censurar_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los afiliados pueden censurar al directorio."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "votar_censura",
+    "condiciones": [
+     "antiguedad_afiliacion_90_dias"
+    ],
+    "excepciones": [
+     "sindicato_con_menos_de_90_dias"
+    ],
+    "remite_a": [],
+    "resumen": "Votan sólo socios con noventa días de afiliación, salvo sindicatos más nuevos.",
+    "cantidad": "90 dias"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "votar_ante_ministro_de_fe",
+    "condiciones": [
+     "censura_directorio",
+     "solicitud_20_porcentaje_socios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La censura alcanza a todo el directorio y exige mayoría absoluta en voto secreto ante ministro de fe.",
+    "cantidad": "20 porcentaje"
+   }
+  ]
+ },
+ {
+  "articulo": "246",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "votar_simultaneamente",
+    "condiciones": [
+     "eleccion_o_censura_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Elecciones, censuras y escrutinios son simultáneos según estatutos o, en su defecto, normas de la Dirección."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "regular_procedimiento_electoral_sindical",
+    "condiciones": [
+     "estatuto_silencioso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección del Trabajo fija las reglas supletorias de votación."
+   }
+  ]
+ },
+ {
+  "articulo": "247",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "facilitar_votaciones_sindicales",
+    "condiciones": [],
+    "excepciones": [
+     "paralizacion_de_empresa"
+    ],
+    "remite_a": [],
+    "resumen": "El empleador debe facilitar las votaciones sindicales sin que ello paralice la empresa."
+   }
+  ]
+ },
+ {
+  "articulo": "249",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "otorgar_horas_de_trabajo_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador concede horas sindicales: mínimo seis semanales por director, ocho si el sindicato tiene 250 o más.",
+    "cantidad": "6 horas"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "ceder_horas_de_trabajo_sindical",
+    "condiciones": [
+     "aviso_escrito_al_empleador"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las horas se acumulan en el mes y pueden cederse a otros directores con aviso escrito."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "exceder_horas_de_trabajo_sindical",
+    "condiciones": [
+     "citacion_de_autoridad_publica"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Citaciones de autoridades públicas no se imputan a las horas sindicales y deben acreditarse si se pide."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "pagar_remuneracion",
+    "condiciones": [
+     "horas_de_trabajo_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las horas sindicales se tienen por trabajadas, pero el sindicato paga remuneraciones y cotizaciones."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_horas_de_trabajo_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Horas sindicales y su pago pueden negociarse entre las partes."
+   }
+  ]
+ },
+ {
+  "articulo": "250",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "excusarse_de_prestar_servicios",
+    "condiciones": [
+     "acuerdo_de_asamblea"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con acuerdo de asamblea, el director puede liberarse de trabajar de seis meses hasta todo su mandato.",
+    "cantidad": "6 meses"
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "excusarse_de_prestar_servicios",
+    "condiciones": [
+     "sindicato_interempresa",
+     "negociacion_colectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dirigente interempresa puede liberarse hasta un mes por negociación colectiva.",
+    "cantidad": "1 meses"
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "usar_horas_capacitacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Directores y delegados tienen hasta tres semanas anuales para formación sindical."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "avisar_uso_permiso_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Deben avisar por escrito al empleador con diez días de anticipación.",
+    "cantidad": "10 dias"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "conservar_empleo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se cumple con conservar el empleo asignando otro cargo de igual grado y remuneración."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "pagar_remuneracion",
+    "condiciones": [
+     "horas_de_trabajo_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "251"
+    ],
+    "resumen": "La organización paga remuneraciones y cotizaciones durante estos permisos, salvo acuerdo distinto."
+   }
+  ]
+ },
+ {
+  "articulo": "251",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "convenir_licencia_sin_goce_de_remuneraciones",
+    "condiciones": [
+     "acuerdo_empleador_directorio"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "250"
+    ],
+    "resumen": "Empleador y directorio pueden pactar licencias sin sueldo para dirigentes por el tiempo acordado."
+   }
+  ]
+ },
+ {
+  "articulo": "252",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "presuncion",
+    "sujeto": "trabajador",
+    "conducta": "considerar_tiempo_trabajado",
+    "condiciones": [
+     "horas_de_trabajo_sindical_o_licencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las licencias y horas sindicales cuentan como tiempo efectivamente trabajado para todo efecto."
+   }
+  ]
+ },
+ {
+  "articulo": "255",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "organizacion_sindical",
+    "conducta": "celebrar_asamblea",
+    "condiciones": [
+     "sede_sindical",
+     "fuera_de_jornada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las reuniones sindicales se hacen en sede sindical, fuera de la jornada, sobre asuntos de la organización."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "definir_sede_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es sede sindical también el recinto de la empresa donde habitualmente se reúne la organización."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "organizacion_sindical",
+    "conducta": "celebrar_asamblea",
+    "condiciones": [
+     "dentro_de_jornada",
+     "programada_con_empleador"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden reunirse en horario laboral si lo programan previamente con el empleador."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "celebrar_asamblea",
+    "condiciones": [
+     "trabajadores_embarcados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sindicatos de gente de mar pueden votar también a bordo, citando por aviso telegráfico."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "enviar_acta_votacion_a_inspeccion",
+    "condiciones": [
+     "votacion_a_bordo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Votaciones a bordo constan en acta certificada; el sindicato remite copia a la Inspección."
+   }
+  ]
+ },
+ {
+  "articulo": "256",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "sindicato",
+    "conducta": "definir_patrimonio_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "322",
+     "323"
+    ],
+    "resumen": "Enumera las fuentes del patrimonio sindical: cuotas, aportes de ex socios y no afiliados beneficiados, donaciones, bienes y multas."
+   }
+  ]
+ },
+ {
+  "articulo": "257",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "organizacion_sindical",
+    "conducta": "adquirir_y_enajenar_bienes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las organizaciones sindicales pueden adquirir, conservar y enajenar bienes de cualquier clase."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "someter_enajenacion_inmueble_a_asamblea",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La venta de inmuebles debe tratarse en asamblea citada por la directiva."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "aprobar_enajenacion_inmueble_en_asamblea_extraordinaria",
+    "condiciones": [
+     "avaluo_mayor_14_uta_o_unico_inmueble"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Gravar, vender o arrendar largo plazo inmuebles relevantes exige mayoría absoluta en asamblea extraordinaria con ministro de fe."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "oir_ex_socios",
+    "condiciones": [
+     "inmueble_para_bienestar_de_socios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el inmueble es de bienestar, se debe oír antes a los ex socios beneficiarios."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "recibir_pago_distinto_de_dinero_o_inmuebles",
+    "condiciones": [
+     "enajenacion_de_inmueble"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al vender sólo pueden recibir dinero u otros inmuebles como precio."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "nulidad",
+    "sujeto": "organizacion_sindical",
+    "conducta": "aprobar_enajenacion_inmueble_en_asamblea_extraordinaria",
+    "condiciones": [
+     "infraccion_requisitos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los actos que infrinjan estas reglas son nulos."
+   }
+  ]
+ },
+ {
+  "articulo": "258",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "administrar_patrimonio_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los directores administran el patrimonio sindical."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "responder_solidariamente",
+    "condiciones": [
+     "culpa_leve"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Responden solidariamente hasta de culpa leve, más la responsabilidad penal que corresponda."
+   }
+  ]
+ },
+ {
+  "articulo": "259",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "apropiarse_patrimonio_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El patrimonio es del sindicato y no de sus socios, ni siquiera al disolverse."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "destinar_bienes_a_fines_sindicales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los bienes deben usarse en los fines legales y estatutarios."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "competencia",
+    "sujeto": "otro:presidente_de_la_republica",
+    "conducta": "designar_beneficiario_patrimonio_sindical",
+    "condiciones": [
+     "disolucion",
+     "estatuto_silencioso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al disolverse, el patrimonio va a quien diga el estatuto o, si calla, a quien decida el Presidente."
+   }
+  ]
+ },
+ {
+  "articulo": "260",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "pagar_cuota_sindical",
+    "condiciones": [
+     "afiliado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los afiliados deben pagar las cuotas sindicales según estatutos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:asamblea_sindical",
+    "conducta": "aprobar_cuota_extraordinaria",
+    "condiciones": [
+     "mayoria_absoluta_afiliados",
+     "votacion_secreta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cuotas extraordinarias financian proyectos determinados y requieren mayoría absoluta en voto secreto."
+   }
+  ]
+ },
+ {
+  "articulo": "261",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "fijar_cuota_sindical_ordinaria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los estatutos fijan el monto de la cuota ordinaria."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "otro:asamblea_sindical",
+    "conducta": "fijar_aporte_a_organizacion_superior",
+    "condiciones": [
+     "votacion_secreta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La asamblea base decide qué parte de la cuota va a organizaciones superiores."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "descontar_cuota_sindical",
+    "condiciones": [
+     "copia_del_acta_enviada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Recibido el acta, el empleador descuenta y deposita el aporte a la organización superior."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "presuncion",
+    "sujeto": "empleador",
+    "conducta": "descontar_cuota_sindical",
+    "condiciones": [
+     "pago_de_remuneraciones"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se presume que descontó si pagó las remuneraciones; las actas autorizadas tienen mérito ejecutivo."
+   }
+  ]
+ },
+ {
+  "articulo": "262",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "descontar_cuota_sindical",
+    "condiciones": [
+     "requerimiento_presidente_o_tesorero_o_autorizacion_trabajador"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "261"
+    ],
+    "resumen": "El empleador debe descontar cuotas ordinarias y extraordinarias y depositarlas a la organización."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "enterar_cuota_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Debe entregarlas en el mismo plazo de las cotizaciones previsionales."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "enterar_cuota_sindical",
+    "condiciones": [
+     "entrega_tardia"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "63"
+    ],
+    "resumen": "Las cuotas no enteradas se pagan reajustadas con interés del 3% mensual, más responsabilidad penal.",
+    "cantidad": "3 porcentaje"
+   }
+  ]
+ },
+ {
+  "articulo": "263",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "depositar_fondos_en_banco",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los fondos sindicales se depositan en cuenta bancaria a nombre del sindicato al percibirse."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "sindicato",
+    "conducta": "depositar_fondos_en_banco",
+    "condiciones": [
+     "sindicato_menos_de_50_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los sindicatos de menos de 50 trabajadores quedan exentos de esa obligación."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:presidente_y_tesorero_sindicato",
+    "conducta": "girar_fondos_conjuntamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Presidente y tesorero giran conjuntamente y responden solidariamente del depósito."
+   }
+  ]
+ },
+ {
+  "articulo": "266",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "definir_federacion_y_confederacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Federación: tres o más sindicatos; confederación: tres o más federaciones o veinte o más sindicatos."
+   }
+  ]
+ },
+ {
+  "articulo": "267",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "asesorar_organizaciones_afiliadas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "220"
+    ],
+    "resumen": "Federaciones y confederaciones pueden asistir y asesorar a sus organizaciones de base."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:federacion",
+    "conducta": "incluir_ex_socios_como_beneficiarios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sus estatutos pueden mantener como beneficiarios a ex socios de las bases tras terminar su trabajo."
+   }
+  ]
+ },
+ {
+  "articulo": "268",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "sindicato",
+    "conducta": "acordar_afiliacion_a_federacion",
+    "condiciones": [
+     "mayoria_absoluta_afiliados",
+     "votacion_secreta",
+     "ante_ministro_de_fe"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Constituir, afiliarse o desafiliarse de una federación requiere mayoría absoluta en voto secreto ante ministro de fe."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "citar_a_votacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio cita a votar con al menos tres días hábiles.",
+    "cantidad": "3 dias_habiles"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_sindical",
+    "conducta": "informar_estatutos_y_cotizaciones_a_socios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Antes debe informar estatutos, cotizaciones y si la federación está afiliada a confederación o central."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "definicion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "integrar_asamblea",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "270"
+    ],
+    "resumen": "Las asambleas de federaciones y confederaciones las integran dirigentes de las afiliadas."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "facultar_directorio_para_modificar_estatutos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "223"
+    ],
+    "resumen": "El acta constitutiva debe facultar al directorio para ajustar estatutos según la Inspección."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion",
+    "conducta": "acordar_afiliacion_a_confederacion",
+    "condiciones": [
+     "mayoria_de_sindicatos_base"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La federación decide sobre confederaciones con la mayoría de sus sindicatos base."
+   }
+  ]
+ },
+ {
+  "articulo": "269",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "aprobar_estatutos_y_elegir_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En la asamblea constitutiva se aprueban estatutos y elige directorio, con acta."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "depositar_acta_constitucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio deposita acta y estatutos en la Inspección dentro de quince días.",
+    "cantidad": "15 dias"
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "adquirir_personalidad_juridica",
+    "condiciones": [
+     "deposito_del_acta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Adquieren personalidad jurídica desde el depósito."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "subsanar_observaciones_o_reclamar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "223"
+    ],
+    "resumen": "Se les aplica el régimen de observaciones del artículo 223, salvo su inciso primero."
+   }
+  ]
+ },
+ {
+  "articulo": "270",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "ponderar_votacion_directores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los estatutos fijan la ponderación del voto; en silencio, proporcional a afiliados."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "ponderar_votacion_directores",
+    "condiciones": [
+     "aprobacion_o_reforma_estatutos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Para aprobar o reformar estatutos el voto siempre es proporcional a afiliados."
+   }
+  ]
+ },
+ {
+  "articulo": "272",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "regular_contenido_minimo_estatuto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los estatutos de federaciones y confederaciones fijan número de directores y sus funciones."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "garantizar_cuota_genero_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "273",
+     "274"
+    ],
+    "resumen": "Deben asegurar un tercio de directoras aforadas, o la proporción de dirigentas elegibles si es menor."
+   }
+  ]
+ },
+ {
+  "articulo": "273",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "ser_candidato_directorio",
+    "condiciones": [
+     "federacion_o_confederacion",
+     "director_de_organizacion_afiliada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sólo puede ser director de federación o confederación quien dirija una organización afiliada."
+   }
+  ]
+ },
+ {
+  "articulo": "274",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:director_federacion_o_confederacion",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "aforado_al_ser_elegido"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conservan su fuero durante el mandato y seis meses después, aun sin cargo de base; se prorroga si son reelectos.",
+    "cantidad": "6 meses"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:director_federacion_o_confederacion",
+    "conducta": "excusarse_de_prestar_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "250"
+    ],
+    "resumen": "Pueden liberarse de trabajar todo o parte del mandato y un mes después, con reglas del artículo 250.",
+    "cantidad": "1 meses"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "otorgar_horas_de_trabajo_sindical",
+    "condiciones": [
+     "director_federacion_o_confederacion",
+     "no_usa_excusa_de_servicios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no se liberan, el empleador les concede diez horas semanales acumulables en el mes.",
+    "cantidad": "10 horas"
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "pagar_remuneracion",
+    "condiciones": [
+     "horas_de_trabajo_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Esas horas se consideran trabajadas y las paga la federación o confederación, salvo acuerdo."
+   }
+  ]
+ },
+ {
+  "articulo": "276",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "organizacion_sindical",
+    "conducta": "constituir_central_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se pueden constituir centrales sindicales sin autorización; obtienen personalidad jurídica al registrarse en la Dirección del Trabajo."
+   }
+  ]
+ },
+ {
+  "articulo": "277",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "definir_central_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Central sindical: organización nacional de diversas organizaciones de trabajadores, funcionarios y asociaciones gremiales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:organizacion_de_pensionados",
+    "conducta": "afiliarse_a_central_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden afiliarse organizaciones de pensionados con personalidad jurídica, según estatutos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "afiliarse_a_central_sindical",
+    "condiciones": [
+     "ya_afiliada_a_otra_central"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ninguna organización puede estar en dos centrales; la afiliación de una federación arrastra a sus miembros."
+   }
+  ]
+ },
+ {
+  "articulo": "278",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:central_sindical",
+    "conducta": "regular_contenido_minimo_estatuto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los estatutos regulan objetivos, estructura y funcionamiento de la central conforme a la ley."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "regular_contenido_minimo_estatuto",
+    "condiciones": [
+     "ante_ministro_de_fe",
+     "votacion_secreta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estatutos y elección directiva ante ministro de fe, voto secreto y proporcional; mandato máximo de cuatro años.",
+    "cantidad": "4 anios"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "regular_censura_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "244"
+    ],
+    "resumen": "Los estatutos deben permitir remover a todo el directorio como en la censura sindical."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "garantizar_cuota_genero_directorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "283"
+    ],
+    "resumen": "Deben asegurar al menos 30% de directoras aforadas en la central.",
+    "cantidad": "30 porcentaje"
+   }
+  ]
+ },
+ {
+  "articulo": "279",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "reunir_quorum_constitucion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Para constituir una central, sus miembros deben representar al menos el 5% de los afiliados del país.",
+    "cantidad": "5 porcentaje"
+   }
+  ]
+ },
+ {
+  "articulo": "280",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:entidad_fundadora_central",
+    "conducta": "acordar_constitucion_central",
+    "condiciones": [
+     "acuerdo_mayoritario_asamblea",
+     "ante_ministro_de_fe",
+     "votacion_secreta"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las fundadoras concurren por acuerdo mayoritario ante ministro de fe; sus directorios aprueban estatutos y eligen directiva."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:directorio_central_sindical",
+    "conducta": "registrar_estatutos_en_direccion_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El directorio registra estatutos y acta en la Dirección del Trabajo dentro de quince días.",
+    "cantidad": "15 dias"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "otro:central_sindical",
+    "conducta": "adquirir_personalidad_juridica",
+    "condiciones": [
+     "registro_de_estatutos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La central obtiene personalidad jurídica desde el registro."
+   }
+  ]
+ },
+ {
+  "articulo": "281",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "acordar_afiliacion_a_central",
+    "condiciones": [
+     "mayoria_absoluta_afiliados",
+     "votacion_secreta",
+     "ante_ministro_de_fe"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Afiliarse o salir de una central requiere mayoría absoluta en voto secreto ante ministro de fe."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "informar_estatutos_y_cotizaciones_a_socios",
+    "condiciones": [
+     "afiliacion_a_central"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Antes de votar se dan a conocer los estatutos de la central, que se entienden aprobados."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "enviar_acta_a_direccion_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El acta se remite a la Dirección del Trabajo en quince días; si no, se repite la asamblea.",
+    "cantidad": "15 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "282",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "formular_observaciones_constitucion_sindical",
+    "condiciones": [
+     "central_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "280"
+    ],
+    "resumen": "La Dirección puede observar la constitución o estatutos de la central en cuarenta y cinco días hábiles.",
+    "cantidad": "45 dias_habiles"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "subsanar_observaciones_o_reclamar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La central corrige en igual plazo o caduca su personalidad jurídica si tampoco reclama."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:central_sindical",
+    "conducta": "reclamar_observaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede reclamar de las observaciones dentro del mismo plazo."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "caducar_personalidad_juridica_sindical",
+    "condiciones": [
+     "reclamacion_rechazada",
+     "defectos_no_subsanados"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Rechazado el reclamo, el tribunal ordena subsanar en quince días hábiles so pena de caducidad.",
+    "cantidad": "15 dias_habiles"
+   }
+  ]
+ },
+ {
+  "articulo": "283",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:directorio_central_sindical",
+    "conducta": "gozar_fuero_sindical",
+    "condiciones": [
+     "aforado_o_dirigente_gremial_al_ser_elegido"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Directores de la central conservan fuero o inamovilidad durante el mandato y seis meses después.",
+    "cantidad": "6 meses"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:directorio_central_sindical",
+    "conducta": "excusarse_de_prestar_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden liberarse de trabajar todo el mandato y un mes más, sin sueldo, contado como trabajado.",
+    "cantidad": "1 meses"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "otorgar_horas_de_trabajo_sindical",
+    "condiciones": [
+     "director_central_sindical",
+     "no_usa_excusa_de_servicios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no se liberan, el empleador concede hasta veinticuatro horas semanales acumulables.",
+    "cantidad": "24 horas"
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "pagar_remuneracion",
+    "condiciones": [
+     "horas_de_trabajo_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Esas horas cuentan como trabajadas y la central paga las remuneraciones."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "negociar_horas_de_trabajo_sindical",
+    "condiciones": [
+     "sobre_minimo_legal"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden pactar horas y pagos, sólo por encima de los mínimos legales."
+   }
+  ]
+ },
+ {
+  "articulo": "284",
+  "clase": "programatico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:central_sindical",
+    "conducta": "representar_intereses_generales_trabajadores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La central representa los intereses generales ante poderes públicos, empresarios y organismos internacionales como la OIT."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:central_sindical",
+    "conducta": "participar_en_organismos_publicos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Participa en organismos nacionales, regionales o sectoriales y persigue fines estatutarios lícitos."
+   }
+  ]
+ },
+ {
+  "articulo": "286",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "definir_patrimonio_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las centrales se financian con aportes de afiliadas y sus socios según estatutos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "descontar_cuota_sindical",
+    "condiciones": [
+     "cotizacion_a_central_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "261"
+    ],
+    "resumen": "Las cotizaciones a centrales se descuentan y enteran directamente como dispone el artículo 261."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:central_sindical",
+    "conducta": "llevar_contabilidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La administración de sus recursos debe reflejarse en contabilidad conforme al Código."
+   }
+  ]
+ },
+ {
+  "articulo": "287",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:central_sindical",
+    "conducta": "disolver_organizacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "296",
+     "297"
+    ],
+    "resumen": "Las centrales se disuelven por las mismas causales que los sindicatos."
+   }
+  ]
+ },
+ {
+  "articulo": "288",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:federacion_o_confederacion",
+    "conducta": "aplicar_normas_de_sindicatos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las reglas de sindicatos se aplican supletoriamente a federaciones, confederaciones y centrales."
+   }
+  ]
+ },
+ {
+  "articulo": "289",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "obstaculizar_formacion_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica antisindical obstaculizar sindicatos con negativas, amenazas, alteración de quórum o despidos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "despedir_trabajador",
+    "condiciones": [
+     "manifesto_intencion_de_sindicalizarse"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es práctica antisindical despedir por haber manifestado intención de sindicalizarse."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "obstaculizar_comite_paritario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las mismas conductas contra comités paritarios también son prácticas desleales."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "negar_informacion_a_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "315",
+     "317"
+    ],
+    "resumen": "Es práctica antisindical negar a los dirigentes la información legal debida."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "otorgar_beneficios_para_desincentivar_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ofrecer beneficios especiales que desalienten la formación o afiliación sindical es práctica antisindical."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ejecutar_injerencia_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se prohíbe la injerencia: intervenir, presionar, favorecer sindicatos o condicionar contratación a afiliación o descuentos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "negar_reincorporacion_dirigente_aforado",
+    "condiciones": [
+     "requerimiento_fiscalizador"
+    ],
+    "excepciones": [
+     "separacion_provisional_decretada"
+    ],
+    "remite_a": [
+     "174"
+    ],
+    "resumen": "Negarse a reincorporar al dirigente aforado pedido por la Inspección, salvo separación judicial provisional."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "discriminar_trabajador",
+    "condiciones": [
+     "incentiva_o_desincentiva_afiliacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Discriminar para incentivar o desalentar la afiliación sindical es práctica antisindical."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "extender_beneficios_colectivos_a_no_afiliados",
+    "condiciones": [],
+    "excepciones": [
+     "acuerdos_individuales_por_merito"
+    ],
+    "remite_a": [
+     "322"
+    ],
+    "resumen": "Extender beneficios colectivos a no afiliados es antisindical, salvo extensión legal o acuerdos por mérito individual."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "omitir_descuento_cuota_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "322"
+    ],
+    "resumen": "No descontar ni enterar cuotas sindicales o aportes de extensión es práctica antisindical."
+   }
+  ]
+ },
+ {
+  "articulo": "290",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "concertar_practica_antisindical_con_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es antisindical que trabajadores o sindicatos pacten o presionen al empleador para cometer prácticas antisindicales."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "inducir_despido_por_deudas_sindicales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo es acordar o presionar el despido de un trabajador por no pagar deudas sindicales."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "sancionar_afiliado_en_represalia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo es multar o expulsar socios por no acatar decisiones ilegales o testificar, o ignorar sus reclamos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "presionar_designacion_representante_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo es presionar sobre quién representa al empleador o negarse a negociar exigiendo su reemplazo."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "divulgar_informacion_confidencial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo es divulgar a terceros información confidencial recibida del empleador."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "ejercer_derechos_sindicales_de_mala_fe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo es ejercer derechos o fueros sindicales de mala fe o con abuso."
+   }
+  ]
+ },
+ {
+  "articulo": "291",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "obligar_afiliacion_sindical",
+    "condiciones": [
+     "fuerza_fisica_o_moral"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Infringe la libertad sindical quien fuerce a afiliarse, desafiliarse o promover un sindicato."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "impedir_libertad_de_opinion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También quien entorpezca la opinión, el acceso a asambleas o el voto de los socios."
+   }
+  ]
+ },
+ {
+  "articulo": "292",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "multar_practica_antisindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Multas por tamaño: micro 5-25, pequeña 10-50, mediana 15-150 y gran empresa 20-300 UTM.",
+    "cantidad": "300 utm"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "multar_practica_antisindical",
+    "condiciones": [
+     "reincidencia",
+     "mediana_o_gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "506"
+    ],
+    "resumen": "Se gradúa según gravedad y trabajadores afectados; la reincidencia sigue el artículo 506."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "ministerio",
+    "conducta": "administrar_fondo_formacion_sindical",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las multas van al Fondo de Formación Sindical que administra el Ministerio del Trabajo."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_practicas_antisindicales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se tramitan por el procedimiento de tutela del Libro V."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "denunciar_practicas_antisindicales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Inspección debe denunciar al tribunal las prácticas antisindicales que conozca."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "ordenar_reincorporacion_trabajador_aforado",
+    "condiciones": [
+     "despido_de_trabajador_aforado"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "221",
+     "224",
+     "229",
+     "238",
+     "243",
+     "309"
+    ],
+    "resumen": "Si se despidió a un aforado, el juez ordena de inmediato reincorporarlo y pagar lo adeudado, bajo multa.",
+    "cantidad": "100 utm"
+   },
+   {
+    "inciso": 7,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fijar_diligencia_de_reincorporacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "71"
+    ],
+    "resumen": "El tribunal fija día, hora y funcionario; el pago se acredita en cinco días.",
+    "cantidad": "5 dias"
+   },
+   {
+    "inciso": 8,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "hacer_efectivo_apercibimiento",
+    "condiciones": [
+     "empleador_no_reincorpora_o_no_paga"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el empleador no cumple, el tribunal aplica de oficio y repite los apremios."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "impugnar_resolucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estas resoluciones no admiten recurso alguno."
+   }
+  ]
+ },
+ {
+  "articulo": "293",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "responder_penalmente",
+    "condiciones": [
+     "practica_antisindical_constitutiva_de_delito"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las multas no excluyen la responsabilidad penal si la conducta es delito o falta."
+   }
+  ]
+ },
+ {
+  "articulo": "294",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "nulidad",
+    "sujeto": "empleador",
+    "conducta": "despedir_trabajador",
+    "condiciones": [
+     "represalia_por_actividad_sindical",
+     "trabajador_sin_fuero"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "489"
+    ],
+    "resumen": "El despido en represalia sindical de un trabajador sin fuero no produce efecto; rige el artículo 489 parcialmente."
+   }
+  ]
+ },
+ {
+  "articulo": "294-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "publicar_registro_condenas_antisindicales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección lleva registro de condenas antisindicales y publica semestralmente a los infractores."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "remitir_sentencias_a_direccion_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los tribunales envían copia de esos fallos a la Dirección."
+   }
+  ]
+ },
+ {
+  "articulo": "295",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "estado",
+    "conducta": "disolver_organizacion_sindical",
+    "condiciones": [
+     "via_administrativa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los sindicatos no pueden ser disueltos ni suspendidos administrativamente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "mantener_derechos_de_instrumento_colectivo",
+    "condiciones": [
+     "disolucion_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La disolución no afecta derechos de afiliados emanados de instrumentos colectivos o fallos arbitrales."
+   }
+  ]
+ },
+ {
+  "articulo": "296",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:asamblea_sindical",
+    "conducta": "disolver_organizacion_sindical",
+    "condiciones": [
+     "mayoria_absoluta_afiliados",
+     "asamblea_extraordinaria"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los socios pueden disolver la organización por mayoría absoluta en asamblea extraordinaria, registrando el acuerdo."
+   }
+  ]
+ },
+ {
+  "articulo": "297",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "disolver_organizacion_sindical",
+    "condiciones": [
+     "incumplimiento_grave_o_falta_de_requisitos",
+     "solicitud_direccion_del_trabajo_o_socio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede disolver por incumplimiento grave o pérdida de requisitos, a petición de la Dirección o un socio."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "solicitar_accion_de_disolucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador puede pedir fundadamente a la Dirección que ejerza la acción."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "fallar_disolucion",
+    "condiciones": [
+     "unica_instancia_sin_forma_de_juicio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se falla en única instancia, con prueba de diez días y sentencia en quince.",
+    "cantidad": "15 dias"
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "notificar_presidente_sindicato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se notifica al presidente por cédula en su domicilio registrado."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "eliminar_organizacion_del_registro",
+    "condiciones": [
+     "sentencia_de_disolucion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comunicada la sentencia, la Inspección elimina a la organización del registro."
+   }
+  ]
+ },
+ {
+  "articulo": "298",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "nombrar_liquidador",
+    "condiciones": [
+     "estatuto_sin_liquidador"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia de disolución nombra liquidadores si los estatutos no los designan o no se aplicó."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "subsistir_para_liquidacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Durante la liquidación la organización se reputa existente."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "organizacion_sindical",
+    "conducta": "indicar_estado_de_liquidacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sus documentos deben indicar que está en liquidación."
+   }
+  ]
+ }
+]

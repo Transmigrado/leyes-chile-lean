@@ -16,10 +16,10 @@ cobertura actualizada.
       bajar al nivel de inciso y versión.
 - [x] **0.3 Medidor de cobertura.** Script que cruza `fuentes/` con las anotaciones
       `@fuente` y genera `COBERTURA.md` (artículos formalizados / totales, por libro).
-- [ ] **0.4 Clasificación de artículos.** Etiquetar cada artículo como:
+- [x] **0.4 Clasificación de artículos.** Etiquetar cada artículo como:
       computable, deóntico, procedimental (plazos), definición, remisión o
       programático (no formalizable).
-- [ ] **0.5 Núcleo deóntico.** Obligación / prohibición / permiso sobre conductas;
+- [x] **0.5 Núcleo deóntico.** Obligación / prohibición / permiso sobre conductas;
       detección de conflicto `O(p) ∧ F(p)` y de permisos vacíos.
 - [ ] **0.6 Núcleo de plazos.** Días hábiles vs. corridos, calendario de feriados
       legales, suspensión e interrupción de plazos.
@@ -29,6 +29,10 @@ cobertura actualizada.
       verifica, una persona marca la formalización como `validada`.
 - [ ] **0.9 Guía de estilo.** Cómo modelar hechos, conceptos abiertos,
       excepciones y ambigüedades (`docs/metodologia.md`).
+
+- [x] **Lectura estructural (nivel 1) de los 717 artículos vigentes** del Código del Trabajo
+- [ ] **Normalizar conductas** entre libros y repetir el análisis de conflictos
+- [ ] Recuperar los artículos cortados en la fuente (38, 40 bis E, 152 ter D, 156)
 
 ## Fase 1 — Código del Trabajo, Libro I: contrato individual
 

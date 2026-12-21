@@ -1,0 +1,5195 @@
+[
+ {
+  "articulo": "415",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_causas_laborales_en_territorio",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Crea juzgados de letras del trabajo en diversas comunas, fijando número de jueces y territorio de cada uno."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_causas_laborales_en_territorio",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "region_metropolitana"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Santiago tiene 38 jueces en dos juzgados; San Miguel, San Bernardo y Puente Alto cubren comunas del sur."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_causas_laborales_en_territorio",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "region_de_los_rios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ubica Osorno bajo la Región de Los Ríos junto a Valdivia, con dos jueces cada uno."
+   }
+  ]
+ },
+ {
+  "articulo": "416",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_cobranza_laboral_y_previsional",
+    "condiciones": [
+     "juzgado_de_cobranza_laboral_y_previsional"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Crea juzgados de cobranza laboral y previsional en Valparaíso, Concepción, San Miguel y Santiago."
+   }
+  ]
+ },
+ {
+  "articulo": "417",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "tribunal",
+    "conducta": "integrar_poder_judicial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "415",
+     "416"
+    ],
+    "resumen": "Los juzgados laborales y de cobranza son tribunales especiales del Poder Judicial; jueces con categoría de jueces de letras."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_codigo_organico_de_tribunales_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-7421"
+    ],
+    "resumen": "Rige supletoriamente el Código Orgánico de Tribunales en lo no previsto."
+   }
+  ]
+ },
+ {
+  "articulo": "418",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_normas_organizacion_juzgados_de_garantia",
+    "condiciones": [
+     "normas_compatibles"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-7421"
+    ],
+    "resumen": "Aplica a estos juzgados las normas orgánicas de juzgados de garantía y tribunales orales sobre comité, presidente y administración."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "subrogar_juez",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-7421"
+    ],
+    "resumen": "La subrogación de jueces laborales sigue las reglas de los juzgados de garantía."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "fijar_distribucion_de_causas",
+    "condiciones": [
+     "corte_de_apelaciones_de_santiago"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte de Santiago fija cada año la distribución de causas entre sus juzgados laborales."
+   }
+  ]
+ },
+ {
+  "articulo": "419",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "juez",
+    "conducta": "ejercer_jurisdiccion_unipersonalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada juez laboral o de cobranza ejerce la jurisdicción de forma unipersonal."
+   }
+  ]
+ },
+ {
+  "articulo": "420",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_conflictos_entre_empleadores_y_trabajadores",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_a"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conocen de las cuestiones entre empleadores y trabajadores por aplicación de normas o contratos laborales."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_cuestiones_sindicales_y_negociacion_colectiva",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_b"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conocen de cuestiones sobre organización sindical y negociación colectiva que la ley les entrega."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_cuestiones_de_seguridad_social",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_c"
+    ],
+    "excepciones": [
+     "revision_declaracion_invalidez",
+     "otorgamiento_licencias_medicas"
+    ],
+    "remite_a": [],
+    "resumen": "Conocen de cuestiones previsionales y de seguridad social, salvo invalidez y licencias médicas."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_juicios_ejecutivos_laborales",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_d"
+    ],
+    "excepciones": [
+     "421"
+    ],
+    "remite_a": [],
+    "resumen": "Conocen del cobro de obligaciones con título ejecutivo laboral o previsional."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_reclamos_contra_resoluciones_administrativas",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_e"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conocen de reclamaciones contra resoluciones de autoridades administrativas en materia laboral o previsional."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_responsabilidad_por_accidente_del_trabajo",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_f"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744:69"
+    ],
+    "resumen": "Conocen de la responsabilidad contractual del empleador por accidentes o enfermedades profesionales; la extracontractual sigue la ley 16.744."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_materias_entregadas_por_ley",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "letra_g"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conocen de las demás materias que las leyes entreguen a juzgados con competencia laboral."
+   }
+  ]
+ },
+ {
+  "articulo": "421",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_juicios_ejecutivos_laborales",
+    "condiciones": [
+     "juzgado_de_cobranza_laboral_y_previsional"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-17322"
+    ],
+    "resumen": "Los juzgados de cobranza conocen del cobro de títulos ejecutivos laborales y previsionales, en especial los de la ley 17.322."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_juicios_ejecutivos_laborales",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo",
+     "sin_juzgado_de_cobranza_en_territorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Donde no hay juzgado de cobranza, esas causas las conocen los juzgados de letras del trabajo."
+   }
+  ]
+ },
+ {
+  "articulo": "422",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_causas_laborales_en_territorio",
+    "condiciones": [
+     "juzgado_de_letras_civil",
+     "sin_juzgado_del_trabajo_en_territorio"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "420",
+     "421"
+    ],
+    "resumen": "Donde no hay juzgado laboral, conocen los juzgados de letras civiles de las materias laborales y de cobranza."
+   }
+  ]
+ },
+ {
+  "articulo": "423",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_causas_laborales_en_territorio",
+    "condiciones": [],
+    "excepciones": [
+     "leyes_especiales"
+    ],
+    "remite_a": [],
+    "resumen": "Es competente el juez del domicilio del demandado o del lugar de prestación de servicios, a elección del demandante."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:demandante",
+    "conducta": "elegir_tribunal_competente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El demandante elige entre domicilio del demandado y lugar de los servicios."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "prorrogar_competencia_territorial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes no pueden prorrogar expresamente la competencia territorial."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "demandar_en_domicilio_del_demandante",
+    "condiciones": [
+     "traslado_de_residencia_por_contrato",
+     "consta_en_instrumento"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede demandarse en el domicilio del demandante si el trabajador debió mudarse por el contrato y así consta."
+   }
+  ]
+ },
+ {
+  "articulo": "424",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "tribunal",
+    "conducta": "entender_referencias_a_tribunales_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las menciones legales a Cortes o Juzgados del Trabajo se entienden hechas a las Cortes de Apelaciones y juzgados laborales o de cobranza."
+   }
+  ]
+ },
+ {
+  "articulo": "425",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_principios_procedimiento_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El procedimiento laboral es oral, público y concentrado, regido por inmediación, impulso de oficio, celeridad y gratuidad."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "actuar_oralmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las actuaciones procesales son orales salvo excepción legal expresa."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "registrar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las actuaciones orales y la audiencia completa, con sus resoluciones y sentencia, deben quedar registradas fielmente."
+   }
+  ]
+ },
+ {
+  "articulo": "426",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "quedar_notificado_de_resoluciones_de_audiencia",
+    "condiciones": [
+     "parte_no_asiste_a_audiencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La parte que no asiste queda afectada por todo lo resuelto en audiencia sin nueva notificación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "comparecer_por_mandatario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes pueden asistir mediante mandatario, que se entiende facultado para transigir."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "juez",
+    "conducta": "suspender_audiencia",
+    "condiciones": [],
+    "excepciones": [
+     "caso_fortuito_o_fuerza_mayor"
+    ],
+    "remite_a": [],
+    "resumen": "Iniciada, la audiencia no puede suspenderse, salvo caso fortuito o fuerza mayor por resolución fundada."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "fijar_nueva_fecha_de_audiencia",
+    "condiciones": [
+     "audiencia_suspendida"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si suspende la audiencia, el juez debe fijar en el acto nuevo día y hora."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "habilitar_horario_especial",
+    "condiciones": [
+     "audiencia_excede_horario_normal"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal debe habilitar horarios especiales si la audiencia excede el horario normal."
+   }
+  ]
+ },
+ {
+  "articulo": "427",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "juez",
+    "conducta": "delegar_funciones_en_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez debe presidir personalmente las audiencias y no puede delegar su función."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "nulidad",
+    "sujeto": "juez",
+    "conducta": "declarar_nulidad_de_oficio",
+    "condiciones": [
+     "juez_delega_funciones"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La delegación acarrea nulidad insaneable de la audiencia, declarable de oficio o a petición de parte."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_secretario_como_suplente",
+    "condiciones": [
+     "juzgado_con_juez_y_secretario",
+     "retardo_en_despacho_o_mejor_servicio"
+    ],
+    "excepciones": [
+     "corte_ejerce_atribucion_art_47_cot"
+    ],
+    "remite_a": [
+     "codigo-organico-de-tribunales:47"
+    ],
+    "resumen": "En juzgados con juez y secretario puede autorizarse al secretario abogado como suplente ante retardo o necesidad del servicio."
+   }
+  ]
+ },
+ {
+  "articulo": "427-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_comparecencia_remota",
+    "condiciones": [
+     "parte_lo_solicita",
+     "medios_idoneos",
+     "no_causa_indefension"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "427"
+    ],
+    "resumen": "El juez puede autorizar a una parte a comparecer por videoconferencia si tiene medios idóneos y no hay indefensión."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "solicitar_comparecencia_remota",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 dias",
+    "resumen": "La solicitud debe hacerse hasta dos días antes de la audiencia, indicando un medio de contacto."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "no_comparecer_a_audiencia",
+    "condiciones": [
+     "tres_intentos_de_contacto_fallidos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tras tres intentos fallidos de contacto se tiene a la parte por no comparecida."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "comparecer_remotamente_desde_otro_tribunal",
+    "condiciones": [
+     "parte_fuera_de_la_region",
+     "tribunal_con_medios_disponibles"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fuera de la región, la parte puede comparecer remotamente desde dependencias de otro tribunal."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "regular_por_auto_acordado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte Suprema debe regular por auto acordado el uso de dependencias de otros tribunales."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "verificar_identidad_de_parte_remota",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La identidad de quien comparece remotamente se verifica justo antes de la audiencia con cédula o pasaporte."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "rendir_prueba_remotamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Absolución de posiciones, declaraciones de peritos y testigos y otras actuaciones fijadas por el juez solo se rinden en el tribunal."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "asegurar_medios_tecnologicos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada parte responde de sus medios tecnológicos fuera del Poder Judicial."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "alegar_entorpecimiento",
+    "condiciones": [
+     "falla_tecnica_no_imputable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La parte puede alegar entorpecimiento si la falla técnica no le es imputable; acogido, se fija nueva audiencia."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_funcionamiento_extraordinario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-organico-de-tribunales:47-d"
+    ],
+    "resumen": "Se aplica a los juzgados laborales y de cobranza el funcionamiento extraordinario del artículo 47 D del COT."
+   }
+  ]
+ },
+ {
+  "articulo": "428",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "concentrar_actuaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los actos procesales son públicos, deben ser céleres y concentrarse en un solo acto cuando sea posible."
+   }
+  ]
+ },
+ {
+  "articulo": "429",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "impulsar_proceso_de_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reclamada su intervención, el tribunal actúa de oficio y evita la paralización; no rige el abandono del procedimiento."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "decretar_prueba_de_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede decretar pruebas no ofrecidas y rechazar fundadamente las inconducentes."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_reposicion",
+    "condiciones": [
+     "resolucion_rechaza_prueba"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra el rechazo de pruebas cabe reposición en la misma audiencia."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "corregir_errores_de_tramitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal corrige de oficio errores de tramitación y previene nulidades."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "nulidad",
+    "sujeto": "tribunal",
+    "conducta": "declarar_nulidad_procesal",
+    "condiciones": [
+     "vicio_causa_perjuicio",
+     "vicio_no_subsanable"
+    ],
+    "excepciones": [
+     "427"
+    ],
+    "remite_a": [
+     "427"
+    ],
+    "resumen": "La nulidad procesal requiere perjuicio al reclamante e imposibilidad de subsanar; en el caso del 427 es obligatoria."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "solicitar_nulidad_procesal",
+    "condiciones": [
+     "parte_origino_el_vicio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No puede pedir la nulidad la parte que originó el vicio o concurrió a él."
+   }
+  ]
+ },
+ {
+  "articulo": "430",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "actuar_de_buena_fe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los actos procesales deben ejecutarse de buena fe; el tribunal puede impedir fraude, colusión, abuso y dilaciones."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "rechazar_de_plano_actuacion_dilatoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede rechazar de plano actuaciones dilatorias."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "realizar_actuacion_dilatoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es dilatoria la actuación de parte cuyo solo objeto es demorar el juicio."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_reposicion",
+    "condiciones": [
+     "actuacion_declarada_dilatoria"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La parte afectada puede reponer de la declaración de dilatoria, resolviéndose en la misma audiencia."
+   }
+  ]
+ },
+ {
+  "articulo": "431",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "partes",
+    "conducta": "litigar_gratuitamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las actuaciones de funcionarios del tribunal son gratuitas para las partes; el administrador vela por ello."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "partes",
+    "conducta": "obtener_defensa_letrada_gratuita",
+    "condiciones": [
+     "privilegio_de_pobreza"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quien goza de privilegio de pobreza tiene defensa gratuita y actuaciones de auxiliares gratuitas y oportunas."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "efectuar_defensa_oral_sin_abogado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Solo abogados habilitados pueden efectuar defensas orales."
+   }
+  ]
+ },
+ {
+  "articulo": "432",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_codigo_procedimiento_civil_supletoriamente",
+    "condiciones": [],
+    "excepciones": [
+     "contrario_a_principios_procedimiento_laboral"
+    ],
+    "remite_a": [
+     "ley-1552"
+    ],
+    "resumen": "En lo no regulado rigen los Libros I y II del Código de Procedimiento Civil, salvo contradicción con los principios laborales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_general_supletoriamente",
+    "condiciones": [
+     "procedimiento_tutela_o_monitorio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En los procedimientos especiales de los párrafos 6 y 7 rige primero el procedimiento de aplicación general."
+   }
+  ]
+ },
+ {
+  "articulo": "433",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "actuar_por_medios_electronicos",
+    "condiciones": [
+     "parte_lo_solicita",
+     "tribunal_accede"
+    ],
+    "excepciones": [
+     "audiencias"
+    ],
+    "remite_a": [],
+    "resumen": "Si la parte lo pide y el tribunal accede, las actuaciones salvo audiencias pueden ser electrónicas."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:administrador_del_tribunal",
+    "conducta": "dejar_constancia_de_actuacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El administrador deja constancia escrita de cómo se realizó la actuación electrónica."
+   }
+  ]
+ },
+ {
+  "articulo": "434",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "comparecer_con_patrocinio_de_abogado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes deben comparecer con patrocinio de abogado y representadas por persona habilitada."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "mantener_mandato_en_cobranza",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El mandato y patrocinio del juicio laboral se extienden al juzgado de cobranza, salvo constancia en contrario."
+   }
+  ]
+ },
+ {
+  "articulo": "435",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "ejercer_derecho_dentro_de_plazo",
+    "condiciones": [],
+    "excepciones": [
+     "actuaciones_propias_del_tribunal"
+    ],
+    "remite_a": [],
+    "resumen": "Los plazos del Libro son fatales, salvo los del tribunal; vencidos, se extingue el derecho de pleno derecho."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "proveer_prosecucion_del_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Vencido el plazo, el tribunal provee lo necesario para seguir el juicio sin certificado previo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "computar_plazo_de_dias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los plazos de días de este Título se suspenden durante los feriados."
+   }
+  ]
+ },
+ {
+  "articulo": "436",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "notificar_personalmente_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La primera notificación al demandado es personal con copia íntegra; al demandante, por estado diario."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "juez",
+    "conducta": "designar_funcionario_notificador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez designa al funcionario que notifica; la parte puede encargarlo a su costa a un receptor."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "notificar_en_lugar_publico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En lugares de libre acceso se puede notificar personalmente cualquier día y hora."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "notificar_en_morada_o_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se puede notificar cualquier día entre 6 y 22 horas en morada, lugar de trabajo o tribunal."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_notificacion_en_otro_horario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Por motivos fundados el juez puede ordenar notificar en otras horas."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "computar_plazo_desde_dia_habil_siguiente",
+    "condiciones": [
+     "notificacion_en_dia_inhabil"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si se notifica en día inhábil, los plazos corren desde el día hábil siguiente."
+   }
+  ]
+ },
+ {
+  "articulo": "437",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "notificar_por_cedula_subsidiaria",
+    "condiciones": [
+     "persona_no_habida",
+     "domicilio_establecido",
+     "persona_en_lugar_del_juicio"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "436"
+    ],
+    "resumen": "No hallado el notificado, y establecido su domicilio, se le notifica entregando copias a un adulto o fijando aviso visible."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "entregar_notificacion_a_portero",
+    "condiciones": [
+     "recinto_sin_libre_acceso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el recinto no es de libre acceso, las copias se entregan al portero o encargado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "enviar_carta_certificada_de_aviso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "1 dias_habiles",
+    "resumen": "El ministro de fe avisa a ambas partes por carta certificada el mismo día o el hábil siguiente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "sancionar_ministro_de_fe",
+    "condiciones": [
+     "omision_carta_certificada"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-organico-de-tribunales:532"
+    ],
+    "resumen": "Omitir la carta no invalida la notificación, pero obliga a indemnizar y a medidas disciplinarias del COT."
+   }
+  ]
+ },
+ {
+  "articulo": "438",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "notificar_personalmente_demanda",
+    "condiciones": [
+     "demandado_es_trabajador",
+     "lugar_de_trabajo_del_empleador_litigante"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al trabajador notificado en su lugar de trabajo dependiente del empleador demandante se le notifica siempre en persona."
+   }
+  ]
+ },
+ {
+  "articulo": "439",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "ordenar_notificacion_por_aviso",
+    "condiciones": [
+     "demandado_dificil_de_individualizar_o_numeroso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el demandado es difícil de individualizar o ubicar, o son muchos, el juez puede ordenar notificar por aviso u otro medio idóneo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "publicar_aviso_de_notificacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El aviso se publica una vez en el Diario Oficial o diario nacional o regional; es gratuito para trabajadores en el Diario Oficial."
+   }
+  ]
+ },
+ {
+  "articulo": "439-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "decretar_diligencias_sin_exhorto",
+    "condiciones": [
+     "juzgado_de_letras_del_trabajo_de_santiago"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los juzgados laborales de Santiago pueden ordenar diligencias en comunas vecinas del sur y cordillera sin exhorto."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "decretar_diligencias_sin_exhorto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "San Miguel, San Bernardo y Puente Alto tienen igual facultad respecto de Santiago y entre ellos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "decretar_diligencias_sin_exhorto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La facultad rige también entre pares de juzgados de La Serena, Valparaíso, Concepción, Osorno y Puerto Montt con comunas vecinas."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "decretar_diligencias_sin_exhorto",
+    "condiciones": [
+     "comunas_cercanas_y_conectadas"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En cualquier región se pueden decretar diligencias sin exhorto si la cercanía y conectividad lo aconsejan."
+   }
+  ]
+ },
+ {
+  "articulo": "440",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "notificar_comparecencia_personal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "442",
+     "436",
+     "437"
+    ],
+    "resumen": "Las citaciones a comparecencia personal fuera de audiencia se notifican electrónicamente; al demandado inactivo, por carta certificada."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "quedar_notificado_por_carta_certificada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "La notificación por carta certificada se entiende hecha al quinto día desde su entrega en correos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "designar_domicilio_para_notificaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Todo litigante debe fijar en su primera actuación un lugar dentro del radio urbano del tribunal."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "notificar_por_estado_diario",
+    "condiciones": [
+     "parte_no_designa_domicilio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si la parte no designa lugar, se le notifica por estado diario sin más trámite."
+   }
+  ]
+ },
+ {
+  "articulo": "441",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "quedar_notificado_por_estado_diario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las demás resoluciones se entienden notificadas al incluirse en el estado diario."
+   }
+  ]
+ },
+ {
+  "articulo": "442",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "designar_medio_electronico_de_notificacion",
+    "condiciones": [
+     "juez_califica_medio_expedito"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Salvo la primera al demandado, las notificaciones van al medio electrónico que fije el abogado, si el juez lo califica eficaz."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "partes",
+    "conducta": "quedar_notificado_por_estado_diario",
+    "condiciones": [
+     "no_designa_medio_electronico"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no se designa medio electrónico, todas las resoluciones posteriores se notifican por estado diario."
+   }
+  ]
+ },
+ {
+  "articulo": "443",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "promover_incidente_en_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los incidentes se promueven preferentemente en audiencia y se resuelven de inmediato."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "resolver_incidente_en_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Excepcionalmente el tribunal puede resolver el incidente en la sentencia definitiva."
+   }
+  ]
+ },
+ {
+  "articulo": "444",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "decretar_medidas_cautelares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez decreta las cautelas necesarias para asegurar el resultado y singularizar el patrimonio del obligado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "decretar_medidas_cautelares_proporcionales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las cautelares deben ser proporcionales a la cuantía del juicio."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "ejecutar_cautelar_antes_de_notificar",
+    "condiciones": [
+     "razones_graves"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "Por razones graves la cautelar puede cumplirse antes de notificar; sin notificación en cinco días pierde valor."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_medida_prejudicial_precautoria",
+    "condiciones": [
+     "acredita_fundamento_y_necesidad"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las precautorias proceden en cualquier estado y aun antes de la demanda, acreditando fundamento y necesidad."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "otro:demandante",
+    "conducta": "presentar_demanda",
+    "condiciones": [],
+    "excepciones": [
+     "termino_inminente_empresa_o_insolvencia"
+    ],
+    "remite_a": [],
+    "cantidad": "10 dias",
+    "resumen": "Si no se demanda en diez días desde la medida prejudicial, esta caduca y el solicitante responde de perjuicios."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "prorrogar_medida_prejudicial",
+    "condiciones": [
+     "termino_inminente_empresa_o_insolvencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante término inminente de la empresa o insolvencia manifiesta, el juez puede prorrogar la prejudicial."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "requerir_informacion_a_terceros",
+    "condiciones": [
+     "demanda_notificada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Notificada la demanda, el juez puede pedir información a organismos públicos, empresas o personas."
+   }
+  ]
+ },
+ {
+  "articulo": "445",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "pronunciarse_sobre_costas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Toda resolución que pone término a la causa o resuelve un incidente debe pronunciarse sobre costas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "trabajador",
+    "conducta": "destinar_costas_personales",
+    "condiciones": [
+     "privilegio_de_pobreza"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el trabajador litigó con privilegio de pobreza, las costas personales son para quien lo defendió."
+   }
+  ]
+ },
+ {
+  "articulo": "446",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:demandante",
+    "conducta": "presentar_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La demanda es escrita e indica tribunal, partes, hechos, derecho y peticiones concretas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:demandante",
+    "conducta": "acompanar_antecedentes_administrativos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La prueba documental va en la audiencia preparatoria, salvo la de actuaciones administrativas, que va con la demanda."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:demandante",
+    "conducta": "acompanar_resolucion_previsional",
+    "condiciones": [
+     "demanda_contra_institucion_de_seguridad_social"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra instituciones previsionales debe acompañarse la resolución final de la entidad o del fiscalizador."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "notificar_demanda_a_instituciones_previsionales",
+    "condiciones": [
+     "demanda_cotizaciones_impagas"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si se cobran cotizaciones impagas, el juez ordena notificar la demanda por carta certificada a las instituciones respectivas."
+   }
+  ]
+ },
+ {
+  "articulo": "447",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "declarar_incompetencia_de_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez incompetente debe declararlo de oficio, indicar el tribunal competente y remitirle los antecedentes."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "declarar_caducidad_de_oficio",
+    "condiciones": [
+     "caducidad_evidente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si la demanda muestra claramente la caducidad de la acción, el juez debe declararlo y no tramitarla."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "rechazar_de_plano_demanda",
+    "condiciones": [
+     "materia_seguridad_social",
+     "incumple_446_inciso_4"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "446"
+    ],
+    "resumen": "En materia previsional, el juez rechaza de plano la demanda si no se cumple el inciso cuarto del artículo anterior."
+   }
+  ]
+ },
+ {
+  "articulo": "448",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:demandante",
+    "conducta": "acumular_acciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El actor puede acumular todas sus acciones contra un mismo demandado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "otro:demandante",
+    "conducta": "ejercer_accion_dependiente",
+    "condiciones": [
+     "acciones_de_procedimientos_distintos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acciones de procedimientos distintos se deducen por separado; el plazo de la dependiente corre desde que la otra queda ejecutoriada."
+   }
+  ]
+ },
+ {
+  "articulo": "449",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "acumular_autos",
+    "condiciones": [
+     "acciones_identicas",
+     "mismo_demandado",
+     "mismo_estado_de_tramitacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede acumular causas idénticas contra un mismo demandado si están en igual estado y no hay retardo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "responder_solicitud_de_acumulacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "La parte no peticionaria tiene tres días para opinar sobre la acumulación."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "desacumular_causas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez siempre puede desacumular las causas."
+   }
+  ]
+ },
+ {
+  "articulo": "450",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "tramitar_en_dos_audiencias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El procedimiento general tiene una audiencia preparatoria y otra de juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "451",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "citar_audiencia_preparatoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "35 dias",
+    "resumen": "Admitida la demanda, se cita de inmediato a audiencia preparatoria dentro de 35 días."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "citar_audiencia_preparatoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias",
+    "resumen": "Entre la notificación de la demanda y la audiencia deben mediar al menos quince días."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "advertir_efectos_de_inasistencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La citación advierte que la audiencia se hará con quienes asistan y que allí deben ofrecerse las pruebas."
+   }
+  ]
+ },
+ {
+  "articulo": "452",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:demandado",
+    "conducta": "contestar_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "El demandado contesta por escrito al menos cinco días antes de la audiencia preparatoria."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:demandado",
+    "conducta": "pronunciarse_sobre_hechos_de_la_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La contestación expone hechos y derecho, excepciones o reconvención, y acepta o niega expresamente los hechos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:demandado",
+    "conducta": "deducir_reconvencion",
+    "condiciones": [
+     "tribunal_competente",
+     "intimamente_ligada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La reconvención procede si el tribunal es competente y está íntimamente ligada a la demanda."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "otro:demandado",
+    "conducta": "deducir_reconvencion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "446"
+    ],
+    "resumen": "La reconvención cumple los requisitos de la demanda y se tramita junto con ella."
+   }
+  ]
+ },
+ {
+  "articulo": "453",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "relatar_demanda_y_contestacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "452"
+    ],
+    "resumen": "N°1: la audiencia preparatoria se inicia con una relación breve de demanda, contestación, reconvención y excepciones."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "solicitar_nueva_audiencia_preparatoria",
+    "condiciones": [
+     "ninguna_parte_asiste"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "N°1: si nadie asiste, las partes pueden pedir una sola vez nueva fecha dentro de cinco días."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "resolver_excepciones_dilatorias",
+    "condiciones": [
+     "fallo_fundable_en_antecedentes_del_proceso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°1: evacuado el traslado, el tribunal resuelve de inmediato incompetencia, capacidad, ineptitud, caducidad, prescripción y procedimiento."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:demandante",
+    "conducta": "subsanar_defectos_de_la_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "N°1: los defectos se subsanan en cinco días, bajo apercibimiento de no seguir el juicio."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_apelacion",
+    "condiciones": [
+     "resolucion_acoge_incompetencia_caducidad_o_prescripcion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°1: solo es apelable, en la audiencia, la resolución que acoge incompetencia, caducidad o prescripción."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "presuncion",
+    "sujeto": "juez",
+    "conducta": "tener_hechos_por_tacitamente_admitidos",
+    "condiciones": [
+     "demandado_no_contesta_o_no_niega"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°1: si el demandado no contesta o no niega hechos, el juez puede tenerlos por admitidos en la sentencia."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fijar_hechos_no_controvertidos",
+    "condiciones": [
+     "allanamiento_parcial"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "462"
+    ],
+    "resumen": "N°1: ante allanamiento parcial, se fijan los hechos aceptados con valor de sentencia ejecutoriada y se ejecutan."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "llamar_a_conciliacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°2: terminada la discusión, el juez llama a conciliación proponiendo bases, sin quedar inhabilitado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "conciliar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°2: lo conciliado, total o parcialmente, consta en acta y vale como sentencia ejecutoriada."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "recibir_causa_a_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°3: trabada la litis, el tribunal recibe la causa a prueba fijando los hechos; solo procede reposición."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "dictar_sentencia",
+    "condiciones": [
+     "sin_hechos_controvertidos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°3: sin hechos sustanciales controvertidos, concluye la audiencia y se dicta sentencia."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "resolver_pertinencia_de_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°4: el juez resuelve fundadamente la pertinencia de la prueba; solo admite la necesaria y directamente relacionada."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "nulidad",
+    "sujeto": "tribunal",
+    "conducta": "valorar_prueba_ilicita",
+    "condiciones": [
+     "prueba_obtenida_ilicitamente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°4: la prueba obtenida por medios ilícitos o violando derechos fundamentales carece de valor."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "presuncion",
+    "sujeto": "juez",
+    "conducta": "tener_por_probadas_alegaciones",
+    "condiciones": [
+     "omision_injustificada_de_exhibicion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°5: si se omite sin causa exhibir documentos que deben obrar en poder de una parte, pueden darse por probadas las alegaciones contrarias."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "fijar_audiencia_de_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "N°6: la audiencia de juicio se fija en un plazo no superior a 30 días; las partes quedan citadas por ley."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "decretar_medidas_cautelares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°7: se decretan o revisan las medidas cautelares procedentes."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "despachar_citaciones_y_oficios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°8: se despachan citaciones y oficios; la absolución de posiciones se pide una vez por parte."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "citar_testigos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "8 dias",
+    "resumen": "N°8: los testigos se citan por carta certificada con al menos ocho días de anticipación."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "plazo",
+    "sujeto": "otro:perito",
+    "conducta": "entregar_informe_pericial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "N°8: el informe pericial debe estar disponible al menos tres días antes del juicio."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "obligacion",
+    "sujeto": "otro:requerido_por_oficio",
+    "conducta": "responder_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "N°8: el destinatario de un oficio debe responderlo en el plazo fijado, a más tardar tres días antes del juicio."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "decretar_prueba_de_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°9: el juez puede decretar diligencias probatorias a rendirse en el juicio."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "levantar_acta_de_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°10: se levanta acta breve con los datos de la audiencia, excepciones, hechos a probar y testigos."
+   }
+  ]
+ },
+ {
+  "articulo": "454",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "rendir_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°1: se rinde primero la prueba del demandante, luego la del demandado, en orden documental, confesional y testimonial."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "probar_causal_de_despido",
+    "condiciones": [
+     "juicio_por_despido"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "162"
+    ],
+    "resumen": "N°1: en juicios por despido el empleador prueba primero los hechos de la carta y no puede invocar otros."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "impugnar_prueba_instrumental",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°2: la impugnación de documentos se formula oralmente en la audiencia preparatoria o de juicio."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "presuncion",
+    "sujeto": "juez",
+    "conducta": "presumir_efectivas_alegaciones",
+    "condiciones": [
+     "confesante_no_comparece_o_evade"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°3: si el citado a confesar no asiste, se niega o es evasivo, pueden presumirse ciertas las alegaciones contrarias."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "absolver_posiciones_personalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "4"
+    ],
+    "resumen": "N°3: el citado a absolver concurre personalmente o mediante mandatario escrito; el del empleador debe ser de los del art. 4."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "reducir_numero_de_absolventes",
+    "condiciones": [
+     "pluralidad_de_demandantes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°3: con muchos demandantes citados a confesar, el juez puede reducir su número."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "formular_posiciones_verbalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°4: las posiciones son verbales, pertinentes y claras; el juez puede rechazarlas y preguntar él mismo."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "presentar_testigos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°5: se admiten hasta cuatro testigos por parte, o por causa acumulada."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "modificar_numero_de_testigos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°5: el juez puede ampliar fundadamente o reducir los testigos, e incluso prescindir de ellos si es reiterativo."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "advertir_sanciones_falso_testimonio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-penal:209"
+    ],
+    "resumen": "N°5: antes de declarar, el juez advierte al testigo las penas del falso testimonio."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "formular_tachas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°5: no se admiten tachas; las observaciones sobre testigos van en las conclusiones."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "otro:testigo",
+    "conducta": "justificar_inasistencia_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°5: comparecer como testigo justifica siempre la ausencia a obligaciones laborales o educativas, sin consecuencias adversas."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "formular_preguntas_asertivas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°6: las preguntas a testigos no pueden ser asertivas, sugestivas ni ajenas al objeto de prueba."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "obtener_prueba_pendiente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "3"
+    ],
+    "resumen": "N°7: si falta un oficio, peritaje o informe de la DT relevante, el juez lo procura o fija nueva audiencia breve."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "incorporar_prueba_no_regulada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°8: la prueba no regulada se incorpora en la forma que fije el tribunal, por analogía."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "formular_observaciones_a_la_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°9: rendida la prueba, las partes formulan oralmente observaciones y conclusiones."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "acreditar_entorpecimiento",
+    "condiciones": [
+     "hechos_sobrevinientes_graves"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°10: el entorpecimiento para confesar se acredita al invocarlo y solo se acepta por hechos graves sobrevinientes."
+   }
+  ]
+ },
+ {
+  "articulo": "455",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "levantar_acta_de_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al terminar la audiencia se levanta acta con lugar, fecha, tribunal y comparecientes."
+   }
+  ]
+ },
+ {
+  "articulo": "456",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "apreciar_prueba_conforme_sana_critica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal valora la prueba según la sana crítica."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fundamentar_valoracion_de_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Debe explicitar las razones jurídicas, lógicas, científicas o de experiencia de su valoración."
+   }
+  ]
+ },
+ {
+  "articulo": "457",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "juez",
+    "conducta": "dictar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias",
+    "resumen": "El juez falla al término del juicio o dentro de quince días, citando a las partes para notificarles."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "quedar_notificado_de_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes quedan notificadas de la sentencia en la audiencia fijada, asistan o no."
+   }
+  ]
+ },
+ {
+  "articulo": "458",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "dictar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia resuelve las acciones, excepciones e incidentes pendientes."
+   }
+  ]
+ },
+ {
+  "articulo": "459",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "fundamentar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia contiene partes, hechos, análisis de la prueba, fundamentos, decisión con montos y costas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "dictar_sentencia",
+    "condiciones": [
+     "sentencia_en_audiencia_preparatoria"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia en audiencia preparatoria solo requiere algunos de esos requisitos."
+   }
+  ]
+ },
+ {
+  "articulo": "460",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "repetir_audiencia_de_juicio",
+    "condiciones": [
+     "juez_impedido_de_fallar"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el juez que presidió el juicio no puede fallar, la audiencia debe repetirse."
+   }
+  ]
+ },
+ {
+  "articulo": "461",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "notificar_sentencia_a_instituciones_previsionales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-17322",
+     "dl-3500"
+    ],
+    "resumen": "La sentencia se notifica a las entidades de seguridad social para que cobren conforme a la ley 17.322 o el DL 3.500."
+   }
+  ]
+ },
+ {
+  "articulo": "462",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "certificar_ejecutoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal certifica de oficio que la sentencia está firme."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "iniciar_ejecucion_de_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "Si no se acredita el cumplimiento en cinco días, el tribunal inicia de oficio la ejecución."
+   }
+  ]
+ },
+ {
+  "articulo": "463",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "tramitar_ejecucion_de_oficio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La ejecución de títulos laborales se tramita de oficio y por escrito."
+   }
+  ]
+ },
+ {
+  "articulo": "464",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "tribunal",
+    "conducta": "calificar_titulo_ejecutivo_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Enumera títulos ejecutivos laborales: sentencias firmes, conciliaciones, finiquitos ratificados, actas ante la Inspección e instrumentos colectivos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "tribunal",
+    "conducta": "calificar_titulo_ejecutivo_laboral",
+    "condiciones": [
+     "numeral_6"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También es título ejecutivo cualquier otro al que las leyes laborales o previsionales den fuerza ejecutiva."
+   }
+  ]
+ },
+ {
+  "articulo": "465",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_codigo_procedimiento_civil_supletoriamente",
+    "condiciones": [],
+    "excepciones": [
+     "contrario_a_principios_procedimiento_laboral"
+    ],
+    "remite_a": [
+     "ley-1552"
+    ],
+    "resumen": "El cumplimiento de sentencias sigue este párrafo y, supletoriamente, el Título XIX del Libro I del CPC."
+   }
+  ]
+ },
+ {
+  "articulo": "466",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "remitir_causa_a_juzgado_de_cobranza",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "462"
+    ],
+    "cantidad": "5 dias",
+    "resumen": "Firme la sentencia e incumplida, el tribunal la remite en cinco días al juzgado de cobranza si corresponde."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "remitir_a_unidad_de_liquidacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Recibidos los antecedentes, se envían a la unidad de liquidación para calcular el crédito con reajustes e intereses."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "otro:unidad_de_liquidacion",
+    "conducta": "practicar_liquidacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "La liquidación se practica en tres días y se notifica por carta certificada."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "otro:ejecutado",
+    "conducta": "pagar_deuda_liquidada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "El ejecutado es requerido para pagar dentro de cinco días."
+   }
+  ]
+ },
+ {
+  "articulo": "467",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "ordenar_retencion_devolucion_de_impuestos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Iniciada la ejecución, el tribunal puede ordenar a Tesorería retener la devolución de impuestos del ejecutado, como cautelar."
+   }
+  ]
+ },
+ {
+  "articulo": "468",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "ratificar_convenio_de_pago_ante_juez",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El convenio de pago debe ratificarse ante el juez, con reajustes e intereses, y tiene mérito ejecutivo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "otro:ejecutante",
+    "conducta": "solicitar_cumplimiento_convenio",
+    "condiciones": [
+     "incumplimiento_de_cuota"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "60 dias",
+    "resumen": "Incumplida una cuota, la deuda se hace exigible y el acreedor tiene 60 días para pedir el pago."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "sancion",
+    "sujeto": "juez",
+    "conducta": "incrementar_deuda",
+    "condiciones": [
+     "incumplimiento_de_cuota"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "150 porcentaje",
+    "resumen": "El juez puede aumentar el saldo adeudado hasta en un 150%."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "tramitar_incidentalmente_incremento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "169"
+    ],
+    "resumen": "El incremento, incluido el del art. 169, se tramita como incidente."
+   }
+  ]
+ },
+ {
+  "articulo": "469",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "objetar_liquidacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "Las partes tienen cinco días para objetar la liquidación solo por errores de cálculo, bases o índices."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "resolver_objecion_de_plano",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal resuelve de plano la objeción, pudiendo oír a la contraria."
+   }
+  ]
+ },
+ {
+  "articulo": "470",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:ejecutado",
+    "conducta": "oponer_excepciones_a_la_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "469"
+    ],
+    "cantidad": "5 dias",
+    "resumen": "En el mismo plazo, el ejecutado solo puede oponer pago, remisión, novación o transacción, con antecedentes escritos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_apelacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "Tras traslado de tres días se resuelve; la sentencia es apelable en efecto devolutivo."
+   }
+  ]
+ },
+ {
+  "articulo": "471",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "trabar_embargo",
+    "condiciones": [
+     "ejecutado_no_paga"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "466",
+     "468"
+    ],
+    "resumen": "Si no paga en plazo, el ministro de fe embarga bienes suficientes sin necesidad de orden previa."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "ordenar_pago_al_ejecutante",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "75 porcentaje",
+    "resumen": "Sin oposición o rechazada, se paga al ejecutante; los bienes se rematan con mínimos de 75% y 50% de tasación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:ejecutante",
+    "conducta": "adjudicarse_bienes_rematados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El ejecutante puede participar en el remate y adjudicarse bienes con cargo a su crédito."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "fijar_tramites_de_apremio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal fija los trámites de apremio según los principios laborales y como referencia la ejecución civil."
+   }
+  ]
+ },
+ {
+  "articulo": "472",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_apelacion",
+    "condiciones": [
+     "procedimiento_de_ejecucion"
+    ],
+    "excepciones": [
+     "470"
+    ],
+    "remite_a": [
+     "470"
+    ],
+    "resumen": "Las resoluciones del procedimiento de ejecución son inapelables, salvo la del artículo 470."
+   }
+  ]
+ },
+ {
+  "articulo": "473",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_codigo_procedimiento_civil_supletoriamente",
+    "condiciones": [
+     "titulo_distinto_de_sentencia"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "464",
+     "ley-1552"
+    ],
+    "resumen": "Los títulos distintos de la sentencia se ejecutan por estas reglas y supletoriamente por el Libro III del CPC."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "otro:unidad_de_liquidacion",
+    "conducta": "practicar_liquidacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "Despachada la ejecución, la liquidación se practica en tres días."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:ministro_de_fe",
+    "conducta": "requerir_pago_personalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "437"
+    ],
+    "resumen": "El requerimiento y la liquidación se notifican personalmente o según el art. 437; si el deudor no asiste, se embarga."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_reglas_de_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "467",
+     "468",
+     "469",
+     "470",
+     "471"
+    ],
+    "resumen": "En lo demás rigen los artículos 467 a 471 en las partes indicadas."
+   }
+  ]
+ },
+ {
+  "articulo": "474",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_codigo_procedimiento_civil_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-1552"
+    ],
+    "resumen": "Los recursos se rigen por este párrafo y supletoriamente por el Libro I del CPC."
+   }
+  ]
+ },
+ {
+  "articulo": "475",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_reposicion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede reposición contra autos, decretos e interlocutorias que no ponen término al juicio."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_reposicion",
+    "condiciones": [
+     "resolucion_dictada_en_audiencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra resoluciones en audiencia, la reposición es verbal e inmediata y se resuelve en el acto."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_reposicion",
+    "condiciones": [
+     "resolucion_dictada_fuera_de_audiencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "Fuera de audiencia se repone en tres días, o al inicio de una audiencia que ocurra antes."
+   }
+  ]
+ },
+ {
+  "articulo": "476",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_apelacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Solo son apelables las interlocutorias que terminan el juicio, las de cautelares y las de liquidaciones previsionales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "conceder_apelacion_efecto_devolutivo",
+    "condiciones": [
+     "resolucion_sobre_medida_cautelar"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La apelación de la cautelar otorgada o del rechazo de su alzamiento se concede en efecto devolutivo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "conceder_apelacion_efecto_devolutivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Igual efecto tiene la apelación de liquidaciones de beneficios de seguridad social."
+   }
+  ]
+ },
+ {
+  "articulo": "477",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "infraccion_sustancial_de_garantias_o_ley_influyente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra la sentencia definitiva solo procede nulidad por infracción sustancial de garantías o de ley influyente en lo dispositivo."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "interponer_otros_recursos_contra_sentencia_definitiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra la sentencia definitiva no procede ningún otro recurso."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La nulidad busca invalidar el procedimiento y la sentencia, o solo esta."
+   }
+  ]
+ },
+ {
+  "articulo": "478",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "letra_a"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También procede por juez incompetente, implicado o recusado."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "letra_b"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede por infracción manifiesta de la sana crítica."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "letra_c"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede si debe alterarse la calificación jurídica sin modificar los hechos establecidos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "letra_d"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede por violación de la inmediación u otro requisito con nulidad expresa."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "letra_e"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "459",
+     "495",
+     "501"
+    ],
+    "resumen": "Procede por omisión de requisitos de la sentencia, decisiones contradictorias, ultra o extra petita."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [
+     "letra_f"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede si la sentencia contraría una cosa juzgada alegada oportunamente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "dictar_sentencia_de_reemplazo",
+    "condiciones": [
+     "causal_letras_b_c_e_f"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acogida la nulidad por letras b, c, e o f, la Corte dicta sentencia de reemplazo; en los demás casos, remite el proceso."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "declarar_nulidad_procesal",
+    "condiciones": [],
+    "excepciones": [
+     "vicio_influye_en_lo_dispositivo"
+    ],
+    "remite_a": [],
+    "resumen": "No anulan defectos sin influencia en lo dispositivo ni vicios conocidos y no reclamados oportunamente."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "otro:recurrente",
+    "conducta": "senalar_causales_conjuntas_o_subsidiarias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si hay varias causales, debe indicarse si se invocan conjunta o subsidiariamente."
+   }
+  ]
+ },
+ {
+  "articulo": "479",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias",
+    "resumen": "La nulidad se interpone por escrito ante el tribunal que falló, en diez días desde la notificación."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:recurrente",
+    "conducta": "fundamentar_recurso_de_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El escrito expresa el vicio y cómo la infracción influye sustancialmente en lo dispositivo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:recurrente",
+    "conducta": "invocar_nuevas_causales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Interpuesto el recurso no pueden agregarse causales."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "acoger_nulidad_por_causal_distinta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "478"
+    ],
+    "resumen": "La Corte puede acoger de oficio por otra causal del artículo 478."
+   }
+  ]
+ },
+ {
+  "articulo": "480",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "pronunciarse_sobre_admisibilidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "479"
+    ],
+    "resumen": "El tribunal a quo declara admisible el recurso si cumple los requisitos de forma y plazo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "remitir_antecedentes_a_la_corte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "Remite a la Corte en tres días copia de la sentencia, audio y escritos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "suspender_efectos_de_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La nulidad suspende los efectos de la sentencia recurrida."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "extender_efectos_de_nulidad",
+    "condiciones": [],
+    "excepciones": [
+     "fundamentos_exclusivamente_personales"
+    ],
+    "remite_a": [],
+    "resumen": "El fallo favorable aprovecha a las demás partes, salvo fundamentos exclusivamente personales."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "pronunciarse_sobre_admisibilidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "479"
+    ],
+    "resumen": "La Corte revisa en cuenta la admisibilidad y la rechaza si faltan requisitos, fundamentos o preparación."
+   }
+  ]
+ },
+ {
+  "articulo": "481",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "alegar_sin_relacion_previa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes alegan sin relación previa."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "alegar_ante_la_corte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada alegato dura como máximo treinta minutos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "rendir_prueba_en_recurso",
+    "condiciones": [],
+    "excepciones": [
+     "prueba_de_la_causal"
+    ],
+    "remite_a": [],
+    "resumen": "No se admite prueba salvo la necesaria para acreditar la causal de nulidad."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "sancion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "declarar_abandono_del_recurso",
+    "condiciones": [
+     "recurrente_no_comparece"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La inasistencia del recurrente produce el abandono del recurso a su respecto."
+   }
+  ]
+ },
+ {
+  "articulo": "482",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "fallar_recurso_de_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "La Corte falla la nulidad en cinco días desde la vista."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "devolver_causa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 dias",
+    "resumen": "Si no corresponde reemplazo, la Corte devuelve la causa en dos días indicando el estado del proceso."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "corregir_errores_de_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte puede corregir errores que no influyen en lo dispositivo."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "recurrir_contra_fallo_de_nulidad",
+    "condiciones": [],
+    "excepciones": [
+     "483"
+    ],
+    "remite_a": [],
+    "resumen": "No procede recurso contra el fallo de nulidad ni contra la sentencia del nuevo juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "483",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_unificacion_de_jurisprudencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "482"
+    ],
+    "resumen": "Excepcionalmente, contra el fallo de nulidad procede unificación de jurisprudencia."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_unificacion_de_jurisprudencia",
+    "condiciones": [
+     "interpretaciones_divergentes_en_fallos_firmes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede si hay interpretaciones distintas sobre la materia de derecho en fallos firmes de tribunales superiores."
+   }
+  ]
+ },
+ {
+  "articulo": "483-a",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "interponer_recurso_de_unificacion_de_jurisprudencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "483"
+    ],
+    "cantidad": "15 dias",
+    "resumen": "Se interpone ante la Corte de Apelaciones en quince días para que lo conozca la Corte Suprema."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:recurrente",
+    "conducta": "fundamentar_recurso_de_unificacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Debe relatar las interpretaciones divergentes y acompañar copia de los fallos; luego no puede modificarse."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "declarar_inadmisible_por_extemporaneo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "La Corte de Apelaciones solo puede declararlo inadmisible por extemporáneo; cabe reposición en cinco días."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "otro:parte_vencida",
+    "conducta": "exigir_fianza_de_resultas",
+    "condiciones": [
+     "solicitud_conjunta_con_recurso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El recurso no suspende la ejecución, pero el vencido puede exigir fianza de resultas."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "resolver_fianza_de_resultas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al admitirlo, la Corte resuelve de plano la petición de fianza, sin recurso."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "remitir_antecedentes_a_la_corte",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte de Apelaciones remite los antecedentes a la Corte Suprema."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "declarar_inadmisible_recurso",
+    "condiciones": [
+     "unanimidad"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sala de la Corte Suprema solo lo declara inadmisible por unanimidad y fundadamente; cabe reposición."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "plazo",
+    "sujeto": "otro:recurrido",
+    "conducta": "hacerse_parte_en_recurso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias",
+    "resumen": "Admitido, el recurrido tiene diez días para hacerse parte y formular observaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "483-b",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "conocer_recurso_de_unificacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La vista sigue las reglas de la apelación; los alegatos duran hasta treinta minutos."
+   }
+  ]
+ },
+ {
+  "articulo": "483-c",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "fallar_recurso_de_unificacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fallo solo afecta la causa respectiva, no las sentencias invocadas como antecedente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "dictar_sentencia_de_reemplazo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al acogerlo, la Corte Suprema dicta separadamente sentencia de reemplazo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "recurrir_contra_fallo_de_unificacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra esas sentencias no procede recurso, salvo aclaración o enmienda."
+   }
+  ]
+ },
+ {
+  "articulo": "484",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "conocer_causas_laborales_con_preferencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las causas laborales tienen preferencia y se ven por orden de ingreso."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:presidente_corte_de_apelaciones",
+    "conducta": "designar_dia_semanal_causas_laborales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-organico-de-tribunales:69"
+    ],
+    "resumen": "Debe destinarse al menos un día por semana a causas laborales; el presidente responde disciplinariamente."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:presidente_corte_de_apelaciones",
+    "conducta": "destinar_sala_exclusiva",
+    "condiciones": [
+     "atraso_mayor_dos_meses",
+     "corte_con_mas_de_dos_salas"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 meses",
+    "resumen": "Si el atraso supera dos meses, una sala se dedica exclusivamente a causas laborales."
+   }
+  ]
+ },
+ {
+  "articulo": "485",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_tutela_de_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "constitucion:19"
+    ],
+    "resumen": "El procedimiento de tutela protege ciertos derechos constitucionales lesionados por facultades del empleador."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "tribunal",
+    "conducta": "conocer_tutela_de_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "2"
+    ],
+    "resumen": "También se aplica a los actos discriminatorios del art. 2, salvo los de su inciso sexto."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "lesionar_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hay lesión si el empleador limita derechos sin justificación, arbitraria o desproporcionadamente, o por represalias."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "ejercer_represalias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Son lesivas las represalias por denuncias, acciones judiciales, ser testigo o por fiscalización de la DT."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "denunciar_tutela_tras_recurso_de_proteccion",
+    "condiciones": [
+     "recurso_de_proteccion_interpuesto"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "constitucion:20"
+    ],
+    "resumen": "Interpuesta acción de protección, no puede deducirse tutela por los mismos hechos."
+   }
+  ]
+ },
+ {
+  "articulo": "486",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Todo trabajador u organización sindical con interés legítimo puede pedir tutela de derechos fundamentales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "organizacion_sindical",
+    "conducta": "hacerse_parte_como_coadyuvante",
+    "condiciones": [
+     "trabajador_afiliado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sindicato del trabajador denunciante puede intervenir como tercero coadyuvante."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "organizacion_sindical",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [
+     "trabajador_afiliado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sindicato del afectado puede denunciar como parte principal."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "emitir_informe_de_fiscalizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "A pedido del tribunal, la Inspección informa sobre los hechos y puede hacerse parte."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-2-1967",
+     "505"
+    ],
+    "resumen": "Si la Inspección constata una vulneración, debe denunciarla al tribunal con su informe de fiscalización."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "realizar_mediacion_previa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Antes de denunciar, la Inspección debe mediar entre las partes para corregir las infracciones."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "168"
+    ],
+    "cantidad": "60 dias",
+    "resumen": "La denuncia se interpone en 60 días desde la vulneración; el plazo se suspende como en el art. 168."
+   }
+  ]
+ },
+ {
+  "articulo": "487",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "conocer_tutela_de_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "485"
+    ],
+    "resumen": "Este procedimiento se limita a la tutela de los derechos del artículo 485."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "trabajador",
+    "conducta": "acumular_acciones",
+    "condiciones": [],
+    "excepciones": [
+     "489"
+    ],
+    "remite_a": [],
+    "resumen": "No puede acumularse con acciones de otra naturaleza ni con igual pretensión por otros fundamentos."
+   }
+  ]
+ },
+ {
+  "articulo": "488",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "tramitar_tutela_con_preferencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las causas de tutela tienen preferencia sobre las demás del tribunal."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "tramitar_tutela_con_preferencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los recursos en estas causas también se resuelven con preferencia."
+   }
+  ]
+ },
+ {
+  "articulo": "489",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [
+     "vulneracion_con_ocasion_del_despido"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "485"
+    ],
+    "resumen": "Si la lesión ocurre con ocasión del despido, solo el trabajador afectado puede pedir tutela."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "168"
+    ],
+    "cantidad": "60 dias",
+    "resumen": "La denuncia por despido se presenta en 60 días desde la separación, suspendibles según el art. 168."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "ordenar_pago_indemnizacion_por_tutela",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "162",
+     "163",
+     "168"
+    ],
+    "cantidad": "11 remuneraciones",
+    "resumen": "Acogida, el juez ordena las indemnizaciones por aviso y años de servicio con recargo, más una de 6 a 11 remuneraciones."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "optar_por_reincorporacion",
+    "condiciones": [
+     "despido_discriminatorio_grave"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "2"
+    ],
+    "resumen": "Si el despido es discriminatorio grave, el trabajador elige entre reincorporación o indemnizaciones."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fijar_indemnizacion_incidentalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si opta por indemnización, el tribunal la fija incidentalmente."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "requerir_informe_de_fiscalizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "486"
+    ],
+    "resumen": "El juez puede requerir el informe de fiscalización del inciso cuarto del art. 486."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "acumular_acciones",
+    "condiciones": [
+     "acciones_emanan_de_mismos_hechos"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "488"
+    ],
+    "resumen": "Las acciones laborales de los mismos hechos se ejercen junto a la tutela; la de despido injustificado, subsidiariamente."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "sancion",
+    "sujeto": "trabajador",
+    "conducta": "renunciar_accion_no_ejercida",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No ejercer así las acciones implica renunciarlas."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "ordenar_pago_indemnizacion_por_tutela",
+    "condiciones": [
+     "funcionario_publico_con_estatuto_especial"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "1",
+     "162",
+     "163"
+    ],
+    "cantidad": "11 remuneraciones",
+    "resumen": "A funcionarios del art. 1 inciso 2 no se pagan las de 162 y 163, sino una de 6 a 11 remuneraciones."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "optar_por_reincorporacion",
+    "condiciones": [
+     "funcionario_publico_con_estatuto_especial",
+     "despido_discriminatorio_grave"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "2"
+    ],
+    "resumen": "El funcionario despedido discriminatoriamente en forma grave puede optar por reincorporarse."
+   }
+  ]
+ },
+ {
+  "articulo": "489-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "presuncion",
+    "sujeto": "juez",
+    "conducta": "calificar_despido_discriminatorio_grave",
+    "condiciones": [
+     "despido_discriminatorio",
+     "trabajador_con_cancer"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "489"
+    ],
+    "resumen": "El despido discriminatorio por padecer cáncer siempre se considera grave."
+   }
+  ]
+ },
+ {
+  "articulo": "490",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "presentar_denuncia_de_tutela",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "446"
+    ],
+    "resumen": "La denuncia cumple los requisitos de la demanda y describe los hechos lesivos con sus antecedentes."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "subsanar_defectos_de_la_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias",
+    "resumen": "Si faltan, se otorga un plazo fatal de cinco días para completarla."
+   }
+  ]
+ },
+ {
+  "articulo": "491",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_general_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Admitida la denuncia, se tramita según el procedimiento de aplicación general."
+   }
+  ]
+ },
+ {
+  "articulo": "492",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "suspender_efectos_del_acto_impugnado",
+    "condiciones": [
+     "lesion_grave_o_irreversible"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En la primera resolución el juez suspende el acto si la lesión es grave o irreversible."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "juez",
+    "conducta": "aplicar_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "100 utm",
+    "resumen": "La suspensión se decreta bajo multa de 50 a 100 UTM, repetible hasta su cumplimiento."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "partes",
+    "conducta": "recurrir_contra_suspension",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra la resolución de suspensión no procede recurso."
+   }
+  ]
+ },
+ {
+  "articulo": "493",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:denunciado",
+    "conducta": "justificar_medidas_adoptadas",
+    "condiciones": [
+     "indicios_suficientes_de_vulneracion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con indicios suficientes de vulneración, el denunciado debe justificar sus medidas y su proporcionalidad."
+   }
+  ]
+ },
+ {
+  "articulo": "494",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "juez",
+    "conducta": "dictar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "457"
+    ],
+    "cantidad": "10 dias",
+    "resumen": "El juez dicta sentencia en la audiencia o dentro de diez días, aplicando el art. 457."
+   }
+  ]
+ },
+ {
+  "articulo": "495",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "fundamentar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "492"
+    ],
+    "resumen": "La sentencia declara si hubo lesión, ordena su cese, fija reparaciones e impone multas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "juez",
+    "conducta": "autorizar_acuerdo_que_mantenga_lesion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez debe restablecer la situación previa y no puede aprobar acuerdos que dejen indemne la conducta lesiva."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "remitir_sentencia_a_direccion_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Copia de la sentencia se envía a la Dirección del Trabajo para su registro."
+   }
+  ]
+ },
+ {
+  "articulo": "496",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_monitorio",
+    "condiciones": [
+     "cuantia_hasta_15_ingresos_minimos"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "162",
+     "201"
+    ],
+    "cantidad": "15 ingresos_minimos",
+    "resumen": "El procedimiento monitorio rige para contiendas de hasta 15 ingresos mínimos, sin recargos del 162, y las del art. 201."
+   }
+  ]
+ },
+ {
+  "articulo": "497",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "reclamar_ante_inspeccion_del_trabajo",
+    "condiciones": [],
+    "excepciones": [
+     "201"
+    ],
+    "remite_a": [],
+    "resumen": "Antes de demandar en monitorio debe reclamarse ante la Inspección, que fija comparendo al recibir el reclamo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "reclamar_ante_inspeccion_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "201"
+    ],
+    "resumen": "Se exceptúan del reclamo previo las acciones del art. 201."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "citar_comparendo_de_conciliacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "508"
+    ],
+    "resumen": "La citación al comparendo se hace por carta certificada o por funcionario ministro de fe, entregándola al empleador o a un adulto."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "concurrir_con_instrumentos_probatorios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes concurren al comparendo con contratos, liquidaciones, registros y demás documentos."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "levantar_acta_de_comparendo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se levanta acta del comparendo y se entrega copia a los asistentes."
+   }
+  ]
+ },
+ {
+  "articulo": "498",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "trabajador",
+    "conducta": "archivar_reclamo",
+    "condiciones": [
+     "reclamante_no_comparece"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el reclamante citado no asiste, se archiva el reclamo administrativo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "presentar_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Aun así, el trabajador puede demandar en procedimiento de aplicación general."
+   }
+  ]
+ },
+ {
+  "articulo": "499",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "presentar_demanda",
+    "condiciones": [
+     "sin_conciliacion_total"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "168",
+     "201"
+    ],
+    "resumen": "Sin conciliación, con conciliación parcial o inasistencia del reclamado, el trabajador puede demandar dentro de los plazos de los arts. 168 y 201."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "presentar_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "446"
+    ],
+    "resumen": "La demanda es escrita con los requisitos del art. 446."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "acompanar_acta_de_comparendo",
+    "condiciones": [],
+    "excepciones": [
+     "201"
+    ],
+    "remite_a": [],
+    "resumen": "Se acompaña el acta y documentos del comparendo, salvo en acciones del art. 201."
+   }
+  ]
+ },
+ {
+  "articulo": "500",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "resolver_de_plano_demanda_monitoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez acoge o rechaza de plano la demanda considerando complejidad, comparecencia y pagos; si faltan antecedentes, cita a audiencia."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "reclamar_resolucion_monitoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias_habiles",
+    "resumen": "Las partes pueden reclamar de esa resolución en diez días hábiles, sin otro recurso."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "notificar_personalmente_demanda",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La notificación al demandado sigue las reglas generales."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "advertir_efectos_de_no_reclamar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La notificación advierte los efectos de no reclamar o hacerlo tarde."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "citar_audiencia_unica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias",
+    "resumen": "Reclamada, se cita a audiencia única en quince días; si faltaban antecedentes, dentro de veinte con cinco de antelación."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "iniciar_ejecucion_de_oficio",
+    "condiciones": [
+     "reclamo_parcial_del_empleador"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "462"
+    ],
+    "resumen": "Si el empleador reclama solo en parte, lo no reclamado se ejecuta según el art. 462."
+   }
+  ]
+ },
+ {
+  "articulo": "501",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "concurrir_con_instrumentos_probatorios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes asisten con toda su prueba; el mandatario debe tener facultad de transigir."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "celebrar_audiencia_con_partes_asistentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La audiencia se celebra con la parte que asista."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "dictar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "459"
+    ],
+    "resumen": "El juez falla al término de la audiencia con los requisitos 1, 2, 5, 6 y 7 del art. 459."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "juez",
+    "conducta": "dictar_sentencia",
+    "condiciones": [
+     "causa_compleja_o_de_interes_colectivo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "457"
+    ],
+    "cantidad": "3 dias",
+    "resumen": "En causas colectivas o complejas, puede fallar fundadamente hasta tres días después."
+   }
+  ]
+ },
+ {
+  "articulo": "502",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "recurrir_resolucion_monitoria",
+    "condiciones": [],
+    "excepciones": [
+     "483"
+    ],
+    "remite_a": [
+     "483"
+    ],
+    "resumen": "En el monitorio proceden todos los recursos del Código salvo unificación de jurisprudencia."
+   }
+  ]
+ },
+ {
+  "articulo": "503",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las sanciones por infracciones laborales y previsionales las aplican administrativamente los inspectores, como ministros de fe."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_representacion_del_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "4"
+    ],
+    "resumen": "En los trámites sancionatorios rige la presunción de representación del art. 4."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "reclamar_multa_administrativa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias_habiles",
+    "resumen": "La multa es reclamable ante el juez laboral en quince días hábiles contra el jefe de la Inspección."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_monitorio",
+    "condiciones": [
+     "multa_hasta_10_ingresos_minimos"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "500"
+    ],
+    "cantidad": "10 ingresos_minimos",
+    "resumen": "La reclamación sigue el procedimiento general, o el monitorio si la multa no supera 10 ingresos mínimos."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "recurrir_resolucion_monitoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "502"
+    ],
+    "resumen": "Contra la sentencia de reclamación caben los recursos del art. 502."
+   }
+  ]
+ },
+ {
+  "articulo": "504",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_monitorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "500"
+    ],
+    "resumen": "Las reclamaciones contra resoluciones de la DT distintas de multas se tramitan en procedimiento monitorio."
+   }
+  ]
+ },
+ {
+  "articulo": "505",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_cumplimiento_legislacion_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT fiscaliza e interpreta la legislación laboral, sin perjuicio de otros servicios."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "otro:funcionario_publico",
+    "conducta": "informar_infracciones_laborales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los funcionarios públicos deben informar a la Inspección las infracciones laborales que conozcan."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "disponer_consulta_publica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Director puede someter a consulta pública sus normas interpretativas generales, remitiéndolas al Consejo Superior Laboral."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "publicar_procedimiento_de_consulta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT publica el procedimiento de consulta, electrónica, pública y no vinculante."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "disponer_consulta_publica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20500"
+    ],
+    "resumen": "La consulta no afecta lo dispuesto en la ley 20.500."
+   }
+  ]
+ },
+ {
+  "articulo": "505-bis",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "clasificar_tamano_de_empresa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los empleadores se clasifican en micro, pequeña, mediana y gran empresa según su número de trabajadores."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "clasificar_tamano_de_empresa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Micro: 1 a 9; pequeña: 10 a 49; mediana: 50 a 199; grande: 200 o más trabajadores."
+   }
+  ]
+ },
+ {
+  "articulo": "505-a",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "ajustar_fiscalizacion_a_principios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-2-1967",
+     "ley-18575",
+     "ley-19880"
+    ],
+    "resumen": "La fiscalización se ajusta a los principios de la Administración del Estado según la LOC 18.575 y la ley 19.880."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "regular_procedimiento_de_fiscalizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El jefe del servicio regula por resolución el procedimiento de fiscalización con derechos y deberes de los intervinientes."
+   }
+  ]
+ },
+ {
+  "articulo": "506",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [],
+    "excepciones": [
+     "sancion_especial"
+    ],
+    "remite_a": [],
+    "resumen": "Las infracciones sin sanción especial se multan según la gravedad y el tamaño de la empresa."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "micro_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "505-bis"
+    ],
+    "cantidad": "5 utm",
+    "resumen": "Micro empresa: multa de 1 a 5 UTM."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "pequena_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "505-bis"
+    ],
+    "cantidad": "10 utm",
+    "resumen": "Pequeña empresa: multa de 1 a 10 UTM."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "mediana_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "505-bis"
+    ],
+    "cantidad": "40 utm",
+    "resumen": "Mediana empresa: multa de 2 a 40 UTM."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "gran_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "505-bis"
+    ],
+    "cantidad": "60 utm",
+    "resumen": "Gran empresa: multa de 3 a 60 UTM."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "multa_especial",
+     "condiciones_incisos_4_y_5"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "506"
+    ],
+    "resumen": "Las multas especiales pueden duplicarse o triplicarse si concurren las condiciones de los incisos cuarto y quinto."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "infraccion_fuero_sindical"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "70 utm",
+    "resumen": "Infringir el fuero sindical se multa con 14 a 70 UTM."
+   }
+  ]
+ },
+ {
+  "articulo": "506-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "conceder_plazo_de_correccion",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "sin_riesgo_inminente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "5 dias_habiles",
+    "resumen": "En micro y pequeñas empresas, el inspector puede dar al menos cinco días hábiles para corregir infracciones sin riesgo inminente."
+   }
+  ]
+ },
+ {
+  "articulo": "506-ter",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "autorizar_sustitucion_de_multa",
+    "condiciones": [
+     "micro_o_pequena_empresa",
+     "no_reclamo_judicial",
+     "solicitud_del_sancionado"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "503",
+     "511"
+    ],
+    "resumen": "A micro y pequeñas empresas que no reclamaron, se les sustituye la multa una vez al año por la misma infracción."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "sustituir_multa_por_programa_de_asistencia",
+    "condiciones": [
+     "infraccion_higiene_y_seguridad"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "N°1: multas de higiene y seguridad se sustituyen por un programa de asistencia con el organismo de la ley 16.744."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "sustituir_multa_por_capacitacion",
+    "condiciones": [
+     "infraccion_corregida"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "N°2: las demás multas se sustituyen por capacitación de la DT de hasta dos semanas, acreditada la corrección."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "solicitar_sustitucion_de_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "La sustitución se pide dentro de 30 días desde la notificación de la multa."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "aumentar_multa",
+    "condiciones": [
+     "incumple_programa_sustitutivo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "25 porcentaje",
+    "resumen": "Si el empleador no cumple el programa en 60 días, la multa original aumenta hasta un 25%."
+   }
+  ]
+ },
+ {
+  "articulo": "506-quater",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "categorizar_infracciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "506",
+     "505-a"
+    ],
+    "resumen": "La resolución del 505-A clasifica las infracciones en leves, graves y gravísimas según criterios para graduar la multa."
+   }
+  ]
+ },
+ {
+  "articulo": "507",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "demandar_declaracion_de_unico_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "3"
+    ],
+    "resumen": "Sindicatos o trabajadores afectados pueden demandar la declaración de único empleador del art. 3."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "demandar_declaracion_de_unico_empleador",
+    "condiciones": [
+     "periodo_de_negociacion_colectiva"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No pueden demandar durante la negociación colectiva; si el juicio la alcanza, esta se suspende y el instrumento se prorroga."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "declarar_unico_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "3"
+    ],
+    "resumen": "La sentencia acogida individualiza las empresas consideradas un solo empleador."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "juez",
+    "conducta": "aplicar_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "100 utm",
+    "resumen": "Ordena medidas de cumplimiento bajo multa de 50 a 100 UTM, repetible."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "juez",
+    "conducta": "aplicar_multa",
+    "condiciones": [
+     "simulacion_o_subterfugio"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "506"
+    ],
+    "cantidad": "300 utm",
+    "resumen": "Si hubo simulación o subterfugio para eludir obligaciones, impone multa de 20 a 300 UTM."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "utilizar_subterfugio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es subterfugio toda alteración de mala fe de razón social o división de empresa que merme derechos individuales o colectivos."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "declarar_unico_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia alcanza a todos los trabajadores de las empresas declaradas único empleador."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "demandar_declaracion_de_unico_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "3"
+    ],
+    "resumen": "La acción puede ejercerse mientras subsista la situación del inciso cuarto del art. 3."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "solicitar_termino_de_unico_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 anios",
+    "resumen": "Tras dos años firmes y con cambio sustancial, o por cambio de dueño sin controlador común, puede pedirse el término de la calificación."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "plazo",
+    "sujeto": "sindicato",
+    "conducta": "oponerse_a_termino_de_unico_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias",
+    "resumen": "Notificados trabajadores y sindicatos, pueden oponerse en quince días; luego hay audiencia única monitoria."
+   }
+  ]
+ },
+ {
+  "articulo": "508",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "notificar_por_correo_electronico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias_habiles",
+    "resumen": "La DT notifica por correo electrónico registrado, que se entiende practicada al tercer día hábil."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "partes",
+    "conducta": "registrar_correo_electronico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Empleadores, trabajadores y sindicatos deben registrar un correo en el portal de la DT."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "notificar_personalmente_o_por_carta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "516"
+    ],
+    "resumen": "La DT puede notificar personalmente o por carta si no hay correo registrado, o en otra forma solicitada."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "presuncion",
+    "sujeto": "partes",
+    "conducta": "quedar_notificado_por_carta_certificada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "6 dias_habiles",
+    "resumen": "La carta certificada va al domicilio del contrato o registros y se entiende practicada al sexto día hábil."
+   }
+  ]
+ },
+ {
+  "articulo": "509",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "estado",
+    "conducta": "sancionar_falsedad_de_certificados",
+    "condiciones": [
+     "remision_sin_numero_de_articulo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La falsedad o uso malicioso de certificados, permisos o estados de salud se pena según el Código Penal, sin indicar artículo."
+   }
+  ]
+ },
+ {
+  "articulo": "510",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "ejercer_derecho_dentro_de_plazo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 anios",
+    "resumen": "Los derechos del Código prescriben en dos años desde que son exigibles."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "ejercer_accion_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "6 meses",
+    "resumen": "Las acciones de actos y contratos laborales prescriben en seis meses desde el término de los servicios."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "demandar_nulidad_del_despido",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "162"
+    ],
+    "cantidad": "6 meses",
+    "resumen": "La acción de nulidad del despido prescribe en seis meses desde la suspensión de servicios."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "cobrar_horas_extraordinarias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "6 meses",
+    "resumen": "El cobro de horas extra prescribe en seis meses desde que debieron pagarse."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "suspender_prescripcion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-civil:2523",
+     "codigo-civil:2524"
+    ],
+    "resumen": "La prescripción laboral no se suspende y se interrumpe según el Código Civil."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "suspender_prescripcion",
+    "condiciones": [
+     "reclamo_administrativo_identico"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "1 anios",
+    "resumen": "El reclamo administrativo notificado suspende la prescripción si es idéntico, sin exceder un año desde el término."
+   }
+  ]
+ },
+ {
+  "articulo": "511",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:director_del_trabajo",
+    "conducta": "reconsiderar_multa_administrativa",
+    "condiciones": [
+     "no_reclamo_judicial",
+     "no_solicito_sustitucion"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "503",
+     "506-ter"
+    ],
+    "resumen": "El Director puede reconsiderar multas no reclamadas ni sustituidas: anularlas por error de hecho o rebajarlas si se cumplió la norma."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "otro:director_del_trabajo",
+    "conducta": "rebajar_multa",
+    "condiciones": [
+     "correccion_dentro_de_15_dias_habiles"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "50 porcentaje",
+    "resumen": "Si se corrige la infracción en quince días hábiles, la multa baja al menos 50%, u 80% en micro y pequeñas empresas."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "computar_plazo_de_dias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19880:25"
+    ],
+    "resumen": "Los plazos de días de este Título son hábiles según el art. 25 de la ley 19.880."
+   }
+  ]
+ },
+ {
+  "articulo": "512",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "solicitar_reconsideracion_de_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "La reconsideración se pide por escrito dentro de 30 días de notificada la multa y se resuelve fundadamente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "reclamar_multa_administrativa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "503"
+    ],
+    "cantidad": "15 dias",
+    "resumen": "La resolución de reconsideración es reclamable ante el juez laboral en quince días según el art. 503."
+   }
+  ]
+ },
+ {
+  "articulo": "513",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "informar_robo_de_documentacion_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-2-1967:31"
+    ],
+    "cantidad": "3 dias_habiles",
+    "resumen": "Quien contrata servicios debe informar a la Inspección en tres días hábiles el robo de la documentación laboral obligatoria."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "invocar_perdida_de_documentacion",
+    "condiciones": [],
+    "excepciones": [
+     "aviso_a_inspeccion_y_denuncia_policial"
+    ],
+    "remite_a": [],
+    "resumen": "Solo puede alegar la pérdida si dio ese aviso y presentó denuncia policial."
+   }
+  ]
+ },
+ {
+  "articulo": "514",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "acceder_documentacion_electronica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT puede acceder electrónicamente a la documentación laboral obligatoria registrada en su sitio."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "comunicarse_por_medios_electronicos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT se comunica y notifica electrónicamente, y los usuarios pueden tramitar por esos medios según resolución."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "disponer_sistema_electronico_de_tramitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT debe tener un sistema electrónico para seguir denuncias, fiscalizaciones y consultas."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "comunicarse_por_medios_electronicos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las actuaciones electrónicas tienen igual efecto que las presenciales."
+   }
+  ]
+ },
+ {
+  "articulo": "515",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "registrar_correo_electronico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Todo empleador debe mantener un correo electrónico registrado en el sitio de la DT."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio",
+    "conducta": "dictar_reglamento_registro_electronico_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-2-1967:31"
+    ],
+    "resumen": "Un reglamento fija qué documentación deben mantener los empleadores en el registro electrónico laboral."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "centralizar_documentacion_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Incorporados al registro, los empleadores pueden centralizar esos documentos en un lugar informado a la DT."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "proporcionar_informacion_a_tribunales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT entrega a los tribunales, si lo piden, la información del registro electrónico."
+   }
+  ]
+ },
+ {
+  "articulo": "516",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "solicitar_comunicacion_no_electronica",
+    "condiciones": [
+     "sin_acceso_a_medios_electronicos"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "514",
+     "515"
+    ],
+    "cantidad": "3 dias",
+    "resumen": "Quien carezca de medios electrónicos puede pedir fundadamente otra forma de comunicación; la DT responde en tres días."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "recibir_notificacion_en_oficina",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las comunicaciones pueden recibirse presencialmente en la Inspección, con copia inmediata si se pide."
+   }
+  ]
+ },
+ {
+  "articulo": "517",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "celebrar_convenios_de_datos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT puede convenir con entidades que administran registros para obtener datos laborales y previsionales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "tratar_datos_conforme_a_ley",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19628:2"
+    ],
+    "resumen": "La DT trata datos personales solo para sus funciones y conforme a la ley 19.628."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "guardar_reserva_de_datos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT y su personal guardan secreto de los datos y no los usan en beneficio propio o ajeno."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "estado",
+    "conducta": "sancionar_falta_a_probidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-29-2004:125",
+     "dfl-2-1967:40"
+    ],
+    "resumen": "Infringir esa reserva vulnera gravemente la probidad para efectos del Estatuto Administrativo."
+   }
+  ]
+ },
+ {
+  "articulo": "518",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "usar_vehiculos_fiscales_en_dias_inhabiles",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Para fiscalizar, la DT puede usar vehículos fiscales en días inhábiles y de noche."
+   }
+  ]
+ },
+ {
+  "articulo": "519",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "querellarse_por_delitos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La DT puede hacerse parte o querellarse por delitos ligados a sus trámites o cometidos contra sus funcionarios."
+   }
+  ]
+ }
+]

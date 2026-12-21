@@ -71,3 +71,79 @@ está en el código.
   Es una regla de prioridad, no de cálculo: requiere el núcleo deóntico.
 - **Importador:** el texto de la BCN trae intercaladas las notas al margen
   ("L. 18.620", "ART. PRIMERO"). Conviene limpiarlas antes de buscar frases.
+
+---
+
+# Lectura estructural completa del Código del Trabajo (nivel 1)
+
+717 artículos vigentes, 2.242 normas. Conflictos y remisiones verificados en
+Lean (`LeyesChile/Estructura/CodigoTrabajo.lean`); detalle en
+[estructura-informe.md](estructura-informe.md). Los hallazgos de abajo fueron
+contrastados con el texto oficial de la BCN (versión 2026-07-23), salvo los
+marcados *por verificar*.
+
+## Remisiones a artículos derogados (detectadas y probadas en Lean)
+
+- **Art. 94 inc. 3** y **art. 145-H inc. 1** remiten a los arts. "64 y 64 bis"
+  para la responsabilidad del mandante. El 64 bis está derogado; ese régimen hoy
+  está en los arts. 183-A y siguientes.
+- **Art. 199 bis inc. 6** remite a los mecanismos de los arts. 375 y 376 para
+  compensar tiempo no trabajado. El 375 está derogado.
+
+## Referencias internas mal dirigidas (verificadas en el texto)
+
+- **Art. 183-B inc. 3:** la empresa principal responde por los subcontratistas
+  cuando no pueda hacerse efectiva "la responsabilidad a que se refiere el inciso
+  siguiente". La del contratista está en el inciso **anterior**; el siguiente
+  trata de la demanda.
+- **Art. 312 vs. arts. 370 y 391:** el 312 declara que *todos* los plazos del
+  Libro IV son de días corridos, con la sola excepción del art. 351; pero el 370
+  (mediación, 5 días hábiles) y el 391 (fallo arbitral, 30 días hábiles) fijan
+  plazos hábiles. Contradicción formal resoluble por especialidad, pero la
+  excepción del 312 está incompleta.
+- **Art. 510 incs. 5 y 6:** "los plazos de prescripción no se suspenderán" y,
+  acto seguido, el reclamo administrativo "suspenderá también la prescripción".
+  Se resuelve como excepción ("Con todo"), pero literalmente se contradicen.
+
+## Redacción imprecisa (no rota)
+
+- **Art. 506 inc. 6:** las multas especiales se duplican o triplican "si se dan
+  las condiciones de los incisos cuarto y quinto", que no fijan condiciones sino
+  escalas para mediana y gran empresa. Leído con "respectivamente": se duplican
+  para medianas y se triplican para grandes. Tres lecturas independientes lo
+  marcaron como remisión rota; la lectura completa muestra que es interpretable.
+  Los arts. 292 inc. 2, 406 inc. 4 y 507 remiten a este inciso.
+
+## Tensiones entre normas (candidatos, requieren revisión jurídica)
+
+- **Arts. 472 y 476:** todo lo resuelto en ejecución es inapelable (salvo el
+  470), pero las resoluciones sobre medidas cautelares son apelables; la
+  retención de devolución de impuestos del art. 467 es una cautelar dentro de la
+  ejecución.
+- **Art. 154 n.º 12 vs. art. 168 inc. 3:** dos exenciones de recargo por haber
+  aplicado el protocolo de acoso, con alcances distintos (sólo el recargo del 80 %
+  frente a todo recargo; acoso en general frente a sólo acoso sexual).
+- **Arts. 172 y 173:** el 172 incluye el art. 163 bis en la base de cálculo,
+  pero el 173 no lo incluye entre las indemnizaciones reajustables.
+- **Art. 227 inc. 3:** en empresas de menos de 25 trabajadores el quórum que
+  debe completarse en un año sería inalcanzable. *Por verificar.*
+- **Art. 294:** declara sin efecto el despido en represalia pero excluye los
+  incisos del art. 489 que fijan su consecuencia económica. *Por verificar.*
+- **Arts. 23 bis y 124-125:** contenido casi duplicado. *Por verificar.*
+
+## Problemas de la fuente oficial (BCN)
+
+- El XML de Ley Chile trae **cortado a mitad de palabra** el texto de los arts.
+  38 (faltan los incisos 5 a 7, a los que remiten los arts. 25 ter, 28 y 111),
+  40 bis E, 152 ter D y 156. Hay que recuperarlos de otra versión del servicio.
+- **Art. 509:** el número del artículo del Código Penal al que remite no aparece
+  en el texto de la BCN. *Por verificar contra el Diario Oficial.*
+- 15 artículos del Libro III figuraban como vigentes pese a decir sólo
+  "Derogado"; el importador ahora los excluye.
+
+## Limitación del análisis
+
+El detector de conflictos compara normas con el **mismo nombre de conducta**.
+Seis lecturas paralelas usaron vocabularios parcialmente distintos, así que hay
+conflictos que hoy no se detectan. El siguiente paso es normalizar las
+conductas (fusionar sinónimos) y volver a correr el análisis.

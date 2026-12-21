@@ -1,0 +1,745 @@
+[
+ {
+  "articulo": "t1",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "aplicar_definicion_remuneracion_en_prevision",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "41"
+    ],
+    "resumen": "El Código no altera los regímenes previsionales, pero en ellos rige la definición de remuneración del artículo 41."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "otro:superintendencia_seguridad_social",
+    "conducta": "calificar_obrero_o_empleado",
+    "condiciones": [
+     "contrato_vigente",
+     "duda_calidad_obrero_empleado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Superintendencia resuelve si un trabajador es obrero o empleado para fines previsionales; terminado el contrato, deciden los tribunales."
+   }
+  ]
+ },
+ {
+  "articulo": "t2",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "conservar_feriado_anual_superior",
+    "condiciones": [
+     "contrato_vigente_al_15_06_1978_o_14_08_1981"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "dl-2200",
+     "ley-18018"
+    ],
+    "resumen": "Quienes tenían un feriado superior al legal en 1978 o 1981 lo conservan, limitado a los días que entonces tenían."
+   }
+  ]
+ },
+ {
+  "articulo": "t3",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "mantener_vigencia_reglamentos_anteriores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-18620:2"
+    ],
+    "resumen": "Los reglamentos dictados bajo las leyes derogadas siguen vigentes en lo compatible hasta que rijan los nuevos."
+   }
+  ]
+ },
+ {
+  "articulo": "t4",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "descontar_remuneracion_por_obligaciones_previas",
+    "condiciones": [
+     "obligacion_contraida_antes_vigencia_codigo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "58"
+    ],
+    "resumen": "Las deducciones por deudas anteriores al Código siguen rigiéndose por las normas antiguas, sin afectarse por el artículo 58."
+   }
+  ]
+ },
+ {
+  "articulo": "t5",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "conservar_beneficio_ley_17335",
+    "condiciones": [
+     "derecho_adquirido_antes_14_08_1981"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-17335"
+    ],
+    "resumen": "Quienes tenían el beneficio de la ley 17.335 antes de agosto de 1981 lo conservan en sus términos."
+   }
+  ]
+ },
+ {
+  "articulo": "t6",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "nulidad",
+    "sujeto": "partes",
+    "conducta": "convenir_indemnizacion_sustitutiva",
+    "condiciones": [
+     "convencion_anterior_17_12_1984",
+     "derechos_inferiores_a_los_legales"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "dl-2200:16",
+     "ley-18018:t1"
+    ],
+    "resumen": "Convenios sustitutivos anteriores a diciembre de 1984 solo valen si dan derechos iguales o superiores a los legales del Título V del Libro I."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "convenir_indemnizacion_sustitutiva",
+    "condiciones": [
+     "convencion_anterior_17_12_1984",
+     "indemnizacion_pagada_anticipadamente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lo pagado anticipadamente se entiende indemnizado y no se restituye, cualquiera sea la causa del término."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "convenir_indemnizacion_sustitutiva",
+    "condiciones": [
+     "convencion_anterior_17_12_1984",
+     "pago_periodico_indemnizacion"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:160"
+    ],
+    "resumen": "Los anticipos periódicos mantienen sus montos hasta el tope del antiguo artículo 160 y su período mínimo de pago."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "incorporar_indemnizacion_a_remuneracion",
+    "condiciones": [
+     "indemnizacion_pactada_pago_mensual_o_menor"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La indemnización pactada con pago mensual o más frecuente se incorpora a la remuneración desde diciembre de 1984."
+   }
+  ]
+ },
+ {
+  "articulo": "t7",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_sin_tope",
+    "condiciones": [
+     "contrato_vigente_al_01_12_1990",
+     "contratado_antes_14_08_1981"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "163",
+     "164"
+    ],
+    "resumen": "Los contratados antes de agosto de 1981 y vigentes en 1990 tienen indemnización sin el tope de 330 días, incluso la pactada a todo evento."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_sin_tope",
+    "condiciones": [
+     "afecto_ley_6242_antes_14_08_1981",
+     "servicios_al_01_12_1990"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-6242"
+    ],
+    "resumen": "Igual regla para trabajadores afectos a la ley 6.242 antes de 1981 que seguían trabajando en 1990."
+   }
+  ]
+ },
+ {
+  "articulo": "t8",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_exceso_indemnizacion_en_cuotas",
+    "condiciones": [
+     "contrato_vigente_al_01_12_1990",
+     "contratado_desde_14_08_1981"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "173"
+    ],
+    "cantidad": "150 dias",
+    "resumen": "El exceso sobre 150 días de indemnización devengado a 1990 se paga en cuotas mensuales de treinta días reajustadas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "consignar_cuotas_en_finiquito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El finiquito indica el total; no pagar una cuota hace exigible el saldo, pudiendo pagarse en la Inspección."
+   }
+  ]
+ },
+ {
+  "articulo": "t9",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "calcular_indemnizacion_sin_factor_previsional",
+    "condiciones": [
+     "contrato_vigente_al_01_12_1990",
+     "contratado_antes_01_03_1981"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "dl-3501"
+    ],
+    "resumen": "Para estos trabajadores, la indemnización se calcula excluyendo el incremento previsional del DL 3.501."
+   }
+  ]
+ },
+ {
+  "articulo": "t10",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "regir_anticipos_indemnizacion_por_ley_anterior",
+    "condiciones": [
+     "anticipo_anterior_01_12_1990"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los anticipos de indemnización convenidos o pagados antes de diciembre de 1990 se rigen por la ley de su época."
+   }
+  ]
+ },
+ {
+  "articulo": "t11",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "liquidar_fondos_externos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dl-2758:t7",
+     "ley-18018:15",
+     "ley-18018:16",
+     "ley-18018:17",
+     "ley-18018:19"
+    ],
+    "resumen": "La liquidación de fondos externos extinguidos sigue regida por los artículos 16, 17 y 19 de la ley 18.018."
+   }
+  ]
+ },
+ {
+  "articulo": "t12",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "sindicato",
+    "conducta": "negociar_colectivamente",
+    "condiciones": [
+     "empresa_estatal_sin_negociacion_bajo_dl_2758"
+    ],
+    "excepciones": [
+     "autorizacion_legal"
+    ],
+    "remite_a": [
+     "304",
+     "dl-2758"
+    ],
+    "resumen": "Empresas estatales que no negociaban bajo el DL 2.758 solo pueden negociar colectivamente si una ley lo autoriza."
+   }
+  ]
+ },
+ {
+  "articulo": "t13",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_ley_19250",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19250"
+    ],
+    "resumen": "La ley 19.250 rigió desde el primer día del mes subsiguiente a su publicación, con las excepciones que enumera."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_ley_19250",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:37",
+     "ley-19250"
+    ],
+    "cantidad": "90 dias",
+    "resumen": "El nuevo inciso cuarto del antiguo artículo 37 rigió noventa días después de la vigencia de la ley."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "adecuar_instrumentos_colectivos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:44",
+     "codigo-trabajo-1987:103",
+     "ley-19250"
+    ],
+    "resumen": "Las reglas de los antiguos artículos 44 y 103 rigen diferidas; los instrumentos colectivos vigentes se adecúan al vencer."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_feriado_progresivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:66",
+     "ley-19250"
+    ],
+    "resumen": "Los días adicionales de feriado del antiguo artículo 66 se agregan a razón de uno por año desde 1993."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_ley_19250",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:147",
+     "ley-19250"
+    ],
+    "resumen": "Los nuevos incisos del antiguo artículo 147 rigen desde el tercer mes siguiente a la publicación."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "continuar_tramitacion_procedimiento_anterior",
+    "condiciones": [
+     "causa_ingresada_antes_ley_19250"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las causas ya ingresadas siguen con el procedimiento vigente a su inicio hasta terminar la instancia."
+   }
+  ]
+ },
+ {
+  "articulo": "t14",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_ley_anterior_a_juicios_pendientes",
+    "condiciones": [
+     "juicio_pendiente_o_quiebra_publicada_al_inicio_ley_19250"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:60",
+     "codigo-civil:2472",
+     "ley-18175:148",
+     "ley-19250"
+    ],
+    "resumen": "Las reformas de la ley 19.250 sobre créditos laborales no afectan juicios pendientes ni quiebras ya declaradas."
+   }
+  ]
+ },
+ {
+  "articulo": "t15",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_derogacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:15",
+     "ley-19250"
+    ],
+    "resumen": "La derogación de la prohibición del trabajo minero subterráneo de mujeres rige desde marzo de 1996."
+   }
+  ]
+ },
+ {
+  "articulo": "t16",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "trabajar_sin_curso_basico_seguridad_portuaria",
+    "condiciones": [
+     "trabajador_portuario_dos_turnos_mensuales_ultimos_12_meses"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:130",
+     "ley-19250"
+    ],
+    "resumen": "Portuarios con dos turnos mensuales promedio en el último año pueden seguir sin el curso básico de seguridad."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "acreditar_servicios_portuarios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los servicios se acreditan con certificados previsionales o del empleador, finiquitos, sentencias u otros instrumentos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "trabajar_sin_curso_basico_seguridad_portuaria",
+    "condiciones": [
+     "requisito_cumplido_dentro_12_meses_siguientes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "12 meses",
+    "resumen": "También quedan eximidos quienes completen el requisito dentro de los doce meses siguientes."
+   }
+  ]
+ },
+ {
+  "articulo": "t17",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "partes",
+    "conducta": "interpretar_referencia_causal_necesidades_empresa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:155",
+     "ley-19010:21",
+     "ley-19010:3"
+    ],
+    "resumen": "Beneficios pactados por la antigua causal de la letra F del artículo 155 se entienden referidos a necesidades de la empresa."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "estado",
+    "conducta": "interpretar_referencia_causal_necesidades_empresa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-trabajo-1987:155",
+     "ley-19010:3"
+    ],
+    "resumen": "Las leyes vigentes en 1990 que citan esa antigua causal se entienden referidas a la nueva."
+   }
+  ]
+ },
+ {
+  "articulo": "t18",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "organizacion_sindical",
+    "conducta": "adecuar_estatutos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19759"
+    ],
+    "cantidad": "2 anios",
+    "resumen": "Los sindicatos existentes tuvieron dos años desde la ley 19.759 para adecuar sus estatutos."
+   }
+  ]
+ },
+ {
+  "articulo": "t19",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_reforma_jornada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "22",
+     "ley-19759"
+    ],
+    "resumen": "La reducción de jornada del artículo 22 hecha por la ley 19.759 rigió desde enero de 2005."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_reforma_jornada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "25",
+     "106",
+     "ley-19759"
+    ],
+    "resumen": "Desde la misma fecha rigen la jornada de 180 horas del artículo 25 y el cambio al artículo 106."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_reforma_jornada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "25",
+     "ley-19818"
+    ],
+    "resumen": "Las reglas sobre tiempos imputables a la jornada de choferes interurbanos rigen desde la ley 19.818."
+   }
+  ]
+ },
+ {
+  "articulo": "t20",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "fijar_vigencia_reforma_jornada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "25",
+     "ley-19759"
+    ],
+    "resumen": "La modificación al inciso final del artículo 25 rigió desde enero de 2003."
+   }
+  ]
+ },
+ {
+  "articulo": "t21",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "imputar_capacitacion_a_indemnizacion",
+    "condiciones": [
+     "contrato_posterior_ley_19759"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "183-bis",
+     "ley-19759"
+    ],
+    "resumen": "La imputación de capacitación de jóvenes a la indemnización solo procede en contratos pactados desde la ley 19.759."
+   }
+  ]
+ },
+ {
+  "articulo": "t22",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "sindicato",
+    "conducta": "mantener_afiliacion_confederacion",
+    "condiciones": [
+     "afiliado_a_confederacion_al_publicarse_ley_19759"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "266",
+     "ley-19759"
+    ],
+    "resumen": "Los sindicatos ya afiliados a confederaciones pueden mantener esa afiliación pese al artículo 266."
+   }
+  ]
+ },
+ {
+  "articulo": "t23",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_obra_o_faena",
+    "condiciones": [
+     "contrato_obra_primeros_18_meses"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "163"
+    ],
+    "cantidad": "1 dias",
+    "resumen": "Contratos de obra de los primeros 18 meses: un día de remuneración por mes trabajado."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_obra_o_faena",
+    "condiciones": [
+     "contrato_obra_meses_19_a_30"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "163"
+    ],
+    "cantidad": "1.5 dias",
+    "resumen": "Siguientes doce meses: día y medio de remuneración por mes trabajado."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_obra_o_faena",
+    "condiciones": [
+     "contrato_obra_meses_31_a_36"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "163"
+    ],
+    "cantidad": "2 dias",
+    "resumen": "Siguientes seis meses: dos días de remuneración por mes trabajado."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_obra_o_faena",
+    "condiciones": [
+     "contrato_obra_posterior_mes_36"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "163"
+    ],
+    "resumen": "Después, se aplica la indemnización permanente del artículo 163."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_obra_o_faena",
+    "condiciones": [
+     "contrato_obra_abarca_varios_tramos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el contrato cruza tramos, se paga según los meses trabajados en cada uno."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "percibir_indemnizacion_obra_o_faena",
+    "condiciones": [
+     "cambio_tramo_en_mes_inicio_o_termino"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En los meses de inicio y término se aplica el tramo vigente el primer día de cada uno de esos meses."
+   }
+  ]
+ }
+]

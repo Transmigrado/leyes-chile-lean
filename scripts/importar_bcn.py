@@ -40,7 +40,7 @@ RE_ARTICULO = re.compile(
     r"\s*((?:" + SUFIJOS + r")(?:\s+[a-zñ](?![a-zñ]))?(?:\s+(?:" + SUFIJOS + r"))?)?",  # bis, quáter G, quáter O bis
     re.IGNORECASE,
 )
-RE_SIN_CONTENIDO = re.compile(r"^[^\n]{0,60}?[.-]\s*(derogado|eliminado|suprimido)\s*\.?\s*$", re.IGNORECASE)
+RE_SIN_CONTENIDO = re.compile(r"^[^\n]{0,60}?[.-]\s*(derogado|eliminado|suprimido)\s*\.?\s*(?:(?:l\.|ley)\s*[0-9.]+.*)?$", re.IGNORECASE)
 RE_TRANSITORIOS = re.compile(r"^\s*(?:disposiciones|articulos)\s+transitori", re.IGNORECASE)
 
 
@@ -126,7 +126,7 @@ def extraer(raiz: ET.Element, diag: list[str]) -> list[dict]:
                             "fechaVersion": h.attrib.get("fechaVersion"),
                             "derogado": h.attrib.get("derogado"),
                             "vigente": h.attrib.get("derogado") != "derogado"
-                            and not RE_SIN_CONTENIDO.match(plano.strip()),
+                            and not RE_SIN_CONTENIDO.match(re.sub(r"\s+", " ", plano).strip()),
                             "ubicacion": ruta or (["Artículos transitorios"] if estado["transitorio"] else []),
                             "texto": txt,
                         }

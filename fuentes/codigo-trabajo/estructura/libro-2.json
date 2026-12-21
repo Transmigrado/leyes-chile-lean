@@ -1,0 +1,2311 @@
+[
+ {
+  "articulo": "184",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proteger_vida_y_salud_trabajadores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador debe adoptar todas las medidas necesarias de higiene y seguridad, informar riesgos y proveer implementos preventivos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "garantizar_atencion_medica_emergencia",
+    "condiciones": [
+     "accidente_o_emergencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Debe asegurar elementos para que el trabajador accidentado reciba atención médica, hospitalaria y farmacéutica oportuna."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:organismo_administrador_ley_16744",
+    "conducta": "informar_riesgos_pesticidas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "Las mutualidades deben informar a sus empresas afiliadas los riesgos de pesticidas y productos fitosanitarios."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_higiene_y_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "191"
+    ],
+    "resumen": "La Dirección del Trabajo también fiscaliza higiene y seguridad, sin perjuicio de otros servicios."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "comunicar_infracciones_a_organismo_administrador",
+    "condiciones": [
+     "infraccion_higiene_seguridad_constatada"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "La Dirección comunica las infracciones de seguridad detectadas al organismo administrador, con copia a la Superintendencia de Seguridad Social."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "otro:organismo_administrador_ley_16744",
+    "conducta": "informar_medidas_correctivas_prescritas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "cantidad": "30 dias",
+    "resumen": "El organismo administrador informa en 30 días las medidas prescritas a la empresa infractora; la Superintendencia lo vigila."
+   }
+  ]
+ },
+ {
+  "articulo": "184-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "informar_riesgo_grave_inminente",
+    "condiciones": [
+     "riesgo_grave_inminente"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "184"
+    ],
+    "resumen": "Ante riesgo grave e inminente, el empleador debe informar de inmediato a los afectados y las medidas adoptadas."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "suspender_faenas_y_evacuar",
+    "condiciones": [
+     "riesgo_grave_inminente",
+     "riesgo_no_eliminable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el riesgo no puede eliminarse o atenuarse, debe suspender faenas y evacuar a los trabajadores."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "interrumpir_labores_por_riesgo",
+    "condiciones": [
+     "riesgo_grave_inminente_motivos_razonables"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El trabajador puede interrumpir labores y abandonar el lugar si razonablemente estima un riesgo grave e inminente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "dar_cuenta_interrupcion_labores",
+    "condiciones": [
+     "trabajador_interrumpio_labores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quien interrumpe sus labores debe avisar pronto al empleador, que informará a la Inspección del Trabajo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "perjudicar_trabajador_por_medidas_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "485"
+    ],
+    "resumen": "No puede perjudicarse a los trabajadores por estas medidas; pueden accionar por tutela de derechos fundamentales."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "suspender_faenas_y_evacuar",
+    "condiciones": [
+     "autoridad_ordena_evacuacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si la autoridad ordena evacuar por emergencia o catástrofe, el empleador suspende labores y evacúa; reanuda solo con condiciones seguras."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_higiene_y_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección del Trabajo fiscaliza este artículo."
+   }
+  ]
+ },
+ {
+  "articulo": "185",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:reglamento",
+    "conducta": "determinar_trabajos_peligrosos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "184"
+    ],
+    "resumen": "Un reglamento determinará las industrias peligrosas o insalubres y las normas para cumplir el deber de protección."
+   }
+  ]
+ },
+ {
+  "articulo": "186",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "presentar_certificado_aptitud_medica",
+    "condiciones": [
+     "faena_peligrosa_o_insalubre"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "185"
+    ],
+    "resumen": "Para trabajar en faenas peligrosas o insalubres se requiere certificado médico de aptitud."
+   }
+  ]
+ },
+ {
+  "articulo": "187",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "asignar_faena_superior_a_fuerzas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No puede exigirse ni admitirse que un trabajador realice faenas superiores a sus fuerzas o riesgosas para su salud."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "otro:organismos_competentes",
+    "conducta": "calificar_faenas_superiores_a_fuerzas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los organismos competentes califican esas faenas, oyendo a entidades especializadas públicas o privadas."
+   }
+  ]
+ },
+ {
+  "articulo": "188",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:autoridad_maritima",
+    "conducta": "supervigilar_faenas_portuarias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La autoridad marítima supervigila las faenas portuarias de carga, descarga y reparación de naves."
+   }
+  ]
+ },
+ {
+  "articulo": "189",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "regirse_por_reglamento_trabajos_subterraneos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los trabajos subterráneos, con explosivos y en minas se rigen por su reglamento específico."
+   }
+  ]
+ },
+ {
+  "articulo": "190",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:servicios_de_salud",
+    "conducta": "fijar_medidas_minimas_higiene",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los Servicios de Salud fijan medidas mínimas de higiene y seguridad, pueden visitar faenas y dan plazo para cumplirlas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "denunciar_riesgo_grave_salud",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las visitas pueden originarse en denuncias de cualquier persona sobre riesgo grave para la salud de los trabajadores."
+   }
+  ]
+ },
+ {
+  "articulo": "191",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_higiene_y_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "188",
+     "189",
+     "190"
+    ],
+    "resumen": "Lo anterior no afecta las facultades fiscalizadoras de la Dirección del Trabajo en seguridad."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "controlar_funcionamiento_instalaciones_maquinas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección puede controlar las medidas básicas sobre instalaciones, máquinas y equipos de trabajo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:servicios_fiscalizadores",
+    "conducta": "intervenir_fiscalizacion_en_curso",
+    "condiciones": [
+     "otro_servicio_fiscalizando_misma_materia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Mientras un servicio fiscaliza, los demás no intervienen sobre las mismas materias hasta que termine."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "otro:director_del_trabajo",
+    "conducta": "resolver_reclamo_tecnico_segun_informe",
+    "condiciones": [
+     "reclamo_tecnico_contra_multa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante reclamo técnico contra una multa, el Director pide informe a la autoridad especializada y resuelve conforme a él."
+   }
+  ]
+ },
+ {
+  "articulo": "192",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "denunciar_infraccion_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se otorga acción popular para denunciar infracciones a las normas de seguridad e higiene."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:inspectores_carabineros_aduanas_y_otros",
+    "conducta": "denunciar_infraccion_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inspectores, Carabineros, conductores, capitanes, aduaneros y encargados portuarios están especialmente obligados a denunciar."
+   }
+  ]
+ },
+ {
+  "articulo": "193",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proveer_asientos_trabajadores",
+    "condiciones": [
+     "establecimiento_comercial"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El comercio debe mantener asientos suficientes a disposición de los trabajadores."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proveer_asientos_trabajadores",
+    "condiciones": [
+     "establecimiento_industrial_o_comercio",
+     "funciones_lo_permiten"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La regla se extiende a establecimientos industriales y trabajadores del comercio cuando sus funciones lo permitan."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "regular_en_reglamento_interno",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El reglamento interno debe fijar la forma y condiciones de ejercer este derecho."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "proveer_asientos_trabajadores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "2 utm",
+    "resumen": "Cada infracción se sanciona con multa de una a dos UTM."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "proveer_asientos_trabajadores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "40"
+    ],
+    "resumen": "Se aplica lo dispuesto en el artículo 40."
+   }
+  ]
+ },
+ {
+  "articulo": "194",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "partes",
+    "conducta": "aplicar_principios_parentalidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El título se rige por los principios de parentalidad positiva, corresponsabilidad social y protección de maternidad y paternidad."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "promover_conciliacion_trabajo_familia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "El empleador debe promover la conciliación trabajo-familia con campañas de sensibilización; la Superintendencia dicta directrices."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "definicion",
+    "sujeto": "estado",
+    "conducta": "regirse_por_normas_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las normas de protección a la maternidad y paternidad rigen también a servicios públicos, municipales y empresas de todo tipo."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "regirse_por_normas_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comprende sucursales y dependencias de esos establecimientos y servicios."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "definicion",
+    "sujeto": "trabajador",
+    "conducta": "regirse_por_normas_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Benefician a todos los trabajadores dependientes, incluidos trabajadores a domicilio y afiliados a sistemas previsionales."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "condicionar_contratacion_a_embarazo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador no puede condicionar contratación, permanencia, renovación o ascenso a la existencia o ausencia de embarazo."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "exigir_certificado_embarazo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No puede exigir certificados ni exámenes para verificar si la trabajadora está embarazada."
+   }
+  ]
+ },
+ {
+  "articulo": "195",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_prenatal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "42 dias_corridos",
+    "resumen": "Descanso prenatal de seis semanas (42 días corridos) antes del parto."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_postnatal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "84 dias_corridos",
+    "resumen": "Descanso postnatal de doce semanas (84 días corridos) después del parto."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_paternal_nacimiento",
+    "condiciones": [
+     "nacimiento_hijo_o_adopcion"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19620:19",
+     "ley-19620:24"
+    ],
+    "cantidad": "5 dias",
+    "resumen": "Permiso pagado irrenunciable de cinco días al padre por nacimiento o adopción, continuo o dentro del primer mes."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_descanso_postnatal",
+    "condiciones": [
+     "madre_fallece_en_parto_o_postnatal"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "201",
+     "198"
+    ],
+    "resumen": "Si la madre muere, el postnatal pasa al padre o custodio, con fuero y subsidio."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "perder_fuero_y_subsidio",
+    "condiciones": [
+     "padre_privado_cuidado_personal_por_sentencia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El padre privado judicialmente del cuidado personal pierde fuero y subsidio."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "hacer_trabajar_durante_descanso_maternal",
+    "condiciones": [
+     "periodo_descanso_maternal"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los descansos son irrenunciables y se prohíbe el trabajo de embarazadas y puérperas durante ellos."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "conservar_empleo_durante_descanso",
+    "condiciones": [
+     "periodo_descanso_maternal"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "197-bis"
+    ],
+    "resumen": "Debe conservarse el empleo durante los descansos, incluido el postnatal parental, aunque se pacte lo contrario."
+   }
+  ]
+ },
+ {
+  "articulo": "196",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_prenatal_suplementario",
+    "condiciones": [
+     "enfermedad_por_embarazo_certificada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Descanso prenatal suplementario por enfermedad derivada del embarazo, con duración fijada por el servicio médico."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_prenatal",
+    "condiciones": [
+     "parto_despues_de_seis_semanas_de_iniciado_descanso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el parto se atrasa, el prenatal se prorroga hasta el alumbramiento, acreditado con certificado."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_postnatal",
+    "condiciones": [
+     "enfermedad_postparto_certificada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El postnatal se prolonga si una enfermedad derivada del parto impide volver, por el plazo que fije el servicio."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_postnatal",
+    "condiciones": [
+     "parto_antes_semana_33_o_menos_1500_gramos"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "195"
+    ],
+    "cantidad": "126 dias_corridos",
+    "resumen": "Postnatal de dieciocho semanas (126 días corridos) en parto prematuro o bajo peso."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_postnatal",
+    "condiciones": [
+     "parto_multiple"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "195"
+    ],
+    "cantidad": "7 dias_corridos",
+    "resumen": "El postnatal aumenta siete días corridos por cada hijo adicional en partos múltiples."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_descanso_postnatal",
+    "condiciones": [
+     "parto_prematuro_y_multiple"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si concurren prematurez y parto múltiple, se aplica el descanso más extenso, sin sumarlos."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "obligacion",
+    "sujeto": "otro:medicos_y_matronas_publicos",
+    "conducta": "expedir_certificado_gratuito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Médicos y matronas remunerados por el Estado expiden gratis estos certificados."
+   }
+  ]
+ },
+ {
+  "articulo": "197",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "trabajadora",
+    "conducta": "presentar_certificado_embarazo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "195"
+    ],
+    "resumen": "Para usar el descanso maternal se presenta certificado médico o de matrona que acredite el período."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "conceder_descanso_maternal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El descanso se concede según las formalidades del reglamento."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "otro:medicos_y_matronas_publicos",
+    "conducta": "expedir_certificado_gratuito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "196"
+    ],
+    "resumen": "Estos certificados son gratuitos si los emiten profesionales remunerados por el Estado."
+   }
+  ]
+ },
+ {
+  "articulo": "197-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_postnatal_parental",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "195"
+    ],
+    "cantidad": "84 dias_corridos",
+    "resumen": "Postnatal parental de doce semanas (84 días corridos) tras el postnatal, con subsidio de igual base."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_postnatal_parental_media_jornada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "126 dias_corridos",
+    "resumen": "Opción de volver a media jornada: el postnatal parental dura dieciocho semanas con 50% del subsidio y de estipendios fijos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_postnatal_parental_media_jornada",
+    "condiciones": [
+     "trabajadora_exenta_limite_jornada"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "22"
+    ],
+    "resumen": "Las trabajadoras sin límite de jornada pueden optar a la media jornada según lo acordado con el empleador."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "trabajadora",
+    "conducta": "avisar_opcion_postnatal_parental",
+    "condiciones": [
+     "opta_media_jornada_o_traspaso_al_padre"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "Para optar debe avisar por carta certificada con 30 días de anticipación; si no, usa la modalidad completa."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "reincorporar_trabajadora_media_jornada",
+    "condiciones": [],
+    "excepciones": [
+     "labores_solo_ejecutables_en_jornada_completa"
+    ],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "El empleador debe aceptar la media jornada salvo naturaleza de labores; su negativa fundada se comunica en tres días."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "reclamar_negativa_reincorporacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias_habiles",
+    "resumen": "La trabajadora puede reclamar ante la Inspección en tres días hábiles; esta resuelve si la negativa está justificada."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "avisar_entidad_pagadora_subsidio",
+    "condiciones": [
+     "trabajadora_opta_reincorporarse"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador avisa a la entidad pagadora antes del inicio del postnatal parental si hay reincorporación."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_postnatal_parental",
+    "condiciones": [
+     "madre_fallecida_o_padre_con_cuidado_personal"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El permiso y subsidio corresponden al padre si la madre murió o él tiene el cuidado personal por sentencia."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_postnatal_parental",
+    "condiciones": [
+     "ambos_padres_trabajadores",
+     "eleccion_de_la_madre"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La madre puede traspasar semanas al padre desde la séptima, ubicadas al final y con subsidio según sus remuneraciones."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "avisar_opcion_postnatal_parental",
+    "condiciones": [
+     "padre_usa_postnatal_parental"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias",
+    "resumen": "El padre avisa por carta certificada con diez días de anticipación; su empleador informa a la entidad pagadora."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "financiar_subsidio_postnatal_parental",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "dfl-150-1982"
+    ],
+    "resumen": "El subsidio se financia con el Fondo Único de Prestaciones Familiares y Subsidio de Cesantía."
+   },
+   {
+    "inciso": 11,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "impedir_postnatal_parental",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "150 utm",
+    "resumen": "Impedir o dificultar el postnatal parental se multa con 14 a 150 UTM; la Inspección actúa por denuncia o de oficio."
+   }
+  ]
+ },
+ {
+  "articulo": "198",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "percibir_subsidio_maternal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "195",
+     "196",
+     "197-bis",
+     "dfl-44-1978"
+    ],
+    "resumen": "Durante los descansos maternales y el postnatal parental se paga subsidio según el DFL 44 de 1978."
+   }
+  ]
+ },
+ {
+  "articulo": "199",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_permiso_enfermedad_grave_hijo_menor_un_anio",
+    "condiciones": [
+     "hijo_menor_un_anio_enfermedad_grave_certificada"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "198"
+    ],
+    "resumen": "Permiso con subsidio para cuidar en casa al hijo menor de un año gravemente enfermo; puede usarlo el padre si la madre elige."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_enfermedad_grave_hijo_menor_un_anio",
+    "condiciones": [
+     "cuidado_personal_judicial_menor_un_anio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Igual derecho para quien tenga judicialmente el cuidado de un menor de un año como medida de protección, y su cónyuge o conviviente."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "sancion",
+    "sujeto": "trabajador",
+    "conducta": "restituir_prestaciones_indebidas",
+    "condiciones": [
+     "beneficio_obtenido_indebidamente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los beneficios indebidos deben restituirse solidariamente, sin perjuicio de sanciones penales."
+   }
+  ]
+ },
+ {
+  "articulo": "199-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_cuidado_hijo_grave",
+    "condiciones": [
+     "hijo_entre_1_y_18_anios_accidente_o_enfermedad_grave_certificada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "10 dias",
+    "resumen": "Padre y madre tienen permiso de hasta diez jornadas anuales, se considera trabajado, para cuidar a un hijo gravemente enfermo o accidentado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_cuidado_hijo_grave",
+    "condiciones": [
+     "ambos_padres_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si ambos padres trabajan, pueden usar el permiso conjunta o separadamente."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "derecho",
+    "sujeto": "otro:tercero_con_cuidado_personal_judicial",
+    "conducta": "gozar_permiso_cuidado_hijo_grave",
+    "condiciones": [
+     "cuidado_personal_judicial_tercero"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si un tercero tiene judicialmente el cuidado personal, solo él puede usar el permiso."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_cuidado_hijo_grave",
+    "condiciones": [
+     "conyuge_conviviente_o_padre_en_estado_terminal_certificado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El mismo permiso procede si el cónyuge, conviviente civil o un padre del trabajador está desahuciado o terminal."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "restituir_tiempo_permiso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "32"
+    ],
+    "resumen": "El tiempo no trabajado se restituye con feriado, horas extraordinarias u otra forma convenida; en estatutos con días administrativos, primero estos."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "convenir_compensacion_tiempo_no_trabajado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "375",
+     "376"
+    ],
+    "resumen": "Las partes pueden convenir los mecanismos de los artículos 375 y 376 para compensar el tiempo."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "descontar_remuneracion_por_permiso",
+    "condiciones": [
+     "no_es_posible_restituir_tiempo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no hay otra forma, se descuenta un día por mes de la remuneración, o todo al terminar el contrato."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_cuidado_hijo_grave",
+    "condiciones": [
+     "cuidador_menor_con_discapacidad"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20422:6"
+    ],
+    "resumen": "Se extienden derechos y restitución a padres y cuidadores de menores con discapacidad inscrita o diagnosticada."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_cuidado_hijo_grave",
+    "condiciones": [
+     "cuidador_mayor_18_con_discapacidad_mental_o_dependencia_severa"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "199-bis"
+    ],
+    "resumen": "También aplica a cuidadores de mayores de 18 con discapacidad mental, multidéficit o dependencia severa."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "negar_permiso_cuidado",
+    "condiciones": [
+     "requisitos_permiso_cumplidos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La solicitud se hace por escrito con certificado; cumplidos los requisitos, el empleador no puede negar el permiso."
+   },
+   {
+    "inciso": 11,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "avisar_ausencia_al_empleador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "24 horas",
+    "resumen": "El trabajador debe avisar la ausencia dentro de las 24 horas siguientes."
+   }
+  ]
+ },
+ {
+  "articulo": "200",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_postnatal_parental",
+    "condiciones": [
+     "cuidado_personal_judicial_menor"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "197-bis",
+     "ley-19620:19",
+     "ley-19620:24"
+    ],
+    "resumen": "Quien tiene judicialmente el cuidado de un menor o está en adopción tiene derecho al postnatal parental."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_cuidado_menor_adoptado",
+    "condiciones": [
+     "cuidado_personal_judicial_menor",
+     "menor_de_seis_meses"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "84 dias_corridos",
+    "resumen": "Si el menor tiene menos de seis meses, antes hay permiso y subsidio de doce semanas (84 días corridos)."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "acompanar_declaracion_jurada_y_certificado_tribunal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19620:19",
+     "ley-19620:24"
+    ],
+    "resumen": "La solicitud debe acompañar declaración jurada y certificado del tribunal que otorgó el cuidado personal."
+   }
+  ]
+ },
+ {
+  "articulo": "201",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "gozar_fuero_maternal",
+    "condiciones": [
+     "trabajadora_embarazada_o_hasta_un_anio_post_descanso"
+    ],
+    "excepciones": [
+     "197-bis"
+    ],
+    "remite_a": [
+     "174"
+    ],
+    "cantidad": "1 anios",
+    "resumen": "Fuero desde el embarazo hasta un año después del descanso maternal, sin contar el postnatal parental."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "despedir_trabajador",
+    "condiciones": [
+     "trabajadora_con_fuero_maternal"
+    ],
+    "excepciones": [
+     "autorizacion_judicial_previa"
+    ],
+    "remite_a": [
+     "174"
+    ],
+    "resumen": "Durante el fuero, el despido exige autorización judicial previa conforme al artículo 174."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_paternal",
+    "condiciones": [
+     "padre_usa_postnatal_parental"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 meses",
+    "resumen": "El padre que usa postnatal parental tiene fuero por el doble de su permiso desde diez días antes, máximo tres meses."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_fuero_maternal",
+    "condiciones": [
+     "solicitante_adopcion_soltero_o_viudo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19620:19",
+     "ley-19620:24"
+    ],
+    "resumen": "En adopción por soltero o viudo, el año de fuero se cuenta desde que el juez confía el cuidado personal."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "trabajador",
+    "conducta": "perder_fuero",
+    "condiciones": [
+     "termino_cuidado_personal_o_rechazo_adopcion_ejecutoriado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fuero adoptivo cesa al terminar el cuidado personal, denegarse la adopción o anularse la sentencia que la acoge."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "nulidad",
+    "sujeto": "empleador",
+    "conducta": "despedir_trabajador",
+    "condiciones": [
+     "trabajadora_con_fuero_maternal",
+     "empleador_ignoraba_embarazo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "174"
+    ],
+    "cantidad": "60 dias_habiles",
+    "resumen": "El despido por ignorancia del embarazo queda sin efecto con el certificado; se reclama en 60 días hábiles con pago del tiempo sin subsidio."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "percibir_subsidio_maternal",
+    "condiciones": [
+     "fin_fuero_durante_descanso"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "195",
+     "196",
+     "197-bis",
+     "198"
+    ],
+    "resumen": "Si el fuero termina durante un descanso o permiso, el subsidio sigue hasta su fin; el contrato expira al cesar el subsidio."
+   }
+  ]
+ },
+ {
+  "articulo": "202",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "trasladar_trabajadora_embarazada",
+    "condiciones": [
+     "trabajadora_embarazada",
+     "trabajo_perjudicial_para_salud"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La embarazada en trabajo perjudicial debe ser trasladada a otro no perjudicial sin rebaja de remuneración."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_trabajo_perjudicial_embarazo",
+    "condiciones": [
+     "levantar_arrastrar_o_empujar_grandes_pesos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Es perjudicial para la embarazada levantar, arrastrar o empujar grandes pesos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_trabajo_perjudicial_embarazo",
+    "condiciones": [
+     "esfuerzo_fisico_o_estar_de_pie_largo_tiempo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También el que exige esfuerzo físico, incluido estar de pie largo tiempo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_trabajo_perjudicial_embarazo",
+    "condiciones": [
+     "trabajo_nocturno"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También el trabajo en horario nocturno."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_trabajo_perjudicial_embarazo",
+    "condiciones": [
+     "horas_extraordinarias"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También el trabajo en horas extraordinarias."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_trabajo_perjudicial_embarazo",
+    "condiciones": [
+     "declarado_inconveniente_por_autoridad"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "También el que la autoridad competente declare inconveniente para el embarazo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_teletrabajo",
+    "condiciones": [
+     "trabajadora_embarazada",
+     "estado_catastrofe_o_alerta_sanitaria",
+     "funciones_compatibles_teletrabajo",
+     "consentimiento_trabajadora"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "152-quater-g"
+    ],
+    "resumen": "En catástrofe o alerta sanitaria debe ofrecer teletrabajo a la embarazada sin rebaja; si no es posible, labores sin contacto con público."
+   }
+  ]
+ },
+ {
+  "articulo": "203",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proveer_sala_cuna",
+    "condiciones": [
+     "empresa_20_o_mas_trabajadoras"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Empresas con veinte o más trabajadoras, o centros comerciales bajo una razón social, deben tener sala cuna para hijos menores de dos años."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "contar_con_sala_cuna_autorizada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sala cuna requiere autorización o reconocimiento oficial del Ministerio de Educación."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "permiso",
+    "sujeto": "empleador",
+    "conducta": "habilitar_sala_cuna_comun",
+    "condiciones": [
+     "establecimientos_misma_area_geografica"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Empresas de una misma zona pueden mantener salas cuna comunes con autorización ministerial."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "permiso",
+    "sujeto": "otro:junta_nacional_jardines_infantiles",
+    "conducta": "celebrar_convenio_sala_cuna_vacaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En vacaciones, establecimientos educacionales pueden servir de salas cuna mediante convenios de la JUNJI."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "empleador",
+    "conducta": "proveer_sala_cuna",
+    "condiciones": [
+     "empleador_paga_sala_cuna_externa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador cumple pagando directamente la sala cuna a la que la trabajadora lleve a sus hijos."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "competencia",
+    "sujeto": "empleador",
+    "conducta": "designar_sala_cuna",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador elige la sala cuna entre las autorizadas por el Ministerio de Educación."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "pagar_transporte_sala_cuna",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador paga el transporte de ida y regreso del menor a la sala cuna."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "acceder_sala_cuna",
+    "condiciones": [
+     "cuidado_personal_judicial_menor_dos_anios",
+     "derecho_ya_exigible_al_empleador"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El trabajador con cuidado personal judicial del menor de dos años tiene estos derechos si su empleador está obligado."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "acceder_sala_cuna",
+    "condiciones": [
+     "madre_fallecida"
+    ],
+    "excepciones": [
+     "padre_privado_cuidado_personal"
+    ],
+    "remite_a": [],
+    "resumen": "También corresponde al padre si la madre fallece, salvo privación judicial del cuidado personal."
+   }
+  ]
+ },
+ {
+  "articulo": "205",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "costear_mantenimiento_sala_cuna",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sala cuna es de costo exclusivo del empleador, con personal competente a cargo de los niños."
+   }
+  ]
+ },
+ {
+  "articulo": "206",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajadora",
+    "conducta": "alimentar_hijo_menor_dos_anios",
+    "condiciones": [
+     "hijo_menor_dos_anios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "1 horas",
+    "resumen": "Al menos una hora diaria para alimentar a hijos menores de dos años, ejercida en alguna de las formas que enumera."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajadora",
+    "conducta": "alimentar_hijo_menor_dos_anios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede ejercerse preferentemente en la sala cuna o donde esté el menor."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "trabajadora",
+    "conducta": "alimentar_hijo_menor_dos_anios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tiempo usado se considera trabajado para todo efecto legal."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "nulidad",
+    "sujeto": "trabajadora",
+    "conducta": "renunciar_derecho_alimentar",
+    "condiciones": [],
+    "excepciones": [
+     "203"
+    ],
+    "remite_a": [],
+    "resumen": "Es irrenunciable y aplica aunque la trabajadora no tenga derecho a sala cuna."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "pagar_transporte_sala_cuna",
+    "condiciones": [
+     "empresa_obligada_sala_cuna"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "203"
+    ],
+    "resumen": "En empresas obligadas a sala cuna, el tiempo incluye el viaje y el empleador paga los pasajes de la madre."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "permiso",
+    "sujeto": "partes",
+    "conducta": "traspasar_derecho_alimentar_al_padre",
+    "condiciones": [
+     "ambos_padres_trabajadores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "Ambos padres pueden acordar que lo ejerza el padre, avisando por escrito a ambos empleadores con 30 días."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "alimentar_hijo_menor_dos_anios",
+    "condiciones": [
+     "padre_con_tuicion_o_madre_fallecida_o_imposibilitada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El padre ejerce el derecho si tiene la tuición judicial o la madre murió o está imposibilitada."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "alimentar_hijo_menor_dos_anios",
+    "condiciones": [
+     "cuidado_personal_judicial_menor"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19620",
+     "ley-16618:30"
+    ],
+    "resumen": "También lo ejerce quien tenga judicialmente el cuidado personal por adopción o medida de protección, y su cónyuge."
+   }
+  ]
+ },
+ {
+  "articulo": "206-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_teletrabajo",
+    "condiciones": [
+     "estado_catastrofe_o_alerta_sanitaria",
+     "cuidado_personal_nino_preescolar",
+     "funciones_compatibles_teletrabajo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "152-quater-g"
+    ],
+    "resumen": "En catástrofe o alerta sanitaria, debe ofrecer teletrabajo sin rebaja a quien cuida a un niño en edad preescolar."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_teletrabajo",
+    "condiciones": [
+     "estado_catastrofe_o_alerta_sanitaria",
+     "cierre_establecimientos_educacion_basica",
+     "cuidado_personal_menor_12_anios_sin_ayuda",
+     "funciones_compatibles_teletrabajo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si cierran colegios, debe ofrecer teletrabajo a quien cuida solo a un menor de doce años, con declaración jurada."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "partes",
+    "conducta": "mantener_teletrabajo_emergencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La modalidad dura mientras persistan las circunstancias, salvo acuerdo de las partes."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "ofrecer_teletrabajo",
+    "condiciones": [
+     "estado_catastrofe_o_alerta_sanitaria",
+     "cuidador_persona_con_discapacidad",
+     "funciones_compatibles_teletrabajo"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20422:56",
+     "ley-20422:13",
+     "ley-20422:17"
+    ],
+    "resumen": "Igual regla para cuidadores de personas con discapacidad, acreditada con el registro o pensión de invalidez."
+   }
+  ]
+ },
+ {
+  "articulo": "207",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Dirección del Trabajo vela por este título, sin perjuicio de la Superintendencia de Educación respecto de salas cuna."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "denunciar_infraccion_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cualquier persona puede denunciar infracciones a estos organismos."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "plazo",
+    "sujeto": "trabajador",
+    "conducta": "ejercer_acciones_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "60 dias",
+    "resumen": "Las acciones del título prescriben en sesenta días desde que expira el período del derecho respectivo."
+   }
+  ]
+ },
+ {
+  "articulo": "207-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_matrimonio",
+    "condiciones": [
+     "matrimonio_o_acuerdo_union_civil"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20830"
+    ],
+    "cantidad": "5 dias_habiles",
+    "resumen": "Cinco días hábiles continuos de permiso pagado por matrimonio o unión civil, adicionales al feriado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "gozar_permiso_matrimonio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El trabajador elige usarlo en el día de la celebración y los inmediatamente anteriores o posteriores."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "trabajador",
+    "conducta": "avisar_permiso_matrimonio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "Debe avisar con treinta días de anticipación y presentar el certificado dentro de treinta días posteriores."
+   }
+  ]
+ },
+ {
+  "articulo": "207-ter",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "trabajador",
+    "conducta": "aplicar_derechos_maternidad_a_persona_gestante",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los derechos maternales se aplican a la persona gestante sin importar su sexo registral; los paternales, al progenitor no gestante."
+   }
+  ]
+ },
+ {
+  "articulo": "208",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "infringir_normas_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "70 utm",
+    "resumen": "Infringir el título de protección a la maternidad se multa con 14 a 70 UTM, duplicándose en reincidencia."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "sancion",
+    "sujeto": "empleador",
+    "conducta": "condicionar_contratacion_a_embarazo",
+    "condiciones": [
+     "culpa_empleador_en_no_pago_prestaciones_o_infraccion_194_final"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "194"
+    ],
+    "cantidad": "70 utm",
+    "resumen": "Igual multa si por su culpa no se pagan prestaciones o si exige pruebas de embarazo o condiciona por él."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "pagar_subsidio_maternal_directamente",
+    "condiciones": [
+     "culpa_empleador_en_no_pago_prestaciones"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Además, el empleador culpable paga directamente los subsidios a sus trabajadoras."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "competencia",
+    "sujeto": "direccion_del_trabajo",
+    "conducta": "fiscalizar_proteccion_maternidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fiscaliza la Dirección del Trabajo, sin perjuicio de la Superintendencia de Educación en educación parvularia."
+   }
+  ]
+ },
+ {
+  "articulo": "209",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "afiliar_y_cotizar_seguro_accidentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "El empleador responde de afiliar y cotizar al seguro de accidentes del trabajo y enfermedades profesionales."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "responder_subsidiariamente_cotizaciones_accidentes",
+    "condiciones": [
+     "duenio_obra_empresa_o_faena"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El dueño de la obra responde subsidiariamente por las obligaciones de afiliación y cotización de contratistas y subcontratistas."
+   }
+  ]
+ },
+ {
+  "articulo": "210",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proteger_vida_y_salud_trabajadores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "Las entidades empleadoras deben adoptar las medidas de higiene y seguridad en los términos y con sanciones de la ley 16.744."
+   }
+  ]
+ },
+ {
+  "articulo": "211",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "afiliar_y_cotizar_seguro_accidentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "El seguro se financia con cotización básica y adicional por riesgo, ambas del empleador, más multas, rentas y repeticiones."
+   }
+  ]
+ },
+ {
+  "articulo": "211-a",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "exigir_medidas_contra_acoso_y_violencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los trabajadores tienen derecho a que el empleador prevenga, investigue y sancione el acoso y la violencia laboral."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "investigar_denuncia_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Correlativamente, el empleador debe prevenir, investigar y sancionar acoso sexual, laboral y violencia en el trabajo."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "elaborar_protocolo_prevencion_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "El empleador debe elaborar y difundir un protocolo de prevención del acoso y la violencia en el trabajo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "elaborar_protocolo_prevencion_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El protocolo incluye evaluación de riesgos psicosociales, medidas preventivas medibles, capacitación y resguardo de la privacidad de los involucrados."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "informar_canales_denuncia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "6 meses",
+    "resumen": "El empleador informa semestralmente sus canales de denuncia y las instancias estatales disponibles."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "competencia",
+    "sujeto": "otro:superintendencia_seguridad_social",
+    "conducta": "dictar_directrices_asistencia_tecnica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "La Superintendencia de Seguridad Social fija directrices para la asistencia técnica de las mutualidades en estas materias."
+   }
+  ]
+ },
+ {
+  "articulo": "211-b",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "investigar_denuncia_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las investigaciones respetan confidencialidad, imparcialidad, celeridad y perspectiva de género."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "competencia",
+    "sujeto": "ministerio",
+    "conducta": "dictar_reglamento_investigacion_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un reglamento ministerial, con informe de la Dirección del Trabajo, fija las directrices de las investigaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "211-b-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "trabajador",
+    "conducta": "denunciar_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La víctima denuncia por escrito o verbalmente a la empresa o Inspección; la denuncia verbal se consigna en acta firmada."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "adoptar_medidas_resguardo",
+    "condiciones": [
+     "denuncia_acoso_recibida"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-16744"
+    ],
+    "resumen": "Recibida la denuncia, el empleador adopta de inmediato medidas de resguardo, como separar espacios o dar atención psicológica."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "solicitar_medidas_resguardo",
+    "condiciones": [
+     "denuncia_ante_inspeccion"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "508"
+    ],
+    "cantidad": "2 dias_habiles",
+    "resumen": "Si se denuncia ante la Inspección, esta pide medidas de resguardo en dos días hábiles, que se adoptan al notificarse."
+   }
+  ]
+ },
+ {
+  "articulo": "211-c",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "investigar_denuncia_acoso",
+    "condiciones": [
+     "denuncia_presentada_en_empresa"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "3 dias",
+    "resumen": "El empleador investiga internamente o remite en tres días los antecedentes a la Inspección."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "empleador",
+    "conducta": "investigar_denuncia_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "La investigación debe concluir en treinta días."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "remitir_investigacion_a_inspeccion",
+    "condiciones": [
+     "investigacion_interna"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "30 dias",
+    "resumen": "La investigación interna es escrita y reservada, oye a ambas partes y se remite a la Inspección, cuyo silencio en 30 días valida las conclusiones."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "adoptar_medidas_correctivas",
+    "condiciones": [
+     "violencia_de_terceros"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "2"
+    ],
+    "resumen": "En violencia de terceros, las conclusiones incluyen las medidas correctivas que adoptará el empleador."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "investigar_denuncia_acoso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "211-b"
+    ],
+    "resumen": "Las investigaciones siguen el reglamento; el empleador designa preferentemente a alguien formado en acoso, género o derechos fundamentales."
+   }
+  ]
+ },
+ {
+  "articulo": "211-d",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "comunicar_conclusiones_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las conclusiones u observaciones de la Inspección se comunican al empleador, denunciante y denunciado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "inspeccion_del_trabajo",
+    "conducta": "denunciar_vulneracion_derechos_fundamentales",
+    "condiciones": [
+     "vulneracion_derechos_fundamentales_constatada"
+    ],
+    "excepciones": [
+     "acoso_sexual_sin_mediacion_previa"
+    ],
+    "remite_a": [
+     "486",
+     "2"
+    ],
+    "resumen": "Si constata vulneración de derechos fundamentales, denuncia a tribunales; en acoso sexual se omite la mediación previa."
+   }
+  ]
+ },
+ {
+  "articulo": "211-e",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "aplicar_medidas_o_sanciones_por_acoso",
+    "condiciones": [
+     "informe_investigacion_acoso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias",
+    "resumen": "Según el informe, el empleador aplica medidas o sanciones dentro de quince días desde que lo recibe."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "informar_medidas_adoptadas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "cantidad": "15 dias",
+    "resumen": "Las medidas se informan a denunciante y denunciado en el mismo plazo."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "despedir_trabajador",
+    "condiciones": [
+     "acoso_acreditado"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "160"
+    ],
+    "resumen": "Cuando corresponda, sanciona con despido por acoso sexual o laboral; en acoso laboral debe evaluar y consignar la gravedad."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "derecho",
+    "sujeto": "trabajador",
+    "conducta": "impugnar_despido",
+    "condiciones": [
+     "despido_por_acoso"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El despedido puede impugnar judicialmente, cargando con la prueba para desvirtuar el informe."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "informar_canales_denuncia",
+    "condiciones": [
+     "hechos_posiblemente_delictivos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador informa al denunciante los canales para denunciar posibles delitos."
+   }
+  ]
+ },
+ {
+  "articulo": "211-f",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_manipulacion_manual_carga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estas normas rigen la manipulación manual de cargas que implique riesgo para la salud del trabajador."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "empleador",
+    "conducta": "definir_manipulacion_manual_carga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Manipulación es todo transporte o sostén de carga que exija esfuerzo físico de uno o más trabajadores."
+   }
+  ]
+ },
+ {
+  "articulo": "211-g",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "proveer_medios_mecanicos_carga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El empleador procura medios adecuados, especialmente mecánicos, para evitar la manipulación manual habitual."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "capacitar_manipulacion_carga",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Debe procurar formación adecuada sobre métodos de trabajo a quienes manipulan cargas."
+   }
+  ]
+ },
+ {
+  "articulo": "211-h",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "asignar_carga_manual_superior_al_limite",
+    "condiciones": [
+     "manipulacion_manual_inevitable",
+     "sin_ayuda_mecanica"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "decreto-63-2005",
+     "ley-20001"
+    ],
+    "resumen": "No se permite manipular manualmente más de 25 kilos; el límite baja ante factores agravantes según reglamento."
+   }
+  ]
+ },
+ {
+  "articulo": "211-i",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "asignar_carga_manual_superior_al_limite",
+    "condiciones": [
+     "trabajadora_embarazada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se prohíbe a la embarazada cargar y descargar manualmente."
+   }
+  ]
+ },
+ {
+  "articulo": "211-j",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "empleador",
+    "conducta": "asignar_carga_manual_superior_al_limite",
+    "condiciones": [
+     "trabajador_menor_18_o_mujer",
+     "sin_ayuda_mecanica"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Menores de 18 años y mujeres no pueden manipular manualmente más de 20 kilos."
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "empleador",
+    "conducta": "implementar_medidas_mitigacion_carga",
+    "condiciones": [
+     "trabajador_menor_18_o_mujer"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Para ellos el empleador implementa medidas de mitigación como rotación o menor altura de levantamiento."
+   }
+  ]
+ }
+]

@@ -8,18 +8,18 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Código del Trabajo (DFL 1, 2002)
 
-- **Nivel 1, lectura estructural:** 6 de 732 (0.8%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 9 de 732 (1.2%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
+- **Nivel 2, semántica con teoremas:** 9 de 717 (1.3%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 0 `░░░░░░░░░░` | 8 `░░░░░░░░░░` |
-| Libro: LIBRO II | 44 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO III | 92 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO IV | 109 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO V | 116 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Artículos transitorios | 23 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 8 `░░░░░░░░░░` |
+| Libro: LIBRO II | 44 | 44 `██████████` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO III | 77 | 77 `██████████` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO IV | 109 | 109 `██████████` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO V | 116 | 116 `██████████` | 0 `░░░░░░░░░░` |
+| Artículos transitorios | 23 | 23 `██████████` | 1 `░░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
