@@ -67,6 +67,20 @@ cobertura actualizada.
 - [ ] Libro IV: negociación colectiva (plazos, votación de huelga, servicios mínimos)
 - [ ] Libro V: procedimiento laboral (plazos, recursos)
 
+## Fase 3b — Constitución (después del Libro I)
+
+La Constitución está por encima de las demás leyes: un conflicto con ella no
+se resuelve por especialidad ni por fecha, sino a su favor.
+
+- [ ] Jerarquía de normas en el núcleo: rango de cada norma y un tipo de
+      conflicto "posible inconstitucionalidad" cuando una ley contradice la
+      Constitución
+- [ ] Cruces del art. 19 con el Código del Trabajo: libertad de trabajo (n.º 16)
+      y derecho de sindicación (n.º 19), empezando por los hallazgos de los arts.
+      227 (caducidad del sindicato en empresas pequeñas) y 152 quáter J
+- [ ] Quórums de aprobación de leyes y de reformas constitucionales, modelados
+      por fecha (verificados en la fuente, porque cambiaron en reformas recientes)
+
 ## Fase 4 — Cruce entre leyes (donde están las contradicciones reales)
 
 - [ ] **Seguro de cesantía (Ley 19.728):** imputación del aporte del empleador a la
@@ -83,7 +97,6 @@ cobertura actualizada.
 - [ ] Ley del Consumidor (19.496): garantía legal, derecho a retracto, plazos
 - [ ] Código Civil: capacidad, plazos, sucesión (mitad legitimaria, cuarta de
       mejoras, cuarta de libre disposición)
-- [ ] Constitución: quórums de aprobación de leyes
 
 ## Fase 6 — Validación y difusión
 
