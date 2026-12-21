@@ -1,6 +1,5 @@
 norma codigo-trabajo (idNorma 207436, idLey None)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=207436 -> 1208676 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436 -> 1208676 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
 raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '207436', 'esTratado': 'no tratado', 'fechaVersion': '2026-07-23', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
 hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
 tipos de parte: {'Título': 28, 'Artículo': 737, 'Libro': 5, 'Capítulo': 45, 'Párrafo': 32, 'Parágrafo': 2, 'Otros': 4, 'Artículo Transitorio': 1}
