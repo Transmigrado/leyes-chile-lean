@@ -8,6 +8,8 @@ import LeyesChile.Trabajo.Remuneraciones
 import LeyesChile.Trabajo.Maternidad
 import LeyesChile.Trabajo.NulidadDespido
 import LeyesChile.Trabajo.ObraFaena
+import LeyesChile.Nucleo.Plazos
+import LeyesChile.Trabajo.Caducidad
 import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
 import LeyesChile.Transitorias.Ley21561
