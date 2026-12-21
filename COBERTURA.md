@@ -38,12 +38,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 43 de 717 (6.0%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 46 de 717 (6.4%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 29 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 32 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
@@ -73,11 +73,14 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **67**: LeyesChile/Trabajo/Feriado.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **68**: LeyesChile/Trabajo/Feriado.lean
 - **159**: LeyesChile/Trabajo/ObraFaena.lean, LeyesChile/Trabajo/PlazoFijo.lean
+- **160**: LeyesChile/Trabajo/Terminacion.lean
 - **161**: LeyesChile/Trabajo/Despido.lean
 - **162**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/NulidadDespido.lean
 - **163**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **168**: LeyesChile/Trabajo/Caducidad.lean, LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
+- **174**: LeyesChile/Trabajo/Terminacion.lean
+- **177**: LeyesChile/Trabajo/Terminacion.lean
 - **195**: LeyesChile/Trabajo/Maternidad.lean
 - **196**: LeyesChile/Trabajo/Maternidad.lean
 - **201**: LeyesChile/Trabajo/Maternidad.lean
