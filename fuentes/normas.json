@@ -75,5 +75,20 @@
     "nombre": "Ley 19.728: Seguro obligatorio de cesantía (2001)",
     "idLey": 19728,
     "rol": "complementaria"
+  },
+  {
+    "id": "ley-renta",
+    "nombre": "Ley sobre Impuesto a la Renta (DL 824, 1974)",
+    "idNorma": 6368
+  },
+  {
+    "id": "ley-consumidor",
+    "nombre": "Ley 19.496 sobre Protección de los Derechos de los Consumidores",
+    "idNorma": 61438
+  },
+  {
+    "id": "codigo-civil",
+    "nombre": "Código Civil (DFL 1, 2000)",
+    "idNorma": 172986
   }
 ]
