@@ -397,3 +397,18 @@ probaron en Lean cuatro hallazgos:
 - **Ley Karin como caso de jerarquía.** Que el reglamento convierta los "días"
   de la ley en días hábiles es una relación entre normas de distinto rango: si
   se leyera como contradicción, prevalecería la ley.
+
+## Constitución 19 n.º 16 y nacionalidad (`Cruces/Nacionalidad.lean`)
+
+- **Sin conflicto de jerarquía:** la Constitución prohíbe discriminar salvo que
+  la ley exija la nacionalidad chilena, y el análisis deóntico confirma que esa
+  excepción cubre al art. 19 del Código. Sin la frase, sería una posible
+  inconstitucionalidad.
+- **Contratar a un chileno puede producir el incumplimiento (art. 19).** Un
+  empleador de 25 trabajadores está exento cualquiera sea su composición; si
+  contrata a un chileno pasa a 26 y desde ahí sólo puede tener 3 extranjeros
+  no asimilados. Se prueba para todo empleador de 25 con más de 3 extranjeros.
+- **Umbral ambiguo (art. 20):** los especialistas se excluyen "para computar la
+  proporción", pero la ley no dice si se excluyen al contar los 25 de la
+  excepción. Con 30 trabajadores, 6 especialistas y 10 extranjeros, la regla se
+  incumple en una lectura y no rige en la otra.
