@@ -58,3 +58,16 @@ está en el código.
   (`fraccion_seis_meses_no_cuenta`, `fraccion_siete_meses_cuenta`). La
   indemnización legal se satura a partir de 10 años y 7 meses
   (`ias_legal_satura`), salvo ingresos anteriores al 14-08-1981 (art. 7° trans.).
+
+## Brechas detectadas al contrastar con el texto oficial (BCN, versión 2026-07-23)
+
+- **CT art. 67 inc. 2 (no modelado):** también tiene derecho a feriado quien
+  presta servicios continuos al mismo empleador en dos o más contratos por obra
+  o faena que, sumados, sobrepasen el año. `Feriado.lean` sólo mira meses con un
+  único contrato.
+- **CT art. 67 inc. final (reforma 29-12-2023, no modelado):** preferencia para
+  tomar el feriado en vacaciones escolares para quienes tienen el cuidado de
+  niños menores de 14 años o de adolescentes con discapacidad o dependencia.
+  Es una regla de prioridad, no de cálculo: requiere el núcleo deóntico.
+- **Importador:** el texto de la BCN trae intercaladas las notas al margen
+  ("L. 18.620", "ART. PRIMERO"). Conviene limpiarlas antes de buscar frases.
