@@ -6,3 +6,4 @@ import LeyesChile.Trabajo.Despido
 import LeyesChile.Trabajo.Jornada
 import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
+import LeyesChile.Transitorias.Ley21561

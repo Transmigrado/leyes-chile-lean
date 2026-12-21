@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import time
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -84,7 +85,8 @@ def descargar(norma: dict, diag: list[str]) -> bytes | None:
         urls += [u.format(id=norma["idNorma"]) for u in URLS]
     if norma.get("idLey"):
         urls += [u.format(id=norma["idLey"]) for u in URLS_LEY]
-    for url in urls:
+    for url in urls * 3:  # hasta tres vueltas: la BCN responde 401 de forma intermitente
+        time.sleep(2)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "leyes-chile-lean/0.1"})
             with urllib.request.urlopen(req, timeout=120) as r:
