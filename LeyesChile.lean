@@ -6,6 +6,7 @@ import LeyesChile.Trabajo.Despido
 import LeyesChile.Trabajo.Jornada
 import LeyesChile.Trabajo.Remuneraciones
 import LeyesChile.Trabajo.Maternidad
+import LeyesChile.Trabajo.NulidadDespido
 import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
 import LeyesChile.Transitorias.Ley21561
