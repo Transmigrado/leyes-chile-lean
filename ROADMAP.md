@@ -78,7 +78,7 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [ ] Cruces del art. 19 con el Código del Trabajo: libertad de trabajo (n.º 16)
       y derecho de sindicación (n.º 19), empezando por los hallazgos de los arts.
       227 (caducidad del sindicato en empresas pequeñas) y 152 quáter J
-- [ ] Quórums de aprobación de leyes y de reformas constitucionales, modelados
+- [x] Quórums de aprobación de leyes y de reformas constitucionales, modelados
       por fecha (verificados en la fuente, porque cambiaron en reformas recientes)
 
 - [~] Sentencias del Tribunal Constitucional (3 registradas) (después del art. 19 n.º 16):

@@ -446,3 +446,15 @@ sobre los arts. 162 y 472 del Código.
   de que el empleador pague; la disidencia, que crea una deuda ilimitada y
   creciente. En el modelo se prueban ambas a la vez: el desacuerdo es de
   valoración, no de lógica ni de hechos.
+
+## Quórums constitucionales por fecha (`Constitucion/Quorums.lean`)
+
+- Leyes 21.481 (D.O. 23-8-2022) y 21.535 (vigente desde el 27-1-2023 según la
+  BCN). Hoy una reforma exige 89 diputados y 29 senadores; una ley orgánica, 78
+  y 26 (coincide con la guía de la Cámara de Diputados).
+- **El orden de los quórums se mantuvo en todos los períodos:** reforma ≥ ley
+  interpretativa ≥ ley orgánica ≥ ley simple, en ambas Cámaras.
+- **Entre el 23-8-2022 y el 26-1-2023, reformar la Constitución, interpretarla y
+  dictar una ley orgánica exigían los mismos votos** (4/7).
+- **Interpretar la Constitución por ley exige siempre lo mismo que reformarla en
+  general:** las dos reformas los movieron juntos.
