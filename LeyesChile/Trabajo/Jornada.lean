@@ -82,7 +82,7 @@ theorem texto_consolidado_rige_desde_2028 (k : Nat) :
   constructor
   · split <;> split <;> split <;> intro h <;> omega
   · intro h
-    split <;> split <;> split <;> omega
+    split <;> split <;> (try split) <;> omega
 
 /-- Con el máximo vigente siempre cabe distribuir la semana en cinco días sin
     superar las diez horas diarias del art. 28. -/
@@ -174,11 +174,16 @@ theorem base_no_inferior_al_minimo (s m : Nat) : m ≤ baseHorasExtra s m := by
   unfold baseHorasExtra
   split <;> omega
 
+/-- `a / b ≤ a / c` si `c ≤ b` (el lema de biblioteca no existe en esta versión de Lean). -/
+private theorem div_le_div_izq {a b c : Nat} (hcb : c ≤ b) (hc : 0 < c) : a / b ≤ a / c :=
+  (Nat.le_div_iff_mul_le hc).mpr
+    (Nat.le_trans (Nat.mul_le_mul (Nat.le_refl _) hcb) (Nat.div_mul_le_self a b))
+
 /-- Como la Ley 21.561 prohíbe rebajar remuneraciones al reducir la jornada,
     a igual sueldo una jornada menor nunca abarata la hora extraordinaria. -/
 theorem reduccion_no_abarata_hora_extra (s m j₁ j₂ : Nat) (hj : j₁ ≤ j₂) (hpos : 0 < j₁) :
     valorHoraExtra s m j₂ ≤ valorHoraExtra s m j₁ := by
   unfold valorHoraExtra
-  apply Nat.div_le_div_left <;> omega
+  apply div_le_div_izq <;> omega
 
 end LeyesChile.Trabajo
