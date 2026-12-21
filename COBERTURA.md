@@ -39,7 +39,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **68**: LeyesChile/Trabajo/Feriado.lean
 - **159**: LeyesChile/Trabajo/PlazoFijo.lean
 - **161**: LeyesChile/Trabajo/Despido.lean
-- **162**: LeyesChile/Trabajo/Despido.lean
+- **162**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/NulidadDespido.lean
 - **163**: LeyesChile/Trabajo/Despido.lean
 - **168**: LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
