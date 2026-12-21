@@ -544,3 +544,13 @@ propiedades rotas.
   importado para detectar casos así.
 - **Una garantía voluntaria de hasta seis meses dejó de agregar algo:** antes
   duplicaba el plazo legal; hoy no lo cambia.
+
+## Código Civil: cónyuge e hijos (`CodigoCivil/Sucesion.lean`)
+
+- **El cónyuge nunca recibe menos que un hijo**, y las cuotas suman siempre la
+  herencia completa (comprobado de 1 a 30 hijos).
+- **El piso de un cuarto del art. 988 empieza a operar con siete hijos:** con
+  seis, el doble de una cuota da justo un cuarto.
+- **Con uno o dos hijos el cónyuge recibe la mitad:** la regla especial del hijo
+  único hace que su cuota no cambie al nacer un segundo hijo (la regla general
+  del doble le daría dos tercios con un hijo).

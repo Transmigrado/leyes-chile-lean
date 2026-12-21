@@ -30,3 +30,4 @@ import LeyesChile.Cruces.LicenciaDespido
 import LeyesChile.Verificador.Reformas
 import LeyesChile.Renta.SegundaCategoria
 import LeyesChile.Consumidor.Garantia
+import LeyesChile.CodigoCivil.Sucesion

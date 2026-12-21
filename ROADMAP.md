@@ -101,7 +101,7 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 
 - [x] Ley sobre Impuesto a la Renta: tramos del impuesto de segunda categoría
 - [x] Ley del Consumidor (19.496): garantía legal, derecho a retracto, plazos
-- [ ] Código Civil: capacidad, plazos, sucesión (mitad legitimaria, cuarta de
+- [x] Código Civil: capacidad, plazos, sucesión (mitad legitimaria, cuarta de
       mejoras, cuarta de libre disposición)
 
 - [ ] **Validador de documentos.** Extraer hechos y conclusión de un documento
