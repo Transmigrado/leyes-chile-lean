@@ -44,12 +44,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-07-23
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 60 de 717 (8.4%) `██░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 61 de 717 (8.5%) `██░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 36 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 37 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 7 `█░░░░░░░░░` |
@@ -87,6 +87,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **168**: LeyesChile/Trabajo/Caducidad.lean, LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
 - **174**: LeyesChile/Cruces/LicenciaDespido.lean, LeyesChile/Trabajo/Terminacion.lean
+- **176**: LeyesChile/Trabajo/Compatibilidad.lean
 - **177**: LeyesChile/Trabajo/Terminacion.lean
 - **195**: LeyesChile/Trabajo/Maternidad.lean
 - **196**: LeyesChile/Trabajo/Maternidad.lean
