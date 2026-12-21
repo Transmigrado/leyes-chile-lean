@@ -31,19 +31,19 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 <details><summary>Artículos cubiertos</summary>
 
-- **19**: LeyesChile/Cruces/Constitucion.lean
+- **19**: LeyesChile/Cruces/Constitucion.lean, LeyesChile/Cruces/Nacionalidad.lean
 
 </details>
 
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 41 de 717 (5.7%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 43 de 717 (6.0%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 27 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 29 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 1 `░░░░░░░░░░` |
@@ -53,6 +53,8 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 <details><summary>Artículos cubiertos</summary>
 
 - **14**: LeyesChile/Trabajo/Jornada.lean
+- **19**: LeyesChile/Cruces/Nacionalidad.lean
+- **20**: LeyesChile/Cruces/Nacionalidad.lean
 - **22**: LeyesChile/Trabajo/Jornada.lean
 - **28**: LeyesChile/Trabajo/Jornada.lean
 - **29**: LeyesChile/Trabajo/Jornada.lean
