@@ -472,3 +472,15 @@ Cifras del texto consolidado, que rige por completo desde el 26-4-2028.
 - **El mes de 40 horas se calcula de tres formas:** 172 horas (divisor de
   plataformas, art. 152 quáter Y), 171,43 (fórmula de la Dirección del Trabajo,
   30/7 semanas) y 173,8 (año real). Ninguna coincide.
+
+## Licencia, accidente del trabajo, invalidez y despido (`Cruces/LicenciaDespido.lean`)
+
+- **La licencia médica protege menos que el fuero.** Durante una licencia
+  (incluida la de accidente del trabajo) sólo se bloquean las causales del art.
+  161. Todo lo que el juez puede autorizar con fuero también puede invocarse con
+  licencia, pero el caso fortuito (art. 159 n.º 6) puede invocarse con licencia
+  sin autorización de nadie y no puede autorizarse con fuero.
+- **La licencia no prolonga un contrato a plazo:** el vencimiento del plazo
+  sigue operando.
+- **Despido por invalidez (art. 161 bis):** el incremento del 50 % queda entre
+  el 30 % del despido económico injustificado y el 80 % del disciplinario.

@@ -24,3 +24,4 @@ import LeyesChile.Cruces.Nacionalidad
 import LeyesChile.Jurisprudencia.TribunalConstitucional
 import LeyesChile.Constitucion.Quorums
 import LeyesChile.Cruces.JornadasEspeciales
+import LeyesChile.Cruces.LicenciaDespido
