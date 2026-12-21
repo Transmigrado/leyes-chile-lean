@@ -42,6 +42,7 @@ jobs:
             echo "Sin cambios."
           else
             git commit -m "Importación BCN y cobertura ($(date -u +%Y-%m-%d))"
-            git pull --rebase origin main
+            # Si otra importación se adelantó, prevalecen los archivos recién generados.
+            git pull --rebase -X theirs origin main
             git push
           fi
