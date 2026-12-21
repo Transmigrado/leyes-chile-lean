@@ -1,6 +1,5 @@
 norma ley-21561 (idNorma 1191554, idLey 21561)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1191554 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=1191554 -> 33266 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1191554 -> 33266 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
 raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '1191554', 'esTratado': 'no tratado', 'fechaVersion': '2025-07-11', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
 hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
 tipos de parte: {'Artículo': 12, 'Título': 1}

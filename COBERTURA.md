@@ -9,13 +9,13 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código del Trabajo (DFL 1, 2002)
 
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 21 de 717 (2.9%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 25 de 717 (3.5%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO I | 342 | 342 `██████████` | 20 `█░░░░░░░░░` |
-| Libro: LIBRO II | 44 | 44 `██████████` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO II | 44 | 44 `██████████` | 4 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO V | 116 | 116 `██████████` | 0 `░░░░░░░░░░` |
@@ -43,6 +43,10 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **163**: LeyesChile/Trabajo/Despido.lean
 - **168**: LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
+- **195**: LeyesChile/Trabajo/Maternidad.lean
+- **196**: LeyesChile/Trabajo/Maternidad.lean
+- **201**: LeyesChile/Trabajo/Maternidad.lean
+- **197-bis**: LeyesChile/Trabajo/Maternidad.lean
 - **t7**: LeyesChile/Trabajo/Despido.lean
 
 </details>
