@@ -2,4 +2,12 @@ norma ley-21431 (idNorma None, idLey 21431)
 https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=21431 -> error <HTTPError 401: 'Unauthorized'>
 https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=21431 -> error <HTTPError 401: 'Unauthorized'>
 https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=21431 -> error <HTTPError 401: 'Unauthorized'>
-NO SE PUDO DESCARGAR
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=21431 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=21431 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=21431 -> 33886 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '1173544', 'esTratado': 'no tratado', 'fechaVersion': '2022-03-11', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
+hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
+tipos de parte: {'Artículo': 4, 'Título': 1}
+articulos extraidos: 3
+ids repetidos: []
+primeros ids: ['t1', 't2', 't3']
