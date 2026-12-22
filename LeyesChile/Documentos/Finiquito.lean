@@ -57,7 +57,7 @@ inductive Observacion where
 
 def observaciones (f : Finiquito) : List Observacion :=
   let d := f.despido
-  let ias := iasQueCorresponde d
+  let ias := if procedeIAS d then iasQueCorresponde d else 0
   let aviso := sustitutivaAviso d
   let otorg := f.fechaOtorgamiento.dia0
   let venceJ := venceFiniquito .judicial f.feriados f.fechaSeparacion
@@ -108,6 +108,11 @@ theorem finiquito_con_errores :
 /-- Otorgado el 8-1-2027 queda fuera de plazo en ambas lecturas. -/
 example : observaciones { finiquitoCorrecto with fechaOtorgamiento := ⟨2027, 1, 8⟩ } =
     [.fueraDePlazoEnAmbasLecturas] := by decide
+
+/-- Un despido por el art. 160 no da derecho a indemnización: declarar 0 no es un error. -/
+example : observaciones { finiquitoCorrecto with
+    despido := { despidoEjemplo with causal := .art160 1 }, iasDeclarada := 0, avisoDeclarado := 0 } = [] := by
+  decide
 
 /-- Con fuero, el despido por necesidades de la empresa no puede autorizarse. -/
 example : observaciones { finiquitoCorrecto with tieneFuero := true } =

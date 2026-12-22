@@ -1,0 +1,3408 @@
+[
+ {
+  "id": "caso-001",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 98,
+   "remuneracion": 2200000,
+   "valorUF": 40133,
+   "ingreso": {
+    "anio": 2018,
+    "mes": 8,
+    "dia": 21
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 19
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 17600000,
+   "avisoDeclarado": 2200000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 22
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-002",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 547,
+   "remuneracion": 1700000,
+   "valorUF": 40328,
+   "ingreso": {
+    "anio": 1981,
+    "mes": 3,
+    "dia": 23
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 3
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 76500000,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 18
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     76500000,
+     78200000
+    ]
+   ],
+   [
+    "AVISO_INFERIOR",
+    [
+     0,
+     1700000
+    ]
+   ],
+   [
+    "FUERA_DE_PLAZO_AMBAS",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-003",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 120,
+   "remuneracion": 3600000,
+   "valorUF": 39825,
+   "ingreso": {
+    "anio": 2016,
+    "mes": 11,
+    "dia": 2
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 11
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 500000,
+   "iasDeclarada": 28642500,
+   "avisoDeclarado": 3584250,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 19
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     28642500,
+     35842500
+    ]
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     500000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-004",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 304,
+   "remuneracion": 1800000,
+   "valorUF": 39692,
+   "ingreso": {
+    "anio": 2001,
+    "mes": 6,
+    "dia": 28
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 19
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 19800000,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 9
+   }
+  },
+  "esperado": [
+   [
+    "FUERA_DE_PLAZO_AMBAS",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-005",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 180,
+   "remuneracion": 4400000,
+   "valorUF": 39842,
+   "ingreso": {
+    "anio": 2011,
+    "mes": 11,
+    "dia": 10
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 19
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 28
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-006",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 4
+   },
+   "meses": 339,
+   "remuneracion": 1200000,
+   "valorUF": 39863,
+   "ingreso": {
+    "anio": 1998,
+    "mes": 8,
+    "dia": 20
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 17
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 26
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-007",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 3
+   },
+   "meses": 72,
+   "remuneracion": 900000,
+   "valorUF": 40131,
+   "ingreso": {
+    "anio": 2020,
+    "mes": 11,
+    "dia": 27
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 24
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 29
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-008",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 229,
+   "remuneracion": 5300000,
+   "valorUF": 40230,
+   "ingreso": {
+    "anio": 2007,
+    "mes": 11,
+    "dia": 14
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 26
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 34527700,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 4
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     34527700,
+     39827700
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-009",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 146,
+   "remuneracion": 800000,
+   "valorUF": 40420,
+   "ingreso": {
+    "anio": 2014,
+    "mes": 8,
+    "dia": 23
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 7
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 200000,
+   "iasDeclarada": 8000000,
+   "avisoDeclarado": 800000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 15
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     8000000,
+     8800000
+    ]
+   ],
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     200000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-010",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 245,
+   "remuneracion": 4800000,
+   "valorUF": 40260,
+   "ingreso": {
+    "anio": 2006,
+    "mes": 6,
+    "dia": 6
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 5
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 25
+   }
+  },
+  "esperado": [
+   [
+    "FUERA_DE_PLAZO_AMBAS",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-011",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 113,
+   "remuneracion": 3600000,
+   "valorUF": 40394,
+   "ingreso": {
+    "anio": 2017,
+    "mes": 6,
+    "dia": 7
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 21
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 29
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-012",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 295,
+   "remuneracion": 2200000,
+   "valorUF": 40377,
+   "ingreso": {
+    "anio": 2002,
+    "mes": 4,
+    "dia": 28
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 17
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 2
+   }
+  },
+  "esperado": [
+   [
+    "PLAZO_DEPENDE_LECTURA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-013",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 220,
+   "remuneracion": 1700000,
+   "valorUF": 40021,
+   "ingreso": {
+    "anio": 2008,
+    "mes": 8,
+    "dia": 5
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 17
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 23
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-014",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 47,
+   "remuneracion": 1100000,
+   "valorUF": 40206,
+   "ingreso": {
+    "anio": 2022,
+    "mes": 12,
+    "dia": 4
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 21
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 30
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-015",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 192,
+   "remuneracion": 1500000,
+   "valorUF": 40205,
+   "ingreso": {
+    "anio": 2010,
+    "mes": 12,
+    "dia": 6
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 20
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 15000000,
+   "avisoDeclarado": 1500000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 27
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     15000000,
+     16500000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-016",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 30,
+   "remuneracion": 3300000,
+   "valorUF": 39533,
+   "ingreso": {
+    "anio": 2024,
+    "mes": 6,
+    "dia": 10
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 18
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 6600000,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 27
+   }
+  },
+  "esperado": [
+   [
+    "AVISO_INFERIOR",
+    [
+     0,
+     3300000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-017",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 26,
+   "remuneracion": 5200000,
+   "valorUF": 39697,
+   "ingreso": {
+    "anio": 2024,
+    "mes": 9,
+    "dia": 12
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 23
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 500000,
+   "iasDeclarada": 7145460,
+   "avisoDeclarado": 3572730,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 7
+   }
+  },
+  "esperado": [
+   [
+    "PLAZO_DEPENDE_LECTURA",
+    []
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     500000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-018",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 256,
+   "remuneracion": 3500000,
+   "valorUF": 39977,
+   "ingreso": {
+    "anio": 2005,
+    "mes": 6,
+    "dia": 22
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 9
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 15
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-019",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 60,
+   "remuneracion": 4900000,
+   "valorUF": 40457,
+   "ingreso": {
+    "anio": 2021,
+    "mes": 12,
+    "dia": 4
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 8
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 400000,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 12
+   }
+  },
+  "esperado": [
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     400000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-020",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 132,
+   "remuneracion": 4800000,
+   "valorUF": 40064,
+   "ingreso": {
+    "anio": 2015,
+    "mes": 11,
+    "dia": 6
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 13
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 500000,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 20
+   }
+  },
+  "esperado": [
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     500000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-021",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 239,
+   "remuneracion": 3500000,
+   "valorUF": 39543,
+   "ingreso": {
+    "anio": 2006,
+    "mes": 12,
+    "dia": 25
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 16
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 700000,
+   "iasDeclarada": 35000000,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 23
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     35000000,
+     38500000
+    ]
+   ],
+   [
+    "AVISO_INFERIOR",
+    [
+     0,
+     3500000
+    ]
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     700000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-022",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 208,
+   "remuneracion": 2400000,
+   "valorUF": 39726,
+   "ingreso": {
+    "anio": 2009,
+    "mes": 7,
+    "dia": 21
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 20
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 26400000,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 29
+   }
+  },
+  "esperado": [
+   [
+    "AVISO_INFERIOR",
+    [
+     0,
+     2400000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-023",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 375,
+   "remuneracion": 1000000,
+   "valorUF": 40422,
+   "ingreso": {
+    "anio": 1995,
+    "mes": 8,
+    "dia": 11
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 6
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 11000000,
+   "avisoDeclarado": 1000000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 14
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-024",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 16,
+   "remuneracion": 2400000,
+   "valorUF": 40327,
+   "ingreso": {
+    "anio": 2025,
+    "mes": 6,
+    "dia": 17
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 14
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 2400000,
+   "avisoDeclarado": 2400000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 17
+   }
+  },
+  "esperado": [
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-025",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 365,
+   "remuneracion": 2600000,
+   "valorUF": 39779,
+   "ingreso": {
+    "anio": 1996,
+    "mes": 7,
+    "dia": 12
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 19
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 22
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-026",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 348,
+   "remuneracion": 3900000,
+   "valorUF": 40008,
+   "ingreso": {
+    "anio": 1997,
+    "mes": 12,
+    "dia": 16
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 28
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 39607920,
+   "avisoDeclarado": 3600720,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 6
+   }
+  },
+  "esperado": [
+   [
+    "FUERO_SIN_CAUSAL_AUTORIZABLE",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-027",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 323,
+   "remuneracion": 800000,
+   "valorUF": 39776,
+   "ingreso": {
+    "anio": 1999,
+    "mes": 11,
+    "dia": 16
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 15
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 8800000,
+   "avisoDeclarado": 800000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 19
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-028",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 94,
+   "remuneracion": 5900000,
+   "valorUF": 39640,
+   "ingreso": {
+    "anio": 2019,
+    "mes": 2,
+    "dia": 11
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 25
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 28540800,
+   "avisoDeclarado": 3567600,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 30
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-029",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 307,
+   "remuneracion": 1500000,
+   "valorUF": 39698,
+   "ingreso": {
+    "anio": 2001,
+    "mes": 5,
+    "dia": 18
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 19
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 16500000,
+   "avisoDeclarado": 1500000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 24
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-030",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 230,
+   "remuneracion": 1400000,
+   "valorUF": 40305,
+   "ingreso": {
+    "anio": 2007,
+    "mes": 9,
+    "dia": 9
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 15
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 300000,
+   "iasDeclarada": 15400000,
+   "avisoDeclarado": 1400000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 22
+   }
+  },
+  "esperado": [
+   [
+    "FUERO_SIN_CAUSAL_AUTORIZABLE",
+    []
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     300000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-031",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 3
+   },
+   "meses": 584,
+   "remuneracion": 700000,
+   "valorUF": 39515,
+   "ingreso": {
+    "anio": 1978,
+    "mes": 4,
+    "dia": 11
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 22
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 31
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-032",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 356,
+   "remuneracion": 500000,
+   "valorUF": 39570,
+   "ingreso": {
+    "anio": 1997,
+    "mes": 3,
+    "dia": 15
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 3
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 10
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-033",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 4
+   },
+   "meses": 48,
+   "remuneracion": 4300000,
+   "valorUF": 39576,
+   "ingreso": {
+    "anio": 2022,
+    "mes": 11,
+    "dia": 23
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 11
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 31
+   }
+  },
+  "esperado": [
+   [
+    "FUERA_DE_PLAZO_AMBAS",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-034",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 608,
+   "remuneracion": 4200000,
+   "valorUF": 40457,
+   "ingreso": {
+    "anio": 1976,
+    "mes": 3,
+    "dia": 8
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 14
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 20
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-035",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 105,
+   "remuneracion": 3300000,
+   "valorUF": 39850,
+   "ingreso": {
+    "anio": 2018,
+    "mes": 1,
+    "dia": 15
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 4
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 600000,
+   "iasDeclarada": 29700000,
+   "avisoDeclarado": 3300000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 13
+   }
+  },
+  "esperado": [
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     600000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-036",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 49,
+   "remuneracion": 5500000,
+   "valorUF": 40002,
+   "ingreso": {
+    "anio": 2022,
+    "mes": 10,
+    "dia": 14
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 7
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 14400720,
+   "avisoDeclarado": 3600180,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 11
+   }
+  },
+  "esperado": [
+   [
+    "FUERO_SIN_CAUSAL_AUTORIZABLE",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-037",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 204,
+   "remuneracion": 5700000,
+   "valorUF": 40444,
+   "ingreso": {
+    "anio": 2009,
+    "mes": 12,
+    "dia": 1
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 24
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 40039560,
+   "avisoDeclarado": 3639960,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 7
+   }
+  },
+  "esperado": [
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-038",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 225,
+   "remuneracion": 1300000,
+   "valorUF": 40499,
+   "ingreso": {
+    "anio": 2008,
+    "mes": 3,
+    "dia": 22
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 28
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 12
+   }
+  },
+  "esperado": [
+   [
+    "PLAZO_DEPENDE_LECTURA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-039",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 3
+   },
+   "meses": 319,
+   "remuneracion": 2500000,
+   "valorUF": 39757,
+   "ingreso": {
+    "anio": 2000,
+    "mes": 5,
+    "dia": 9
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 19
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 22
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-040",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 33,
+   "remuneracion": 4600000,
+   "valorUF": 40328,
+   "ingreso": {
+    "anio": 2024,
+    "mes": 2,
+    "dia": 28
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 7
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 10888560,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 26
+   }
+  },
+  "esperado": [
+   [
+    "FUERA_DE_PLAZO_AMBAS",
+    []
+   ],
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-041",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 208,
+   "remuneracion": 4800000,
+   "valorUF": 39740,
+   "ingreso": {
+    "anio": 2009,
+    "mes": 6,
+    "dia": 18
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 17
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 900000,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 22
+   }
+  },
+  "esperado": [
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     900000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-042",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 380,
+   "remuneracion": 5500000,
+   "valorUF": 40233,
+   "ingreso": {
+    "anio": 1995,
+    "mes": 3,
+    "dia": 18
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 22
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 34330670,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 4
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     34330670,
+     39830670
+    ]
+   ],
+   [
+    "AVISO_INFERIOR",
+    [
+     0,
+     3620970
+    ]
+   ],
+   [
+    "PLAZO_DEPENDE_LECTURA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-043",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 4
+   },
+   "meses": 352,
+   "remuneracion": 3500000,
+   "valorUF": 39854,
+   "ingreso": {
+    "anio": 1997,
+    "mes": 8,
+    "dia": 10
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 11
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 31
+   }
+  },
+  "esperado": [
+   [
+    "FUERA_DE_PLAZO_AMBAS",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-044",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 293,
+   "remuneracion": 5500000,
+   "valorUF": 39799,
+   "ingreso": {
+    "anio": 2002,
+    "mes": 7,
+    "dia": 5
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 23
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 39401010,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 30
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-045",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 82,
+   "remuneracion": 900000,
+   "valorUF": 40439,
+   "ingreso": {
+    "anio": 2020,
+    "mes": 1,
+    "dia": 2
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 28
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 100000,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 7
+   }
+  },
+  "esperado": [
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     100000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-046",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 42,
+   "remuneracion": 5800000,
+   "valorUF": 40049,
+   "ingreso": {
+    "anio": 2023,
+    "mes": 5,
+    "dia": 6
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 22
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 3604410,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 27
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     0,
+     10813230
+    ]
+   ],
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-047",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 3
+   },
+   "meses": 101,
+   "remuneracion": 1600000,
+   "valorUF": 39935,
+   "ingreso": {
+    "anio": 2018,
+    "mes": 5,
+    "dia": 27
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 18
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 24
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-048",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 220,
+   "remuneracion": 3700000,
+   "valorUF": 40378,
+   "ingreso": {
+    "anio": 2008,
+    "mes": 7,
+    "dia": 28
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 11
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 18
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-049",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 3
+   },
+   "meses": 272,
+   "remuneracion": 1300000,
+   "valorUF": 39817,
+   "ingreso": {
+    "anio": 2004,
+    "mes": 4,
+    "dia": 9
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 22
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 28
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-050",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 183,
+   "remuneracion": 4900000,
+   "valorUF": 40281,
+   "ingreso": {
+    "anio": 2011,
+    "mes": 8,
+    "dia": 17
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 24
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 800000,
+   "iasDeclarada": 39878190,
+   "avisoDeclarado": 3625290,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 29
+   }
+  },
+  "esperado": [
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     800000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-051",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 6
+   },
+   "meses": 53,
+   "remuneracion": 4300000,
+   "valorUF": 40067,
+   "ingreso": {
+    "anio": 2022,
+    "mes": 6,
+    "dia": 11
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 24
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 30
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-052",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 4
+   },
+   "meses": 304,
+   "remuneracion": 3400000,
+   "valorUF": 40086,
+   "ingreso": {
+    "anio": 2001,
+    "mes": 7,
+    "dia": 7
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 25
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 700000,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 3
+   }
+  },
+  "esperado": [
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     700000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-053",
+  "hechos": {
+   "causal": {
+    "tipo": "desahucio"
+   },
+   "meses": 300,
+   "remuneracion": 6000000,
+   "valorUF": 40420,
+   "ingreso": {
+    "anio": 2001,
+    "mes": 12,
+    "dia": 19
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 24
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": true,
+   "licencia": false,
+   "cotizacionesImpagas": 300000,
+   "iasDeclarada": 40015800,
+   "avisoDeclarado": 3637800,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 11
+   }
+  },
+  "esperado": [
+   [
+    "PLAZO_DEPENDE_LECTURA",
+    []
+   ],
+   [
+    "FUERO_SIN_CAUSAL_AUTORIZABLE",
+    []
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     300000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-054",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 249,
+   "remuneracion": 1700000,
+   "valorUF": 40355,
+   "ingreso": {
+    "anio": 2006,
+    "mes": 3,
+    "dia": 21
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 28
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2027,
+    "mes": 1,
+    "dia": 1
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-055",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 61,
+   "remuneracion": 3500000,
+   "valorUF": 39555,
+   "ingreso": {
+    "anio": 2021,
+    "mes": 10,
+    "dia": 20
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 12
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 100000,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 26
+   }
+  },
+  "esperado": [
+   [
+    "PLAZO_DEPENDE_LECTURA",
+    []
+   ],
+   [
+    "DESPIDO_SIN_EFECTO_COTIZACIONES",
+    [
+     100000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-056",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 240,
+   "remuneracion": 3500000,
+   "valorUF": 40283,
+   "ingreso": {
+    "anio": 2006,
+    "mes": 10,
+    "dia": 21
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 12
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": true,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 38500000,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 15
+   }
+  },
+  "esperado": [
+   [
+    "AVISO_INFERIOR",
+    [
+     0,
+     3500000
+    ]
+   ],
+   [
+    "CAUSAL_161_CON_LICENCIA",
+    []
+   ]
+  ]
+ },
+ {
+  "id": "caso-057",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 3
+   },
+   "meses": 52,
+   "remuneracion": 2700000,
+   "valorUF": 39855,
+   "ingreso": {
+    "anio": 2022,
+    "mes": 7,
+    "dia": 8
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 4
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 11
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-058",
+  "hechos": {
+   "causal": {
+    "tipo": "necesidades"
+   },
+   "meses": 547,
+   "remuneracion": 3000000,
+   "valorUF": 39582,
+   "ingreso": {
+    "anio": 1981,
+    "mes": 5,
+    "dia": 2
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 10
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 135000000,
+   "avisoDeclarado": 3000000,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 13
+   }
+  },
+  "esperado": [
+   [
+    "IAS_INFERIOR",
+    [
+     135000000,
+     138000000
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "caso-059",
+  "hechos": {
+   "causal": {
+    "tipo": "159",
+    "n": 4
+   },
+   "meses": 549,
+   "remuneracion": 1600000,
+   "valorUF": 39576,
+   "ingreso": {
+    "anio": 1981,
+    "mes": 2,
+    "dia": 7
+   },
+   "iasPactada": 0,
+   "conAviso": true,
+   "separacion": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 7
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 11,
+    "dia": 12
+   }
+  },
+  "esperado": []
+ },
+ {
+  "id": "caso-060",
+  "hechos": {
+   "causal": {
+    "tipo": "160",
+    "n": 1
+   },
+   "meses": 310,
+   "remuneracion": 3200000,
+   "valorUF": 39718,
+   "ingreso": {
+    "anio": 2001,
+    "mes": 2,
+    "dia": 14
+   },
+   "iasPactada": 0,
+   "conAviso": false,
+   "separacion": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 23
+   },
+   "feriados": [
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 8
+    },
+    {
+     "anio": 2026,
+     "mes": 12,
+     "dia": 25
+    },
+    {
+     "anio": 2027,
+     "mes": 1,
+     "dia": 1
+    }
+   ],
+   "fuero": false,
+   "licencia": false,
+   "cotizacionesImpagas": 0,
+   "iasDeclarada": 0,
+   "avisoDeclarado": 0,
+   "otorgamiento": {
+    "anio": 2026,
+    "mes": 12,
+    "dia": 28
+   }
+  },
+  "esperado": []
+ }
+]

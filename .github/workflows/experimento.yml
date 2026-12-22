@@ -1,0 +1,37 @@
+name: Experimento IA vs Lean
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "completo (todo con IA) o extraccion (IA sólo extrae; valida Lean)"
+        type: choice
+        options: [extraccion, completo]
+        default: extraccion
+      modelo:
+        description: "Modelo de Claude"
+        type: choice
+        options: [claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5]
+        default: claude-haiku-5-5
+      cantidad:
+        description: "Cantidad de finiquitos (máximo 60)"
+        default: "60"
+
+jobs:
+  evaluar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Evaluar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node experimento/evaluar.mjs "${{ inputs.modo }}" "${{ inputs.modelo }}" "${{ inputs.cantidad }}"
+      - name: Resumen
+        run: cat experimento/resultados/*.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resultados-${{ inputs.modo }}-${{ inputs.modelo }}
+          path: experimento/resultados/

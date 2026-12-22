@@ -25,3 +25,8 @@ jobs:
           node web/verificar.mjs
           python3 scripts/construir_web.py
           git diff --exit-code web/index.html || (echo "web/index.html no está al día: ejecutar scripts/construir_web.py"; exit 1)
+      - name: Experimento reproducible
+        run: |
+          node experimento/generar.mjs
+          git diff --exit-code experimento LeyesChile/Experimento || (echo "experimento/ no está al día: ejecutar node experimento/generar.mjs"; exit 1)
+          SIMULAR=1 node experimento/evaluar.mjs extraccion simulado | grep -q "60 de 60"
