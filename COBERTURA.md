@@ -92,7 +92,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **163**: LeyesChile/Trabajo/Despido.lean, LeyesChile/Trabajo/ObraFaena.lean
 - **168**: LeyesChile/Trabajo/Caducidad.lean, LeyesChile/Trabajo/Despido.lean
 - **172**: LeyesChile/Trabajo/Despido.lean
-- **174**: LeyesChile/Cruces/LicenciaDespido.lean, LeyesChile/Trabajo/Terminacion.lean
+- **174**: LeyesChile/Cruces/KarinFuero.lean, LeyesChile/Cruces/LicenciaDespido.lean, LeyesChile/Trabajo/Terminacion.lean
 - **176**: LeyesChile/Trabajo/Compatibilidad.lean
 - **177**: LeyesChile/Trabajo/Terminacion.lean
 - **195**: LeyesChile/Trabajo/Maternidad.lean
@@ -115,7 +115,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **496**: LeyesChile/Trabajo/Procedimiento.lean
 - **511**: LeyesChile/Trabajo/Caducidad.lean
 - **211-c**: LeyesChile/Trabajo/LeyKarin.lean
-- **211-e**: LeyesChile/Trabajo/LeyKarin.lean
+- **211-e**: LeyesChile/Cruces/KarinFuero.lean, LeyesChile/Trabajo/LeyKarin.lean
 - **10-bis**: LeyesChile/Trabajo/ObraFaena.lean
 - **25-bis**: LeyesChile/Cruces/JornadasEspeciales.lean
 - **38-bis**: LeyesChile/Trabajo/Descansos.lean
