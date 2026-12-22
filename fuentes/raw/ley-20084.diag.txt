@@ -1,0 +1,11 @@
+norma ley-20084 (idNorma None, idLey 20084)
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
+NO SE PUDO DESCARGAR

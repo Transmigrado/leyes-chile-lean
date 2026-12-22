@@ -1,0 +1,8 @@
+norma codigo-penal (idNorma 1984, idLey None)
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984 -> 1699101 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '1984', 'esTratado': 'no tratado', 'fechaVersion': '2222-02-02', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
+hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
+tipos de parte: {'Libro': 3, 'Título': 18, 'Párrafo': 99, 'Artículo': 678, 'Parágrafo': 1}
+articulos extraidos: 675
+ids repetidos: ['150', '161', '297', '313', '319', '32', '483']
+primeros ids: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '24-bis', '24-ter', '25', '26', '27', '28', '29', '30', '31', '31-bis', '31-ter', '32', '32', '33', '34', '35']

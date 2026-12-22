@@ -215,3 +215,49 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **1184**: LeyesChile/CodigoCivil/Sucesion.lean
 
 </details>
+
+## Código Penal (1874)
+
+- **Versión más reciente de un artículo en el texto importado:** 2026-12-18
+- **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+## Código Procesal Penal (Ley 19.696)
+
+- **Versión más reciente de un artículo en el texto importado:** 2026-10-16
+- **Nivel 1, lectura estructural:** 0 de 534 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 534 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Libro: Libro Primero | 179 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: Libro Segundo | 208 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: Libro Tercero | 36 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: Libro Cuarto | 110 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Artículos transitorios | 1 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+## Ley 18.216 sobre penas sustitutivas
+
+- **Versión más reciente de un artículo en el texto importado:** 2025-02-12
+- **Nivel 1, lectura estructural:** 0 de 55 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 55 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Título: TITULO PRELIMINAR | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO I | 13 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO II | 14 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TÍTULO III | 8 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TÍTULO IV | 8 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TÍTULO V | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO VI | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+## Ley 20.084 de responsabilidad penal adolescente
+
+Texto aún no importado. Artículos anotados: 0.

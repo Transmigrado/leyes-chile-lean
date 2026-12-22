@@ -1,0 +1,9 @@
+norma ley-18216 (idNorma None, idLey 18216)
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=18216 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=18216 -> 106282 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '29636', 'esTratado': 'no tratado', 'fechaVersion': '2222-02-02', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
+hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
+tipos de parte: {'Título': 7, 'Artículo': 63, 'Párrafo': 11, 'Artículo Transitorio': 1}
+articulos extraidos: 63
+ids repetidos: ['10', '11', '12']
+primeros ids: ['1', '2', '2-bis', '3', '4', '5', '6', '7', '8', '9', '10', '10-bis', '11', '12', '10', '11', '12', '12-bis', '12-ter', '13', '13-bis', '14', '15', '15-bis', '16', '17', '17-bis', '17-ter', '17-quater', '18', '19', '20', '20-bis', '21', '22', '23', '23-bis', '23-bis-a', '23-ter', '23-quater']
