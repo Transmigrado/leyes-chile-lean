@@ -90,5 +90,25 @@
     "id": "codigo-civil",
     "nombre": "Código Civil (DFL 1, 2000)",
     "idNorma": 172986
+  },
+  {
+    "id": "codigo-penal",
+    "nombre": "Código Penal (1874)",
+    "idNorma": 1984
+  },
+  {
+    "id": "codigo-procesal-penal",
+    "nombre": "Código Procesal Penal (Ley 19.696)",
+    "idNorma": 176595
+  },
+  {
+    "id": "ley-18216",
+    "nombre": "Ley 18.216 sobre penas sustitutivas",
+    "idLey": 18216
+  },
+  {
+    "id": "ley-20084",
+    "nombre": "Ley 20.084 de responsabilidad penal adolescente",
+    "idLey": 20084
   }
 ]

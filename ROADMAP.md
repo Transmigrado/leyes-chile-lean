@@ -109,6 +109,27 @@ se resuelve por especialidad ni por fecha, sino a su favor.
       cartas de despido primero; luego liquidaciones de sueldo, sentencias
       laborales, contratos de trabajo y contratos colectivos
 
+## Fase 7 — Derecho penal
+
+Gran parte de la aplicación de la ley penal es aritmética y procedimiento. Si hubo
+delito, dolo o una circunstancia modificatoria es una calificación del tribunal:
+entra como hecho, y Lean verifica lo que se sigue de ella. Todo uso fuera del
+repositorio exige revisión por un penalista.
+
+- [ ] Importar Código Penal, Código Procesal Penal, Ley 18.216 y Ley 20.084
+- [ ] Escala y grados de las penas (CP arts. 21 a 59): coherencia de rangos, sin huecos ni traslapes
+- [ ] Determinación de la pena (CP arts. 62 a 69): atenuantes y agravantes; la pena nunca sale del marco legal
+- [ ] Concursos de delitos (CP arts. 74 y 75, CPP art. 351): comparación de los regímenes y la regla más favorable
+- [ ] Prescripción de la acción y de la pena (CP arts. 93 a 105), con suspensión e interrupción
+- [ ] Tentativa, frustración y participación (CP arts. 7 y 50 a 55)
+- [ ] Penas sustitutivas (Ley 18.216): requisitos de acceso
+- [ ] Responsabilidad penal adolescente (Ley 20.084): topes de pena por edad
+- [ ] Plazos del procedimiento penal (CPP)
+- [ ] Prisión preventiva y medidas cautelares (CPP arts. 139 a 155)
+- [ ] Lectura estructural del Código Penal (Libro I)
+- [ ] Validador de sentencias penales: la pena aplicada corresponde a los hechos declarados
+- [ ] Revisión por un penalista
+
 ## Fase 6 — Validación y difusión
 
 - [ ] Revisión de las formalizaciones por un abogado laboralista
