@@ -589,3 +589,22 @@ esas cinco. No verifica la verdad de los hechos ni conceptos aún no formalizado
   hora real puede quedar a 2 horas de la pactada.
 - **Validador de contratos:** Lean lista las estipulaciones mínimas del art. 10
   que faltan en un contrato.
+
+## Conflictos entre leyes: Constitución × Código (`Estructura/Constitucion.lean`)
+
+Desde esta versión, un derecho y una prohibición sobre la misma conducta
+también se oponen, y una norma con **reserva legal** ("salvo los casos en que la
+ley ...") no entra en conflicto con la ley que la restringe. El Código tiene
+ahora 241 conflictos candidatos: 0 antinomias, 13 de especialidad y 228
+solapamientos (sube de 239 por dos pares nuevos: 345 frente a 362 sobre la
+huelga, y 339 inc. 2 frente a inc. 3, que antes del ajuste del modelo aparecía
+como antinomia).
+
+- **Cuatro normas de los arts. 19 n.º 16 y 19 de la Constitución cruzadas con las
+  2.242 del Código dan un solo conflicto:** el derecho a huelga del art. 345
+  choca con la prohibición constitucional en servicios esenciales. El propio
+  Código lo resuelve, porque el art. 362 reproduce la prohibición y prevalece
+  sobre el 345 por especialidad.
+- **La reserva legal es lo que salva al art. 305:** sin la frase "salvo los casos
+  en que la ley expresamente no permita negociar", sus dos prohibiciones de
+  negociar serían posibles inconstitucionalidades.

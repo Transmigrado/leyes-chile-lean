@@ -94,7 +94,7 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [x] Ley 16.744 (accidentes del trabajo) vs. licencias y despido
 - [x] Ley 21.561 vs. jornadas especiales y excepciones del art. 22
 - [x] Verificador de reformas: probar qué casos cambian entre dos versiones de un artículo
-- [ ] Búsqueda automática de conflictos entre normas de distintas leyes sobre los
+- [x] Búsqueda automática de conflictos entre normas de distintas leyes (Constitución × Código; faltan otras leyes) sobre los
       mismos hechos
 
 ## Fase 5 — Otras áreas

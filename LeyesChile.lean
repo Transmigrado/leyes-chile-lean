@@ -34,3 +34,4 @@ import LeyesChile.Renta.SegundaCategoria
 import LeyesChile.Consumidor.Garantia
 import LeyesChile.CodigoCivil.Sucesion
 import LeyesChile.Documentos.Finiquito
+import LeyesChile.Estructura.Constitucion

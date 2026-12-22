@@ -287,10 +287,13 @@ def esperados5 : List (String × String × TipoConflicto) := [
     ("305", "364", TipoConflicto.solapamiento),
     ("328", "360", TipoConflicto.especialidad),
     ("332", "360", TipoConflicto.solapamiento),
+    ("339", "339", TipoConflicto.especialidad),
+    ("345", "362", TipoConflicto.especialidad),
     ("453", "472", TipoConflicto.solapamiento),
-    ("472", "476", TipoConflicto.especialidad),
+    ("472", "476", TipoConflicto.especialidad)]
+def esperados6 : List (String × String × TipoConflicto) := [
     ("507", "507", TipoConflicto.especialidad)]
-def esperados : List (String × String × TipoConflicto) := esperados0 ++ esperados1 ++ esperados2 ++ esperados3 ++ esperados4 ++ esperados5
+def esperados : List (String × String × TipoConflicto) := esperados0 ++ esperados1 ++ esperados2 ++ esperados3 ++ esperados4 ++ esperados5 ++ esperados6
 
 /-- Conflictos deónticos candidatos: antinomias, especialidad y solapamientos. -/
 theorem conflictos_candidatos : conflictos excluyentes normas = esperados := by

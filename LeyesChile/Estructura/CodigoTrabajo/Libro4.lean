@@ -357,7 +357,7 @@ def a_339 : List Norma := [
   { articulo := "339", inciso := 2, modalidad := .derecho, sujeto := "partes", conducta := "reclamar_proyecto_o_respuesta",
     condiciones := [], excepciones := [], remiteA := [] },
   { articulo := "339", inciso := 3, modalidad := .prohibicion, sujeto := "partes", conducta := "reclamar_proyecto_o_respuesta",
-    condiciones := [], excepciones := [], remiteA := ["306"] }
+    condiciones := ["alega_infraccion_limites_materiales_306"], excepciones := [], remiteA := ["306"] }
 ]
 
 /-- Art. 340 (procedimental). -/

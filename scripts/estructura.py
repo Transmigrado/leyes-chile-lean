@@ -207,7 +207,9 @@ def cmd_validar(args: list[str]) -> int:
 # --------------------------------------------------------------------------- análisis (espejo exacto de Nucleo/Deontico.lean)
 
 OPUESTAS = {("obligacion", "prohibicion"), ("prohibicion", "obligacion"),
-            ("permiso", "prohibicion"), ("prohibicion", "permiso")}
+            ("permiso", "prohibicion"), ("prohibicion", "permiso"),
+            ("derecho", "prohibicion"), ("prohibicion", "derecho")}
+RANGO = {"constitucion": 0, "ley": 1, "reglamento": 2, "resolucion": 3}
 
 
 def incluidas(xs, ys):
@@ -225,7 +227,11 @@ def conflicto(a, b, excl=()):
             and not any(e in b["condiciones"] for e in a["excepciones"])
             and not any(e in a["condiciones"] for e in b["excepciones"])
             and not excluyen(excl, a["condiciones"], b["condiciones"])):
-        if a.get("rango", "ley") != b.get("rango", "ley"):
+        ra, rb = a.get("rango", "ley"), b.get("rango", "ley")
+        if ra != rb:
+            sup, inf = (a, b) if RANGO[ra] < RANGO[rb] else (b, a)
+            if sup.get("reservaLegal") and inf.get("rango", "ley") == "ley":
+                return None
             return "jerarquia"
         ab, ba = incluidas(a["condiciones"], b["condiciones"]), incluidas(b["condiciones"], a["condiciones"])
         if ab and ba:

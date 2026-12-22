@@ -74,6 +74,9 @@ structure Norma where
   remiteA : List String
   /-- Rango de la fuente; las normas del Código del Trabajo son de rango legal. -/
   rango : Rango := .ley
+  /-- La norma deja su alcance a la ley ("salvo los casos en que la ley ...", "en la
+      forma que señale la ley"): una ley que la restringe no entra en conflicto con ella. -/
+  reservaLegal : Bool := false
   deriving Repr
 
 /-- Modalidades incompatibles sobre una misma conducta. -/
@@ -82,6 +85,8 @@ def opuestas : Modalidad → Modalidad → Bool
   | .prohibicion, .obligacion => true
   | .permiso, .prohibicion => true
   | .prohibicion, .permiso => true
+  | .derecho, .prohibicion => true
+  | .prohibicion, .derecho => true
   | _, _ => false
 
 inductive TipoConflicto where
@@ -107,7 +112,10 @@ def conflicto? (excl : List (String × String)) (a b : Norma) : Option TipoConfl
       && !(a.excepciones.any (fun e => b.condiciones.contains e))
       && !(b.excepciones.any (fun e => a.condiciones.contains e))
       && !(excluyen excl a.condiciones b.condiciones) then
-    if a.rango != b.rango then some .jerarquia
+    if a.rango != b.rango then
+      let sup := if Rango.superior a.rango b.rango then a else b
+      let inf := if Rango.superior a.rango b.rango then b else a
+      if sup.reservaLegal && inf.rango == .ley then none else some .jerarquia
     else if incluidas a.condiciones b.condiciones && incluidas b.condiciones a.condiciones then
       some .antinomia
     else if incluidas a.condiciones b.condiciones || incluidas b.condiciones a.condiciones then
@@ -121,6 +129,12 @@ def conflictos (excl : List (String × String)) : List Norma → List (String ×
   | a :: rest =>
       rest.filterMap (fun b => (conflicto? excl a b).map (fun t => (a.articulo, b.articulo, t)))
         ++ conflictos excl rest
+
+/-- Conflictos entre las normas de dos fuentes distintas (cada par una vez). -/
+def conflictosEntre (excl : List (String × String)) (xs ys : List Norma) :
+    List (String × String × TipoConflicto) :=
+  xs.foldr (fun a acc =>
+    ys.filterMap (fun b => (conflicto? excl a b).map (fun t => (a.articulo, b.articulo, t))) ++ acc) []
 
 /-- Artículo que prevalece en un conflicto, si el criterio lo determina:
     la norma superior (jerarquía) o la más específica (especialidad). -/
@@ -184,6 +198,10 @@ example : posibleInconstitucionalidad [] nA nR = false := by decide
 private def nK : Norma := { nB with articulo := "cpr-19", rango := .constitucion }
 example : posibleInconstitucionalidad [] nA nK = true := by decide
 example : prevalece [] nA nK = some "cpr-19" := by decide
+-- Con reserva legal, la ley que restringe a la norma constitucional no la contradice.
+example : conflicto? [] nA { nK with reservaLegal := true } = none := by decide
+-- Un derecho y una prohibición sobre la misma conducta se oponen.
+example : conflicto? [] { nA with modalidad := .derecho } nB = some .antinomia := by decide
 -- Entre normas del mismo rango se mantiene la especialidad.
 example : prevalece [] nA nC = some "z" := by decide
 

@@ -1433,7 +1433,9 @@
     "modalidad": "prohibicion",
     "sujeto": "partes",
     "conducta": "reclamar_proyecto_o_respuesta",
-    "condiciones": [],
+    "condiciones": [
+     "alega_infraccion_limites_materiales_306"
+    ],
     "excepciones": [],
     "remite_a": [
      "306"
