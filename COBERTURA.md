@@ -132,11 +132,11 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2027-04-01
 - **Nivel 1, lectura estructural:** 0 de 81 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 2 de 81 (2.5%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 3 de 81 (3.7%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Título: TITULO I | 58 | 0 `░░░░░░░░░░` | 2 `░░░░░░░░░░` |
+| Título: TITULO I | 58 | 0 `░░░░░░░░░░` | 3 `█░░░░░░░░░` |
 | Título: TITULO II | 2 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: Título III | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TÍTULO IV | 9 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
@@ -145,7 +145,8 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 <details><summary>Artículos cubiertos</summary>
 
 - **5**: LeyesChile/Cruces/SeguroCesantia.lean
-- **13**: LeyesChile/Cruces/SeguroCesantia.lean
+- **13**: LeyesChile/Cruces/SeguroCesantia.lean, LeyesChile/Cruces/SeguroCesantia52.lean
+- **52**: LeyesChile/Cruces/SeguroCesantia52.lean
 
 </details>
 
