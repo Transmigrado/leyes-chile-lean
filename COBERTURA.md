@@ -44,12 +44,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-07-23
 - **Nivel 1, lectura estructural:** 717 de 717 (100.0%) `████████████████████`
-- **Nivel 2, semántica con teoremas:** 61 de 717 (8.5%) `██░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 67 de 717 (9.3%) `██░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
-| Libro: LIBRO I | 342 | 342 `██████████` | 37 `█░░░░░░░░░` |
+| Libro: LIBRO I | 342 | 342 `██████████` | 43 `█░░░░░░░░░` |
 | Libro: LIBRO II | 44 | 44 `██████████` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO III | 77 | 77 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO IV | 109 | 109 `██████████` | 7 `█░░░░░░░░░` |
@@ -58,11 +58,17 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 <details><summary>Artículos cubiertos</summary>
 
+- **7**: LeyesChile/Trabajo/Contrato.lean
+- **8**: LeyesChile/Trabajo/Contrato.lean
+- **9**: LeyesChile/Trabajo/Contrato.lean
+- **10**: LeyesChile/Trabajo/Contrato.lean
+- **12**: LeyesChile/Trabajo/Contrato.lean
 - **14**: LeyesChile/Trabajo/Jornada.lean
 - **19**: LeyesChile/Cruces/Nacionalidad.lean
 - **20**: LeyesChile/Cruces/Nacionalidad.lean
 - **22**: LeyesChile/Cruces/JornadasEspeciales.lean, LeyesChile/Trabajo/Jornada.lean, LeyesChile/Verificador/Reformas.lean
 - **25**: LeyesChile/Cruces/JornadasEspeciales.lean
+- **27**: LeyesChile/Trabajo/Contrato.lean
 - **28**: LeyesChile/Trabajo/Jornada.lean, LeyesChile/Verificador/Reformas.lean
 - **29**: LeyesChile/Trabajo/Jornada.lean
 - **30**: LeyesChile/Trabajo/Jornada.lean
