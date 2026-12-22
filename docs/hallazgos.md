@@ -669,3 +669,20 @@ del tribunal y queda fuera del modelo.
   agravantes, subirla uno.
 - En los marcos de la escala entre los grados 3 y 8, ninguna combinación sin
   compensación saca la pena de la escala ni deja un piso por sobre el techo.
+
+## Derecho penal: prescripción (`Penal/Prescripcion.lean`)
+
+- **Un marco que cruza dos clases de pena tiene dos plazos de prescripción.**
+  Presidio menor en su grado máximo a presidio mayor en su grado mínimo es crimen
+  si se mira el máximo (10 años) y simple delito si se mira el mínimo (5 años).
+  El art. 94 no dice cuál.
+- **La paralización de tres años del art. 96 opera hacia atrás:** la prescripción
+  "continúa como si no se hubiere interrumpido", así que el tiempo de suspensión
+  vuelve a contar. En un simple delito con procedimiento iniciado al año y
+  paralizado al segundo, el tiempo computado salta de 1 a 5 años en un día y la
+  acción queda prescrita de inmediato.
+- **La media prescripción (art. 103) cambia la pena de golpe:** para presidio menor
+  en su grado medio, presentarse un día antes de la mitad del plazo deja un piso
+  de 541 días; un día después, de 41.
+- Cada dos días fuera del país cuentan como uno (art. 100): ausente todo el tiempo,
+  el plazo se duplica.
