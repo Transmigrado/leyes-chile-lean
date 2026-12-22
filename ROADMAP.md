@@ -139,3 +139,9 @@ repositorio exige revisión por un penalista.
 - [x] Informe de hallazgos (https://claude.ai/artifact/FFzSqCVFqEQHodAohN6Zx7)
 - [x] Validadores de documentos: finiquito, sentencia penal y liquidación de remuneraciones
 - [x] Calculadoras verificadas (`web/`; CI comprueba que coinciden con los valores de Lean)
+
+## Fuera de este repositorio
+
+- **Simulación de sociedades** (ciudades con habitantes que comercian y firman
+  contratos sobre estructuras legales, sociales y económicas en Lean). Se
+  desarrollará en un repositorio aparte, que usará este como base legal.
