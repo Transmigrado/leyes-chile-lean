@@ -220,13 +220,21 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-12-18
 - **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 3 de 608 (0.5%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 3 `░░░░░░░░░░` |
 | Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **25**: LeyesChile/Penal/Penas.lean
+- **56**: LeyesChile/Penal/Penas.lean
+- **59**: LeyesChile/Penal/Penas.lean
+
+</details>
 
 ## Código Procesal Penal (Ley 19.696)
 

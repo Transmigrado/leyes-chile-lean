@@ -1,5 +1,10 @@
 norma codigo-penal (idNorma 1984, idLey None)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984 -> 1699101 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=1984 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=1984 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=1984 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=1984 -> 1699101 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
 raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '1984', 'esTratado': 'no tratado', 'fechaVersion': '2222-02-02', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
 hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
 tipos de parte: {'Libro': 3, 'Título': 18, 'Párrafo': 99, 'Artículo': 678, 'Parágrafo': 1}
