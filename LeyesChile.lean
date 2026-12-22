@@ -38,3 +38,4 @@ import LeyesChile.Estructura.Constitucion
 import LeyesChile.Cruces.KarinFuero
 import LeyesChile.Cruces.SeguroCesantia52
 import LeyesChile.Experimento.Casos
+import LeyesChile.Penal.Penas

@@ -633,3 +633,18 @@ como antinomia).
   indemnización en todo lo retirado: en el ejemplo, una base de $25.000.000 para
   una indemnización de $22.000.000. La jurisprudencia de la Corte entra en
   tensión con el texto de la misma ley.
+
+## Derecho penal: escalas y grados (`Penal/Penas.lean`)
+
+- **La tabla del art. 56 viene como imagen en la BCN.** Los valores de los grados se
+  tomaron de una transcripción del Código publicada por Naciones Unidas; esa
+  transcripción titula la última columna "grado mínimo" en vez de "máximo".
+- **Los grados de cada pena dividen su duración sin huecos ni traslapes**, y los
+  totales del art. 56 coinciden con las duraciones del art. 25.
+- **La escala n.º 1 del art. 59 es continua de 1 día a 20 años:** sus nueve grados
+  temporales (prisión, presidio menor y presidio mayor, cada uno en tres grados)
+  encadenan sin dejar un solo día fuera. Lo mismo la escala n.º 4 (suspensión e
+  inhabilitación temporal).
+- **Los grados de las penas menores no son iguales:** 480, 555 y 730 días, mientras
+  los de las penas mayores duran 5 años cada uno. Bajar un grado no equivale a
+  restar un tiempo fijo.
