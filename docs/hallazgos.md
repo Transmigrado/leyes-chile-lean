@@ -577,3 +577,15 @@ esas cinco. No verifica la verdad de los hechos ni conceptos aún no formalizado
 - **Art. 176:** entre indemnizaciones incompatibles el trabajador elige, y el
   empleador nunca paga más que la mayor. La incompatibilidad sólo alcanza a la
   parte de cargo del empleador: lo que pague un tercero se suma sin restricción.
+
+## Contrato individual (`Trabajo/Contrato.lean`)
+
+- **La práctica profesional nunca es contrato de trabajo, aun con
+  subordinación:** la exclusión del art. 8 prevalece sobre la presunción.
+- **Art. 9:** un contrato de menos de 5 días puede terminar antes de que venza
+  el plazo para escriturarlo; mientras dura, el empleador nunca está en mora.
+- **Arts. 12 y 27:** el empleador puede mover la hora de ingreso 60 minutos y la
+  madre o el padre de un niño de hasta 12 años otros 60 en sentido contrario; la
+  hora real puede quedar a 2 horas de la pactada.
+- **Validador de contratos:** Lean lista las estipulaciones mínimas del art. 10
+  que faltan en un contrato.

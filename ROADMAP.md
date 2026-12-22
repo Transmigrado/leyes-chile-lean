@@ -39,7 +39,7 @@ cobertura actualizada.
 - [x] Feriado anual y progresivo (arts. 67-68)
 - [x] Contrato a plazo fijo (art. 159 n°4)
 - [x] Indemnizaciones por término (arts. 161-163, 168, 172, 7° trans.)
-- [ ] Definiciones y contrato (arts. 1-12): empleador, trabajador, subordinación
+- [x] Definiciones y contrato (arts. 1-12): empleador, trabajador, subordinación
       como concepto abierto
 - [x] **Jornada (arts. 21-40 bis) + Ley 21.561 (40 horas).** Reducción escalonada
       45 → 44 → 42 → 40 horas: primer caso real de vigencia temporal
