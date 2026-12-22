@@ -5,22 +5,47 @@
   estructura.py conductas                       conductas ya usadas (para reutilizar nombres)
   estructura.py validar <archivo.json>...       valida el formato
   estructura.py generar                         genera Lean + informe
+
+La norma se elige con la variable de entorno NORMA (por omisión, codigo-trabajo):
+  NORMA=codigo-penal python3 scripts/estructura.py generar
 """
 
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from collections import Counter
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-NORMA = "codigo-trabajo"
+NORMA = os.environ.get("NORMA", "codigo-trabajo")
+CONFIG = {
+    "codigo-trabajo": {
+        "modulo": "CodigoTrabajo", "titulo": "Código del Trabajo", "informe": "estructura-informe.md",
+        "partes": {
+            "preliminar": ("Título: TITULO PRELIMINAR", "Preliminar"),
+            "libro-1": ("Libro: LIBRO I", "Libro1"),
+            "libro-2": ("Libro: LIBRO II", "Libro2"),
+            "libro-3": ("Libro: LIBRO III", "Libro3"),
+            "libro-4": ("Libro: LIBRO IV", "Libro4"),
+            "libro-5": ("Libro: LIBRO V", "Libro5"),
+            "transitorios": ("Artículos transitorios", "Transitorios"),
+        },
+    },
+    "codigo-penal": {
+        "modulo": "CodigoPenal", "titulo": "Código Penal", "informe": "estructura-penal-informe.md",
+        "partes": {
+            "libro-1": ("Libro: LIBRO PRIMERO", "Libro1"),
+        },
+    },
+}[NORMA]
+MODULO = CONFIG["modulo"]
 ARTICULOS = RAIZ / "fuentes" / NORMA / "articulos.json"
 DIR_EST = RAIZ / "fuentes" / NORMA / "estructura"
-DIR_LEAN = RAIZ / "LeyesChile" / "Estructura" / "CodigoTrabajo"
-INFORME = RAIZ / "docs" / "estructura-informe.md"
+DIR_LEAN = RAIZ / "LeyesChile" / "Estructura" / MODULO
+INFORME = RAIZ / "docs" / CONFIG["informe"]
 VOCAB = RAIZ / "fuentes" / NORMA / "vocabulario.json"
 
 
@@ -29,24 +54,19 @@ def vocabulario() -> dict:
         return json.loads(VOCAB.read_text(encoding="utf-8"))
     return {"conductas": {}, "condiciones": {}, "excluyentes": []}
 
-PARTES = {
-    "preliminar": ("Título: TITULO PRELIMINAR", "Preliminar"),
-    "libro-1": ("Libro: LIBRO I", "Libro1"),
-    "libro-2": ("Libro: LIBRO II", "Libro2"),
-    "libro-3": ("Libro: LIBRO III", "Libro3"),
-    "libro-4": ("Libro: LIBRO IV", "Libro4"),
-    "libro-5": ("Libro: LIBRO V", "Libro5"),
-    "transitorios": ("Artículos transitorios", "Transitorios"),
-}
+PARTES = CONFIG["partes"]
 CLASES = {"computable", "deontico", "procedimental", "definicion", "organico", "remision", "programatico"}
 MODALIDADES = ["obligacion", "prohibicion", "permiso", "derecho", "definicion", "competencia",
                "sancion", "nulidad", "presuncion", "plazo", "otra"]
 SUJETOS = {"empleador", "trabajador", "trabajadora", "partes", "sindicato", "organizacion_sindical",
            "comision_negociadora", "empresa_principal", "contratista", "subcontratista",
            "empresa_servicios_transitorios", "usuaria", "direccion_del_trabajo",
-           "inspeccion_del_trabajo", "juez", "tribunal", "ministerio", "estado"}
+           "inspeccion_del_trabajo", "juez", "tribunal", "ministerio", "estado",
+           # derecho penal
+           "imputado", "condenado", "autor", "complice", "encubridor", "victima",
+           "ministerio_publico", "gendarmeria", "presidente_de_la_republica"}
 UNIDADES = {"dias_habiles", "dias_corridos", "dias", "meses", "anios", "horas", "porcentaje",
-            "uf", "utm", "ingresos_minimos", "remuneraciones"}
+            "uf", "utm", "ingresos_minimos", "remuneraciones", "grados"}
 RE_SNAKE = re.compile(r"^[a-z0-9ñ_]+$")
 RE_ID_ART = re.compile(r"^t?[0-9][0-9a-zñ-]*$")
 RE_EXTERNA = re.compile(r"^[a-z0-9ñ-]+:[0-9a-zñ-]+$|^(ley|dl|dfl|decreto)-[0-9a-z-]+$")
@@ -303,7 +323,7 @@ def generar_parte(clave: str, arts: list[dict]) -> str:
         f"-- fuentes/{NORMA}/estructura/{clave}.json. No editar a mano.",
         "import LeyesChile.Nucleo.Deontico",
         "",
-        f"namespace LeyesChile.Estructura.CodigoTrabajo.{mod}",
+        f"namespace LeyesChile.Estructura.{MODULO}.{mod}",
         "",
         "open LeyesChile.Estructura",
         "",
@@ -334,18 +354,18 @@ def generar_parte(clave: str, arts: list[dict]) -> str:
     out.append("")
     out.append("def articulos : List String := " + lean_lista([a["articulo"] for a in arts]))
     out.append("")
-    out.append(f"end LeyesChile.Estructura.CodigoTrabajo.{mod}")
+    out.append(f"end LeyesChile.Estructura.{MODULO}.{mod}")
     return "\n".join(out) + "\n"
 
 
 def generar_agregado(claves, ids_vig_orden, conf, rotas) -> str:
     out = [
         "-- Archivo generado por scripts/estructura.py. No editar a mano.",
-        *[f"import LeyesChile.Estructura.CodigoTrabajo.{PARTES[c][1]}" for c in claves],
+        *[f"import LeyesChile.Estructura.{MODULO}.{PARTES[c][1]}" for c in claves],
         "import LeyesChile.Nucleo.Deontico",
         "",
         "/-!",
-        "# Código del Trabajo: lectura estructural (nivel 1)",
+        f"# {CONFIG['titulo']}: lectura estructural (nivel 1)",
         "",
         "Los teoremas de este archivo verifican, de forma independiente del script de",
         "Python que los propone, la lista exacta de conflictos deónticos candidatos y",
@@ -353,7 +373,7 @@ def generar_agregado(claves, ids_vig_orden, conf, rotas) -> str:
         "`native_decide` (evaluación compilada) por el tamaño de los datos.",
         "-/",
         "",
-        "namespace LeyesChile.Estructura.CodigoTrabajo",
+        f"namespace LeyesChile.Estructura.{MODULO}",
         "",
         "open LeyesChile.Estructura",
         "",
@@ -372,7 +392,7 @@ def generar_agregado(claves, ids_vig_orden, conf, rotas) -> str:
     out.append("  native_decide")
     out.append("")
     excl = vocabulario().get("excluyentes", [])
-    out.append("/-- Pares de condiciones mutuamente excluyentes (fuentes/codigo-trabajo/vocabulario.json). -/")
+    out.append(f"/-- Pares de condiciones mutuamente excluyentes (fuentes/{NORMA}/vocabulario.json). -/")
     out.append("def excluyentes : List (String × String) := ["
                + ", ".join(f"({lean_str(p)}, {lean_str(q)})" for p, q in excl) + "]")
     out.append("")
@@ -389,7 +409,7 @@ def generar_agregado(claves, ids_vig_orden, conf, rotas) -> str:
     out.append("")
     out.append(f"theorem total_normas : normas.length = {0} := by native_decide".format(0))
     out.append("")
-    out.append("end LeyesChile.Estructura.CodigoTrabajo")
+    out.append(f"end LeyesChile.Estructura.{MODULO}")
     return "\n".join(out) + "\n"
 
 
@@ -416,7 +436,7 @@ def cmd_generar(_: list[str]) -> int:
     conf, rotas = analizar(ns, ids_vig)
     agregado = generar_agregado(claves, ids_vig_list, conf, rotas)
     agregado = agregado.replace("normas.length = 0", f"normas.length = {len(ns)}")
-    (DIR_LEAN.parent / "CodigoTrabajo.lean").write_text(agregado, encoding="utf-8")
+    (DIR_LEAN.parent / f"{MODULO}.lean").write_text(agregado, encoding="utf-8")
     escribir_informe(est, ns, conf, rotas)
     print(f"{len(ns)} normas, {len(conf)} conflictos candidatos, {len(rotas)} remisiones rotas")
     return 0
@@ -427,9 +447,9 @@ def escribir_informe(est, ns, conf, rotas):
     clases = Counter(a["clase"] for a in arts)
     mods = Counter(n["modalidad"] for n in ns)
     suj = Counter(n["sujeto"] for n in ns)
-    L = ["# Informe de la lectura estructural del Código del Trabajo", "",
-         "Generado por `scripts/estructura.py generar`. Verificado en Lean por",
-         "`LeyesChile/Estructura/CodigoTrabajo.lean`.", "",
+    L = [f"# Informe de la lectura estructural del {CONFIG['titulo']}", "",
+         f"Generado por `NORMA={NORMA} scripts/estructura.py generar`. Verificado en Lean por",
+         f"`LeyesChile/Estructura/{MODULO}.lean`.", "",
          f"- Artículos leídos: **{len(arts)}**",
          f"- Normas extraídas: **{len(ns)}**",
          f"- Conflictos deónticos candidatos: **{len(conf)}** "

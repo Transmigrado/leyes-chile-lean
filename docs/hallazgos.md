@@ -758,3 +758,20 @@ Requisitos objetivos de la Ley 18.216 (duración de la pena y condenas anteriore
   primera revisión obligatoria del art. 152.
 - **El art. 152 es una revisión, no un tope:** nada en el Código impide que la
   prisión preventiva supere la pena esperable; sólo el abono la compensa después.
+
+## Derecho penal: lectura estructural del Libro I y conversiones
+
+- **Lectura estructural del Libro I del Código Penal** (`fuentes/codigo-penal/estructura/libro-1.json`,
+  informe en `docs/estructura-penal-informe.md`): 118 artículos, 152 normas, sin
+  conflictos deónticos candidatos ni remisiones rotas. `scripts/estructura.py`
+  ahora acepta `NORMA=codigo-penal`.
+- **Dato de la BCN:** el art. 32 bis aparece con el identificador `32`, igual que el
+  art. 32. Por eso el Libro I figura con 119 artículos y la lectura cubre 118 ids.
+- **Una caución cuesta 5/3 más días de reclusión que una multa del mismo monto**
+  (art. 46: un día por quinto de UTM; art. 49: un día por tercio).
+- **El tope de seis meses del art. 49 nunca opera para las multas del propio
+  Código** (con 30 UTM se llega a 90 días); para la caución sí.
+- **Con multas de leyes especiales, la opción voluntaria es más gravosa:** desde 61
+  UTM, los servicios en beneficio de la comunidad (sin tope) exceden en jornadas a
+  la reclusión (con tope de 180 días). 100 UTM: 180 días de reclusión o 300 jornadas
+  de servicios.

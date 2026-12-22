@@ -219,19 +219,21 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código Penal (1874)
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-12-18
-- **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 19 de 608 (3.1%) `█░░░░░░░░░░░░░░░░░░░`
+- **Nivel 1, lectura estructural:** 118 de 608 (19.4%) `████░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 22 de 608 (3.6%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 19 `██░░░░░░░░` |
+| Libro: LIBRO PRIMERO | 118 | 118 `██████████` | 22 `██░░░░░░░░` |
 | Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
 - **7**: LeyesChile/Penal/Participacion.lean
-- **25**: LeyesChile/Penal/Penas.lean
+- **25**: LeyesChile/Penal/Conversiones.lean, LeyesChile/Penal/Penas.lean
+- **46**: LeyesChile/Penal/Conversiones.lean
+- **49**: LeyesChile/Penal/Conversiones.lean
 - **51**: LeyesChile/Penal/Participacion.lean
 - **52**: LeyesChile/Penal/Participacion.lean
 - **53**: LeyesChile/Penal/Participacion.lean
@@ -248,6 +250,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **96**: LeyesChile/Penal/Prescripcion.lean
 - **100**: LeyesChile/Penal/Prescripcion.lean
 - **103**: LeyesChile/Penal/Prescripcion.lean
+- **49-ter**: LeyesChile/Penal/Conversiones.lean
 - **68-bis**: LeyesChile/Penal/Determinacion.lean
 
 </details>

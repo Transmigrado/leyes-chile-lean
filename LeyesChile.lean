@@ -21,6 +21,7 @@ import LeyesChile.Trabajo.Compatibilidad
 import LeyesChile.Trabajo.Contrato
 import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
+import LeyesChile.Estructura.CodigoPenal
 import LeyesChile.Transitorias.Ley21561
 import LeyesChile.Cruces.SeguroCesantia
 import LeyesChile.Cruces.Constitucion
@@ -47,3 +48,4 @@ import LeyesChile.Penal.Sustitutivas
 import LeyesChile.Penal.Adolescentes
 import LeyesChile.Penal.PlazosProcesales
 import LeyesChile.Penal.Cautelares
+import LeyesChile.Penal.Conversiones

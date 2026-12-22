@@ -1,6 +1,6 @@
 # Informe de la lectura estructural del Código del Trabajo
 
-Generado por `scripts/estructura.py generar`. Verificado en Lean por
+Generado por `NORMA=codigo-trabajo scripts/estructura.py generar`. Verificado en Lean por
 `LeyesChile/Estructura/CodigoTrabajo.lean`.
 
 - Artículos leídos: **717**
@@ -89,11 +89,11 @@ rigen a la vez. Agrupados por conducta; la mayoría responde a un patrón
 conocido (un permiso general limitado por prohibiciones protectoras), y unos
 pocos son preguntas abiertas (ver docs/hallazgos.md).
 
-- **empleador · `despedir_trabajador`** — 102 pares. Permiten u obligan: 9, 161, 160, 140, 211-e. Prohíben: 174, 215, 161, 201, 289, 161-bis.
-- **empleador · `exceder_jornada_maxima`** — 60 pares. Permiten u obligan: 29, 24, 137. Prohíben: 28, 88, 14, 26, 31, 25, 24, 149, 137, 145-c, 25-ter, 25-bis, 22-bis, 152-bis, 40-bis-a, 152-ter-d.
+- **empleador · `despedir_trabajador`** — 102 pares. Permiten u obligan: 9, 160, 161, 140, 211-e. Prohíben: 174, 201, 161, 289, 215, 161-bis.
+- **empleador · `exceder_jornada_maxima`** — 60 pares. Permiten u obligan: 29, 24, 137. Prohíben: 88, 28, 26, 25, 31, 24, 14, 149, 137, 145-c, 25-bis, 22-bis, 25-ter, 152-bis, 40-bis-a, 152-ter-d.
 - **empleador · `deducir_de_remuneracion`** — 20 pares. Permiten u obligan: t4, 58, 199-bis. Prohíben: 58.
 - **usuaria · `contratar_servicios_transitorios`** — 18 pares. Permiten u obligan: 183-ñ. Prohíben: 183-p.
-- **partes · `pactar_horas_extraordinarias`** — 10 pares. Permiten u obligan: 31, 32, 106, 149, 40-bis-a. Prohíben: 24, 152-ter-j.
+- **partes · `pactar_horas_extraordinarias`** — 10 pares. Permiten u obligan: 31, 32, 149, 106, 40-bis-a. Prohíben: 24, 152-ter-j.
 - **empleador · `contratar_menor_de_edad`** — 5 pares. Permiten u obligan: 14, 13. Prohíben: 15, 13, 18-quinquies.
 - **partes · `modificar_descanso_previo_al_zarpe`** — 2 pares. Permiten u obligan: 23. Prohíben: 23.
 - **partes · `pactar_interrupcion_jornada`** — 2 pares. Permiten u obligan: 34-bis. Prohíben: 34-bis.

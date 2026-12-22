@@ -1,0 +1,2416 @@
+[
+ {
+  "articulo": "1",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:delito",
+    "conducta": "accion_u_omision_voluntaria_penada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Delito es toda acción u omisión voluntaria penada por la ley."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "presuncion",
+    "sujeto": "imputado",
+    "conducta": "obrar_voluntariamente",
+    "condiciones": [],
+    "excepciones": [
+     "consta_lo_contrario"
+    ],
+    "remite_a": [],
+    "resumen": "Las acciones u omisiones penadas se presumen voluntarias."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "responder_por_delito",
+    "condiciones": [
+     "error_en_la_persona"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Responde del delito aunque el mal recaiga sobre persona distinta; no se consideran agravantes desconocidas."
+   }
+  ]
+ },
+ {
+  "articulo": "2",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:cuasidelito",
+    "conducta": "obrar_con_culpa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cuasidelito: hecho que con dolo sería delito, cometido sólo con culpa."
+   }
+  ]
+ },
+ {
+  "articulo": "3",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:delito",
+    "conducta": "clasificar_por_gravedad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "21"
+    ],
+    "resumen": "Crímenes, simples delitos y faltas según la pena de la escala del art. 21."
+   }
+  ]
+ },
+ {
+  "articulo": "4",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:cuasidelito",
+    "conducta": "clasificar_por_gravedad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "3"
+    ],
+    "resumen": "La división se aplica a los cuasidelitos, penados en casos especiales."
+   }
+  ]
+ },
+ {
+  "articulo": "5",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:habitantes",
+    "conducta": "sujetarse_a_ley_penal_chilena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ley penal obligatoria para todos los habitantes, incluso extranjeros y en mar territorial."
+   }
+  ]
+ },
+ {
+  "articulo": "6",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "castigar_delito_cometido_en_el_extranjero",
+    "condiciones": [],
+    "excepciones": [
+     "caso_determinado_por_la_ley"
+    ],
+    "remite_a": [],
+    "resumen": "Delitos fuera del territorio sólo se castigan en Chile en casos legales."
+   }
+  ]
+ },
+ {
+  "articulo": "7",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "castigar_frustracion_y_tentativa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Son punibles el consumado, el frustrado y la tentativa."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "otro:delito",
+    "conducta": "frustracion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Frustrado: el delincuente pone todo lo necesario y no se consuma por causas ajenas."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "definicion",
+    "sujeto": "otro:delito",
+    "conducta": "tentativa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tentativa: principio de ejecución por hechos directos, faltando uno o más."
+   }
+  ]
+ },
+ {
+  "articulo": "8",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "castigar_conspiracion_o_proposicion",
+    "condiciones": [],
+    "excepciones": [
+     "penada_especialmente"
+    ],
+    "remite_a": [],
+    "resumen": "Conspiración y proposición sólo punibles cuando la ley las pena especialmente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "definicion",
+    "sujeto": "otro:conspiracion",
+    "conducta": "concierto_para_delinquir",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dos o más personas se conciertan para ejecutar el delito."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "definicion",
+    "sujeto": "otro:proposicion",
+    "conducta": "proponer_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quien resolvió cometer el delito propone su ejecución a otros."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "eximirse_por_desistimiento",
+    "condiciones": [
+     "desiste_antes_de_ejecutar",
+     "denuncia_el_plan"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Exime el desistimiento antes de ejecutar y de iniciarse procedimiento, denunciando el plan."
+   }
+  ]
+ },
+ {
+  "articulo": "9",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "castigar_falta_no_consumada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las faltas sólo se castigan consumadas."
+   }
+  ]
+ },
+ {
+  "articulo": "10",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "privado_totalmente_de_razon"
+    ],
+    "excepciones": [
+     "intervalo_lucido"
+    ],
+    "remite_a": [],
+    "resumen": "Exime la locura o privación total de razón."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "menor_de_dieciocho"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20084"
+    ],
+    "resumen": "Exime ser menor de 18; de 14 a 18 rige la ley de responsabilidad penal adolescente."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "agresion_ilegitima",
+     "necesidad_racional_del_medio",
+     "falta_de_provocacion"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Legítima defensa propia: agresión ilegítima, necesidad racional, falta de provocación."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "agresion_ilegitima",
+     "necesidad_racional_del_medio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Legítima defensa de parientes."
+   },
+   {
+    "inciso": 6,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "agresion_ilegitima",
+     "necesidad_racional_del_medio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Legítima defensa de extraños sin motivo ilegítimo."
+   },
+   {
+    "inciso": 7,
+    "modalidad": "presuncion",
+    "sujeto": "imputado",
+    "conducta": "legitima_defensa_presunta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "440",
+     "141",
+     "142",
+     "361",
+     "362",
+     "390",
+     "391",
+     "433",
+     "436"
+    ],
+    "resumen": "Se presume legítima defensa ante escalamiento de morada o ciertos delitos graves."
+   },
+   {
+    "inciso": 8,
+    "modalidad": "presuncion",
+    "sujeto": "otro:fuerzas_de_orden",
+    "conducta": "legitima_defensa_presunta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se presume para policías, Gendarmería y FF.AA. en funciones de orden público."
+   },
+   {
+    "inciso": 9,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "mal_inminente",
+     "mal_evitado_mayor",
+     "sin_otro_medio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estado de necesidad justificante con daño a la propiedad ajena."
+   },
+   {
+    "inciso": 10,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Caso fortuito en acto lícito con debida diligencia."
+   },
+   {
+    "inciso": 11,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fuerza irresistible o miedo insuperable."
+   },
+   {
+    "inciso": 12,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cumplimiento de un deber o ejercicio legítimo de un derecho."
+   },
+   {
+    "inciso": 13,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [
+     "mal_inminente",
+     "sin_otro_medio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Estado de necesidad exculpante: mal grave, sin otro medio, mal no sustancialmente superior."
+   },
+   {
+    "inciso": 14,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Omisión por causa legítima o insuperable."
+   },
+   {
+    "inciso": 15,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "exencion_responsabilidad_penal",
+    "condiciones": [],
+    "excepciones": [
+     "penado_expresamente"
+    ],
+    "remite_a": [],
+    "resumen": "Exime el cuasidelito, salvo los penados expresamente."
+   }
+  ]
+ },
+ {
+  "articulo": "11",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "atenuar_pena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "10"
+    ],
+    "resumen": "Atenuantes: eximentes incompletas, provocación, vindicación, arrebato, conducta irreprochable, reparación, autodenuncia, colaboración, celo de justicia."
+   }
+  ]
+ },
+ {
+  "articulo": "12",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "agravar_pena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "132"
+    ],
+    "resumen": "Veintiséis agravantes, entre ellas alevosía, precio, reincidencia (14, 15, 16) y motivos discriminatorios."
+   }
+  ]
+ },
+ {
+  "articulo": "13",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "atenuar_o_agravar_por_parentesco",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El parentesco con el ofendido atenúa o agrava según la naturaleza del delito."
+   }
+  ]
+ },
+ {
+  "articulo": "14",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:responsables",
+    "conducta": "autores_complices_encubridores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Responden criminalmente autores, cómplices y encubridores."
+   }
+  ]
+ },
+ {
+  "articulo": "15",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "autor",
+    "conducta": "autoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Autores: ejecutores directos, inductores y concertados que facilitan medios o presencian."
+   }
+  ]
+ },
+ {
+  "articulo": "16",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "complice",
+    "conducta": "complicidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "15"
+    ],
+    "resumen": "Cómplices: cooperan con actos anteriores o simultáneos sin ser autores."
+   }
+  ]
+ },
+ {
+  "articulo": "17",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "encubridor",
+    "conducta": "encubrimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Encubridores: intervienen después, aprovechando, ocultando, albergando o protegiendo habitualmente."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "encubridor",
+    "conducta": "eximirse_por_parentesco",
+    "condiciones": [
+     "encubre_a_pariente"
+    ],
+    "excepciones": [
+     "aprovechamiento_de_efectos"
+    ],
+    "remite_a": [],
+    "resumen": "Exento el encubridor de cónyuge o parientes, salvo aprovechamiento."
+   }
+  ]
+ },
+ {
+  "articulo": "18",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_pena_no_previa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ningún delito se castiga con pena no establecida por ley anterior."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_ley_mas_favorable",
+    "condiciones": [
+     "ley_posterior_mas_favorable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si antes de sentencia de término se promulga ley más favorable, se aplica."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "modificar_sentencia_por_ley_favorable",
+    "condiciones": [
+     "ley_posterior_mas_favorable",
+     "sentencia_ejecutoriada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tras sentencia ejecutoriada, el tribunal la modifica de oficio."
+   }
+  ]
+ },
+ {
+  "articulo": "19",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "victima",
+    "conducta": "perdonar_extingue_accion",
+    "condiciones": [],
+    "excepciones": [
+     "delito_de_previa_instancia"
+    ],
+    "remite_a": [],
+    "resumen": "El perdón del ofendido no extingue la acción penal, salvo delitos de previa instancia."
+   }
+  ]
+ },
+ {
+  "articulo": "20",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:medidas",
+    "conducta": "no_son_penas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No son penas las cautelares, la suspensión administrativa, las correcciones disciplinarias ni el comiso de ganancias."
+   }
+  ]
+ },
+ {
+  "articulo": "21",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "escala_general",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Escala general de penas de crímenes, simples delitos, faltas, comunes y accesorias."
+   }
+  ]
+ },
+ {
+  "articulo": "22",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "penas_accesorias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Suspensión e inhabilitación son accesorias cuando la ley ordena que otras penas las lleven."
+   }
+  ]
+ },
+ {
+  "articulo": "23",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "imponer_caucion_o_vigilancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Caución y vigilancia de la autoridad como accesorias o preventivas en casos especiales."
+   }
+  ]
+ },
+ {
+  "articulo": "24",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "condenado",
+    "conducta": "pagar_costas_y_perjuicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La condena lleva la obligación de pagar costas, daños y perjuicios."
+   }
+  ]
+ },
+ {
+  "articulo": "24-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "decretar_comiso_de_ganancias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Toda condena lleva el comiso de las ganancias del delito, transferidas al Fisco."
+   },
+   {
+    "inciso": 4,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "prescribir_comiso_de_ganancias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "94"
+    ],
+    "resumen": "La acción de comiso de ganancias prescribe como la acción penal."
+   }
+  ]
+ },
+ {
+  "articulo": "24-ter",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "decretar_comiso_de_ganancias",
+    "condiciones": [
+     "tercero_adquirente_de_ganancia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comiso de ganancias a terceros herederos, beneficiados, de mala fe o personas jurídicas."
+   }
+  ]
+ },
+ {
+  "articulo": "25",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "duracion_penas_temporales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Temporales mayores de 5 años y 1 día a 20 años; menores de 61 días a 5 años."
+   },
+   {
+    "inciso": 5,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "duracion_prision",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La prisión dura de uno a sesenta días.",
+    "cantidad": "60 dias"
+   },
+   {
+    "inciso": 6,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "tope_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Multa: hasta 30 UTM en crímenes, 20 en simples delitos y 4 en faltas.",
+    "cantidad": "30 utm"
+   },
+   {
+    "inciso": 9,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "tope_caucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Caución: el doble de los topes de la multa; dura hasta 5 años.",
+    "cantidad": "5 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "26",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "contar_pena_desde_aprehension",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las penas temporales se cuentan desde la aprehensión."
+   }
+  ]
+ },
+ {
+  "articulo": "27",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_pena_accesoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas perpetuas llevan inhabilitación absoluta perpetua y vigilancia de la autoridad."
+   }
+  ]
+ },
+ {
+  "articulo": "28",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_pena_accesoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas mayores llevan inhabilitación absoluta perpetua para cargos y derechos políticos."
+   }
+  ]
+ },
+ {
+  "articulo": "29",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_pena_accesoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas menores en grado máximo llevan inhabilitación perpetua para derechos políticos."
+   }
+  ]
+ },
+ {
+  "articulo": "30",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_pena_accesoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas menores en grados medio y mínimo, destierro y prisión llevan suspensión de cargo."
+   }
+  ]
+ },
+ {
+  "articulo": "31",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "decretar_comiso_de_instrumentos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comiso de los instrumentos especialmente aptos para delinquir."
+   }
+  ]
+ },
+ {
+  "articulo": "31-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "decretar_comiso_de_instrumentos",
+    "condiciones": [
+     "sentencia_condenatoria"
+    ],
+    "excepciones": [
+     "tercero_de_buena_fe"
+    ],
+    "remite_a": [],
+    "resumen": "Comiso de otros instrumentos sólo con condena, nunca contra terceros de buena fe."
+   }
+  ]
+ },
+ {
+  "articulo": "31-ter",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "decretar_comiso_de_efectos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comiso de los efectos del delito, aun si hay absolución, probado su origen ilícito."
+   }
+  ]
+ },
+ {
+  "articulo": "32",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "presidio_con_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El presidio sujeta a trabajo; reclusión y prisión no."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "plazo",
+    "sujeto": "condenado",
+    "conducta": "acceder_a_libertad_condicional",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Presidio perpetuo calificado: libertad condicional sólo tras 40 años efectivos.",
+    "cantidad": "40 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "33",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "pena_restrictiva_de_libertad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Confinamiento: expulsión con residencia forzosa."
+   }
+  ]
+ },
+ {
+  "articulo": "34",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "pena_restrictiva_de_libertad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extrañamiento: expulsión al lugar que elija el condenado."
+   }
+  ]
+ },
+ {
+  "articulo": "35",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "pena_restrictiva_de_libertad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Relegación: traslado a un punto del territorio sin poder salir de él."
+   }
+  ]
+ },
+ {
+  "articulo": "36",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "pena_restrictiva_de_libertad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Destierro: expulsión de algún punto de la República."
+   }
+  ]
+ },
+ {
+  "articulo": "37",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "pena_aflictiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Aflictivas: todas las de crímenes y las menores en grado máximo."
+   }
+  ]
+ },
+ {
+  "articulo": "38",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "efectos_inhabilitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inhabilitación absoluta: priva de cargos, honores y derechos políticos."
+   }
+  ]
+ },
+ {
+  "articulo": "39",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "efectos_inhabilitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inhabilitación especial: priva del cargo o profesión sobre que recae."
+   }
+  ]
+ },
+ {
+  "articulo": "39-bis",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "efectos_inhabilitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inhabilitación para ámbitos educacionales o con menores de edad (art. 372)."
+   }
+  ]
+ },
+ {
+  "articulo": "39-ter",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "efectos_inhabilitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inhabilitación para ámbitos educacionales, de salud o con personas vulnerables (art. 403 quáter)."
+   }
+  ]
+ },
+ {
+  "articulo": "39-quater",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "efectos_inhabilitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inhabilitación para empresas que contratan con el Estado (art. 251 quáter)."
+   }
+  ]
+ },
+ {
+  "articulo": "40",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "efectos_suspension",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La suspensión inhabilita durante la condena."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "imputado",
+    "conducta": "perder_mitad_del_sueldo",
+    "condiciones": [
+     "suspension_durante_el_juicio"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La suspensión durante el juicio priva de la mitad del sueldo, que se devuelve si hay absolución."
+   }
+  ]
+ },
+ {
+  "articulo": "41",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:eclesiastico",
+    "conducta": "efectos_inhabilitacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inhabilitación de eclesiásticos no alcanza cargos de la Iglesia; sin renta fiscal salvo congrua."
+   }
+  ]
+ },
+ {
+  "articulo": "42",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:derechos_politicos",
+    "conducta": "derechos_politicos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "constitucion:17"
+    ],
+    "resumen": "Derechos políticos: ser elector, ser elegido y ser jurado; rehabilitación según la Constitución."
+   }
+  ]
+ },
+ {
+  "articulo": "43",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:indulto",
+    "conducta": "extender_indulto_a_accesoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El indulto de la principal no comprende la inhabilitación accesoria, salvo mención expresa."
+   }
+  ]
+ },
+ {
+  "articulo": "44",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:indulto",
+    "conducta": "reponer_profesion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El indulto de la inhabilitación repone en la profesión, no en cargos ni honores."
+   }
+  ]
+ },
+ {
+  "articulo": "45",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "imponer_condiciones_de_vigilancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La vigilancia de la autoridad permite prohibir lugares e imponer obligaciones al penado."
+   }
+  ]
+ },
+ {
+  "articulo": "46",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "condenado",
+    "conducta": "presentar_fiador",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La caución obliga a presentar fiador abonado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "otra",
+    "sujeto": "condenado",
+    "conducta": "cumplir_reclusion_sustitutiva",
+    "condiciones": [
+     "no_presenta_fiador"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin fiador, reclusión de un día por cada quinto de UTM, hasta seis meses.",
+    "cantidad": "6 meses"
+   }
+  ]
+ },
+ {
+  "articulo": "47",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:costas",
+    "conducta": "costas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las costas comprenden procesales, personales y gastos del juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "48",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "condenado",
+    "conducta": "pagar_responsabilidades_pecuniarias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Orden de pago si los bienes no alcanzan: comiso, multas, costas, reparación y otros."
+   }
+  ]
+ },
+ {
+  "articulo": "49",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "sustituir_multa_por_servicios",
+    "condiciones": [
+     "sin_bienes_para_multa",
+     "acuerdo_del_condenado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin bienes para la multa, servicios en beneficio de la comunidad con acuerdo del condenado."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "sustituir_multa_por_reclusion",
+    "condiciones": [
+     "sin_bienes_para_multa"
+    ],
+    "excepciones": [
+     "imposibilidad_de_cumplir",
+     "cumple_reclusion_menor_maxima_o_mas"
+    ],
+    "remite_a": [],
+    "resumen": "Sin acuerdo, reclusión de un día por cada tercio de UTM, hasta seis meses.",
+    "cantidad": "6 meses"
+   },
+   {
+    "inciso": 3,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "sustituir_multa_por_reclusion",
+    "condiciones": [
+     "imposibilidad_de_cumplir"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No procede si consta la imposibilidad de cumplir, ni al condenado a reclusión menor máximo o más."
+   }
+  ]
+ },
+ {
+  "articulo": "49-bis",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "servicios_en_beneficio_de_la_comunidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Actividades no remuneradas coordinadas por Gendarmería."
+   }
+  ]
+ },
+ {
+  "articulo": "49-ter",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "conversion_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ocho horas por cada tercio de UTM, máximo ocho horas diarias; termina pagando la multa.",
+    "cantidad": "8 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "49-quater",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "gendarmeria",
+    "conducta": "informar_plan_de_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Gendarmería informa tipo, lugar y calendario del servicio dentro de 30 días.",
+    "cantidad": "30 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "49-quinquies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "citar_audiencia_por_incumplimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante incumplimiento, audiencia para mantener o revocar la pena."
+   }
+  ]
+ },
+ {
+  "articulo": "49-sexies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "revocar_servicios",
+    "condiciones": [
+     "incumplimiento_de_servicios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Revocación por no presentarse, ausencias o incumplimiento grave."
+   }
+  ]
+ },
+ {
+  "articulo": "50",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_pena_del_delito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al autor se impone la pena del delito, entendida para el consumado."
+   }
+  ]
+ },
+ {
+  "articulo": "51",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Frustrado y cómplice de consumado: un grado menos.",
+    "cantidad": "1 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "52",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tentativa, cómplice de frustrado, encubridor de consumado: dos grados menos.",
+    "cantidad": "2 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "53",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cómplice de tentativa y encubridor de frustrado: tres grados menos.",
+    "cantidad": "3 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "54",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Encubridor de tentativa: cuatro grados menos.",
+    "cantidad": "4 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "55",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "51",
+     "52",
+     "53",
+     "54"
+    ],
+    "resumen": "Los arts. 51 a 54 no rigen cuando la ley pena especialmente el caso."
+   }
+  ]
+ },
+ {
+  "articulo": "56",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "grados_de_pena_divisible",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas divisibles de tres grados según la tabla demostrativa."
+   }
+  ]
+ },
+ {
+  "articulo": "57",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "grado_es_pena_distinta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada grado de una pena divisible es pena distinta."
+   }
+  ]
+ },
+ {
+  "articulo": "58",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "pena_compuesta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En penas compuestas cada una es un grado; la más leve el mínimo."
+   }
+  ]
+ },
+ {
+  "articulo": "59",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "escalas_graduales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "51",
+     "52",
+     "53",
+     "54"
+    ],
+    "resumen": "Cinco escalas graduales para aplicar los arts. 51 a 54."
+   }
+  ]
+ },
+ {
+  "articulo": "60",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "multa_como_ultimo_grado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "25",
+     "70"
+    ],
+    "resumen": "La multa es la pena inferior a la última de cada escala."
+   }
+  ]
+ },
+ {
+  "articulo": "61",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_desde_el_minimo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "59"
+    ],
+    "resumen": "Se baja desde el grado único o desde el mínimo del marco."
+   }
+  ]
+ },
+ {
+  "articulo": "62",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "considerar_circunstancias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Atenuantes y agravantes modifican la pena según los artículos siguientes."
+   }
+  ]
+ },
+ {
+  "articulo": "63",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "agravar_pena",
+    "condiciones": [
+     "agravante_inherente_o_tipica"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No agravan las circunstancias que son delito, que la ley ya consideró o que son inherentes."
+   }
+  ]
+ },
+ {
+  "articulo": "64",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "comunicar_circunstancias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las personales afectan sólo a quien concurren; las materiales, a quienes las conocían."
+   }
+  ]
+ },
+ {
+  "articulo": "65",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_pena_indivisible",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pena indivisible única: sin considerar agravantes; con dos atenuantes y ninguna agravante, puede bajar uno o dos grados.",
+    "cantidad": "2 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "66",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "determinar_grado_de_pena_compuesta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dos indivisibles: grado según atenuantes y agravantes."
+   }
+  ]
+ },
+ {
+  "articulo": "67",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "determinar_dentro_del_grado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un grado divisible: mínimum o máximum según atenuante o agravante; dos atenuantes, un grado menos."
+   }
+  ]
+ },
+ {
+  "articulo": "68",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "determinar_grado_de_marco",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Marco de varios grados: excluir el máximo o el mínimo; varias atenuantes, bajar hasta tres grados.",
+    "cantidad": "3 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "68-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [
+     "atenuante_muy_calificada"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Una atenuante muy calificada permite bajar un grado del mínimo.",
+    "cantidad": "1 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "68-ter",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "excluir_grado_minimo",
+    "condiciones": [
+     "agravante_reincidencia"
+    ],
+    "excepciones": [
+     "atenuante_11_1_o_11_9"
+    ],
+    "remite_a": [
+     "12"
+    ],
+    "resumen": "Agravantes 14, 15 o 16 del art. 12 excluyen el grado mínimo o el mínimum."
+   },
+   {
+    "inciso": 3,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aumentar_un_grado",
+    "condiciones": [
+     "agravante_reincidencia",
+     "segunda_condena"
+    ],
+    "excepciones": [
+     "atenuante_11_1_o_11_9"
+    ],
+    "remite_a": [],
+    "resumen": "Desde la segunda condena con esas agravantes, la pena sube un grado.",
+    "cantidad": "1 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "69",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "determinar_cuantia_dentro_del_grado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dentro del grado, según número y entidad de circunstancias y extensión del mal."
+   }
+  ]
+ },
+ {
+  "articulo": "70",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "determinar_cuantia_multa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La multa considera principalmente el caudal del culpable; puede rebajarse en casos calificados."
+   }
+  ]
+ },
+ {
+  "articulo": "71",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "penar_como_cuasidelito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "10",
+     "490"
+    ],
+    "resumen": "Caso fortuito incompleto se pena según el art. 490."
+   }
+  ]
+ },
+ {
+  "articulo": "72",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "excluir_grado_minimo",
+    "condiciones": [
+     "interviene_adolescente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con intervención de mayores de 14 y menores de 18, se excluye el mínimo para los adultos."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aumentar_un_grado",
+    "condiciones": [
+     "interviene_menor_de_catorce"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con intervención de menores de 14, la pena del adulto sube un grado.",
+    "cantidad": "1 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "73",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "rebajar_grados",
+    "condiciones": [
+     "eximente_incompleta_mayoria_requisitos"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "10"
+    ],
+    "resumen": "Eximente incompleta con mayoría de requisitos: uno a tres grados menos.",
+    "cantidad": "3 grados"
+   }
+  ]
+ },
+ {
+  "articulo": "74",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "acumular_penas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Concurso real: todas las penas, simultáneas o sucesivas empezando por las más graves."
+   }
+  ]
+ },
+ {
+  "articulo": "75",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_pena_mayor_del_delito_mas_grave",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "74"
+    ],
+    "resumen": "Concurso ideal y medial: sólo la pena mayor del delito más grave."
+   }
+  ]
+ },
+ {
+  "articulo": "76",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_pena_accesoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal condena expresamente en las penas accesorias legales."
+   }
+  ]
+ },
+ {
+  "articulo": "77",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "tomar_grado_de_la_escala",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "59"
+    ],
+    "resumen": "Penas superiores o inferiores se toman de la misma escala; sin superior, presidio perpetuo; sin inferior, multa."
+   }
+  ]
+ },
+ {
+  "articulo": "78",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:penas",
+    "conducta": "equivalencia_penas_antiguas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Correspondencia con penas anteriores al Código según naturaleza y duración."
+   }
+  ]
+ },
+ {
+  "articulo": "78-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "abonar_multa_administrativa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "20"
+    ],
+    "resumen": "Las sanciones del art. 20 no impiden la pena; la multa penal pagada se abona."
+   }
+  ]
+ },
+ {
+  "articulo": "79",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "estado",
+    "conducta": "ejecutar_pena",
+    "condiciones": [],
+    "excepciones": [
+     "sentencia_ejecutoriada"
+    ],
+    "remite_a": [],
+    "resumen": "Ninguna pena se ejecuta sin sentencia ejecutoriada."
+   }
+  ]
+ },
+ {
+  "articulo": "80",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "estado",
+    "conducta": "ejecutar_pena_en_forma_no_legal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ninguna pena se ejecuta en forma distinta de la legal."
+   }
+  ]
+ },
+ {
+  "articulo": "81",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "tratar_demencia_sobreviniente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-procesal-penal:482"
+    ],
+    "resumen": "Locura sobreviniente: reglas del Código de Procedimiento Penal."
+   }
+  ]
+ },
+ {
+  "articulo": "86",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "condenado",
+    "conducta": "cumplir_en_establecimiento_reglamentario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las penas privativas se cumplen en el establecimiento que corresponda según reglamento."
+   }
+  ]
+ },
+ {
+  "articulo": "87",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "estado",
+    "conducta": "separar_menores_de_21_y_mujeres",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Menores de 21 y mujeres cumplen en establecimientos especiales o separados."
+   }
+  ]
+ },
+ {
+  "articulo": "88",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "destinar_producto_del_trabajo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El producto del trabajo del presidio se destina a gastos, alivio, responsabilidad civil y fondo de reserva."
+   }
+  ]
+ },
+ {
+  "articulo": "89",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "condenado",
+    "conducta": "trabajar_en_beneficio_propio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reclusión y prisión: libres de trabajar en lo que elijan, salvo deudas pendientes."
+   }
+  ]
+ },
+ {
+  "articulo": "89-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio",
+    "conducta": "trasladar_condenado_extranjero",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "411-bis",
+     "411-ter",
+     "411-quater",
+     "411-quinquies"
+    ],
+    "resumen": "Traslado de extranjeros condenados por trata para cumplir en su país."
+   }
+  ]
+ },
+ {
+  "articulo": "90",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "condenado",
+    "conducta": "quebrantar_condena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas por quebrantamiento según la pena que se quebranta."
+   }
+  ]
+ },
+ {
+  "articulo": "91",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "acumular_penas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Delito durante la condena: pena del nuevo delito, cumpliendo ambas en el orden que fije el tribunal."
+   }
+  ]
+ },
+ {
+  "articulo": "92",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_reincidencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Nuevo delito tras condena: tres casos de reincidencia según especie y pena."
+   }
+  ]
+ },
+ {
+  "articulo": "93",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "extinguir_responsabilidad_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extinguen la responsabilidad: muerte, cumplimiento, amnistía, indulto, perdón y prescripción."
+   }
+  ]
+ },
+ {
+  "articulo": "94",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "prescribir_accion_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acción penal: 15, 10, 5 años o 6 meses según la clase de delito.",
+    "cantidad": "15 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "94-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "estado",
+    "conducta": "prescribir_accion_penal",
+    "condiciones": [
+     "delito_sexual_contra_menor"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Imprescriptibles los delitos sexuales graves contra menores de edad."
+   }
+  ]
+ },
+ {
+  "articulo": "95",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "computar_prescripcion_desde_el_delito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La prescripción corre desde que se cometió el delito."
+   }
+  ]
+ },
+ {
+  "articulo": "96",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "interrumpir_o_suspender_prescripcion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se interrumpe con nuevo delito y se suspende por el procedimiento, salvo paralización de tres años.",
+    "cantidad": "3 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "97",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "prescribir_pena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Penas: 15, 10, 5 años o 6 meses según su clase.",
+    "cantidad": "15 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "98",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "computar_prescripcion_de_pena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Desde la sentencia de término o el quebrantamiento."
+   }
+  ]
+ },
+ {
+  "articulo": "99",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "interrumpir_prescripcion_de_pena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se interrumpe si el condenado comete nuevo crimen o simple delito."
+   }
+  ]
+ },
+ {
+  "articulo": "100",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "computar_ausencia_doble",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Fuera del país, cada dos días de ausencia cuentan como uno."
+   }
+  ]
+ },
+ {
+  "articulo": "101",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "aplicar_prescripcion_a_todos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La prescripción corre a favor y en contra de toda persona."
+   }
+  ]
+ },
+ {
+  "articulo": "102",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "declarar_prescripcion_de_oficio",
+    "condiciones": [
+     "imputado_presente"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se declara de oficio si el imputado está presente en el juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "103",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_media_prescripcion",
+    "condiciones": [
+     "transcurrida_mitad_del_plazo"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pasada la mitad del plazo, dos o más atenuantes muy calificadas y ninguna agravante."
+   }
+  ]
+ },
+ {
+  "articulo": "104",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "agravar_pena",
+    "condiciones": [
+     "transcurrido_plazo_104"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "12"
+    ],
+    "resumen": "Agravantes 15 y 16 no se consideran tras 10 años (crímenes) o 5 (simples delitos) desde el hecho."
+   }
+  ]
+ },
+ {
+  "articulo": "105",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "extinguir_inhabilidades",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "98",
+     "99",
+     "100"
+    ],
+    "resumen": "Inhabilidades duran lo que tarda en prescribir la pena, salvo derechos políticos."
+   }
+  ]
+ }
+]
