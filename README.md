@@ -86,6 +86,17 @@ lake build
 
 Cada push se verifica en GitHub Actions (compilación + ausencia de `sorry`).
 
+## Parte web
+
+Calculadoras verificadas y mapa de nodos interactivo, como páginas estáticas:
+
+```bash
+python3 -m http.server 8000 --directory web
+# calculadoras: http://localhost:8000/   mapa de nodos: http://localhost:8000/grafo/
+```
+
+Cómo regenerarlas, comprobarlas y publicarlas en GitHub Pages: [`web/README.md`](web/README.md).
+
 ## Hoja de ruta
 
 1. Completar el Libro I del Código del Trabajo (jornada, remuneraciones,
