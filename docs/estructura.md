@@ -141,3 +141,10 @@ importación semanal, `scripts/cobertura.py` compara esa fecha con la del texto
 recién importado y, si una reforma cambió el artículo, lo lista en
 `COBERTURA.md` bajo "Artículos formalizados cuyo texto cambió desde entonces".
 Después de revisar el módulo se ejecuta `python scripts/cobertura.py --registrar`.
+
+## Mapa de nodos
+
+`web/grafo/` es una página interactiva (React Flow) con tres vistas: módulos Lean y
+sus `import`, artículos y los módulos que los formalizan (`@fuente`), y la red del
+Código del Trabajo con remisiones y conflictos candidatos. Los datos se generan
+con `python scripts/grafo.py` (`web/grafo/datos.json`); CI comprueba que estén al día.

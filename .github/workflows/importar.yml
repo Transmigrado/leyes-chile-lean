@@ -32,12 +32,14 @@ jobs:
       - name: Medir cobertura
         run: python scripts/cobertura.py
       - name: Informe de disposiciones transitorias
-        run: python scripts/transitorias.py
+        run: |
+          python scripts/transitorias.py
+          python scripts/grafo.py
       - name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fuentes COBERTURA.md docs/transitorias.md
+          git add fuentes COBERTURA.md docs/transitorias.md web/grafo/datos.json
           if git diff --cached --quiet; then
             echo "Sin cambios."
           else

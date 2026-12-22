@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de nodos de leyes-chile-lean</title>
+<meta name="claude:search" content="Mapa interactivo del proyecto Leyes de Chile en Lean 4: módulos Lean y sus imports, qué artículos formaliza cada módulo, y la red de los 717 artículos del Código del Trabajo con sus remisiones y conflictos. Se arrastra, se hace zoom y se hace clic en un nodo para ver su detalle. Aspecto de panel de control gris acero con acentos rojos, construido con React Flow.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reactflow@11.11.4/dist/style.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#eef1f3,#20252a);--ink:light-dark(#0b0d0f,#f2f4f5);--mute:light-dark(#4a535b,#a7b0b8);--red:#e8251a;--line:light-dark(#b9c1c8,#363d44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{max-width:1400px;margin:0 auto;padding:22px 20px 12px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(30px,4vw,44px)}header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--panel);padding:10px 14px;border-radius:6px;font-weight:600;min-height:44px;display:flex;align-items:center}
+nav a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+</style>
+<header><div><h1>Mapa de nodos</h1><p id="lead">Cómo se conectan los módulos Lean, los artículos que formalizan y la red del Código del Trabajo.</p></div>
+<nav aria-label="Vistas"><a href="#modulos">Módulos Lean</a><a href="#cobertura">Artículos y teoremas</a><a href="#codigo">Código del Trabajo</a></nav></header>
+<style>
+.app{max-width:1400px;margin:0 auto;padding:0 20px 28px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}}
+#lienzo{height:min(78vh,860px);min-height:460px;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;max-height:min(78vh,860px);overflow:auto}
+aside h2{font-size:22px;margin-bottom:8px}aside h3{font:600 14px Inter,sans-serif;margin:14px 0 6px;color:var(--mute)}
+aside ul{margin:0;padding-left:18px}aside li{margin:2px 0}
+aside button.ln{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+aside button.ln:focus-visible{outline:2px solid var(--red)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 12px}
+.filtros label{display:flex;gap:6px;align-items:center;font-size:14px}
+.filtros input[type=checkbox]{width:18px;height:18px}
+.buscar{display:flex;gap:6px;margin-bottom:12px}
+.buscar input{flex:1;font:16px Inter,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+.sw{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:4px}
+.nota{font-size:13px;color:var(--mute)}
+.cifras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0 4px}
+.cifras div{border-top:2px solid var(--ink);padding-top:4px}.cifras b{font:700 26px "Inter Tight",sans-serif;display:block}
+code{font-size:13px;overflow-wrap:anywhere}
+.react-flow__node{font-family:Inter,sans-serif}
+.react-flow__attribution{display:none}
+</style>
+<div class="app"><div id="lienzo" role="application" aria-label="Mapa interactivo"></div><aside id="panel" aria-live="polite"><p class="nota">Cargando datos…</p></aside></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reactflow@11.11.4/dist/umd/index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dagre@0.8.5/dist/dagre.min.js"></script>
+<script>
+{
+const RF = window.ReactFlow, Flow = RF.default || RF.ReactFlow, { Background, Controls, MiniMap } = RF;
+const h = React.createElement, $ = s => document.querySelector(s);
+const REPO = "https://github.com/Transmigrado/leyes-chile-lean/blob/main/";
+const oscuro = () => document.documentElement.dataset.theme === "dark" ||
+  (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+const COL = { Nucleo: "#e8251a", Trabajo: "#1f5f99", Cruces: "#8a4fbf", Estructura: "#2f7d4f", Constitucion: "#b8860b",
+  Jurisprudencia: "#a0522d", Documentos: "#0e7c86", Verificador: "#555f69", Transitorias: "#6b7d2a", Experimento: "#7a3e5d",
+  Renta: "#3d6b8f", Consumidor: "#c2410c", CodigoCivil: "#4b5563" };
+const NORMA = { "codigo-trabajo": "CT", constitucion: "CPR", "ley-19728": "Ley 19.728", "ley-renta": "LIR",
+  "ley-consumidor": "LPC", "codigo-civil": "CC" };
+const ARISTA = { remision: "#7b8792", remision_rota: "#e8251a", especialidad: "#1f5f99", solapamiento: "#d58a1a", jerarquia: "#b8860b" };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const corto = id => id.replace(/^LeyesChile\./, "");
+const artLabel = f => { const [n, a] = f.split(":"); return `${NORMA[n] || n} ${a}`; };
+
+function dagreLayout(nodos, aristas, dir, w, ht) {
+  const g = new dagre.graphlib.Graph(); g.setGraph({ rankdir: dir, nodesep: 18, ranksep: 70 }); g.setDefaultEdgeLabel(() => ({}));
+  nodos.forEach(n => g.setNode(n.id, { width: n.w || w, height: ht }));
+  aristas.forEach(e => g.setEdge(e.source, e.target));
+  dagre.layout(g);
+  return nodos.map(n => { const p = g.node(n.id); return { ...n, position: { x: p.x - (n.w || w) / 2, y: p.y - ht / 2 } }; });
+}
+const caja = (fondo, borde, color, extra) => ({ background: fondo, border: `2px solid ${borde}`, color, borderRadius: 6,
+  fontSize: 12, padding: "6px 8px", textAlign: "left", ...extra });
+
+let D, vista = "modulos", sel = null, filtros = { remision: true, remision_rota: true, especialidad: true, solapamiento: true };
+
+/* ---------- Vista 1: módulos (una columna por carpeta, de la base a lo derivado) ---------- */
+const ORDEN = ["Nucleo", "Trabajo", "Transitorias", "Estructura", "Constitucion", "Jurisprudencia", "Cruces",
+  "Documentos", "Verificador", "Experimento", "Renta", "Consumidor", "CodigoCivil"];
+function vistaModulos() {
+  const nodes = [];
+  ORDEN.forEach((g, c) => {
+    const ms = D.modulos.nodos.filter(m => m.grupo === g); if (!ms.length) return;
+    const x = c * 250;
+    nodes.push({ id: "parte:" + g, data: { label: g }, selectable: false, draggable: false, position: { x, y: -56 },
+      style: { background: "transparent", border: 0, fontWeight: 700, fontSize: 16, width: 220, color: COL[g] } });
+    ms.forEach((m, i) => nodes.push({ id: m.id, data: { label: corto(m.id).replace(g + ".", "") }, position: { x, y: i * 52 },
+      style: caja(oscuro() ? "#20252a" : "#fff", COL[g] || "#555", "inherit", { width: 220, fontWeight: 500 }) }));
+  });
+  const edges = D.modulos.aristas.map((a, i) => ({ id: "i" + i, source: a.de, target: a.a, type: "default",
+    style: { stroke: "#7b8792", strokeWidth: 1.2 } }));
+  return { nodes, edges };
+}
+/* ---------- Vista 2: cobertura ---------- */
+function vistaCobertura() {
+  const mods = D.modulos.nodos.filter(m => m.fuentes.length), arts = [...new Set(mods.flatMap(m => m.fuentes))].sort();
+  const ns = [...mods.map(m => ({ id: m.id, w: 200, data: { label: corto(m.id) },
+      style: caja(oscuro() ? "#20252a" : "#fff", COL[m.grupo] || "#555", "inherit", { width: 200 }) })),
+    ...arts.map(a => ({ id: "art:" + a, w: 120, data: { label: artLabel(a) },
+      style: caja(oscuro() ? "#2c3238" : "#f6f7f8", "#7b8792", "inherit", { width: 120, fontWeight: 600 }) }))];
+  const es = mods.flatMap(m => m.fuentes.map(f => ({ id: m.id + f, source: m.id, target: "art:" + f, style: { stroke: COL[m.grupo] || "#7b8792" } })));
+  return { nodes: dagreLayout(ns, es, "LR", 200, 34), edges: es };
+}
+/* ---------- Vista 3: Código del Trabajo ---------- */
+let cubiertosCT = new Set();
+function vistaCodigo() {
+  const partes = [...new Set(D.codigo.nodos.map(n => n.parte))];
+  const porParte = Object.fromEntries(partes.map(p => [p, D.codigo.nodos.filter(n => n.parte === p)]));
+  const nodes = []; let x0 = 0, y0 = 0, alto = 0;
+  for (const p of partes) {
+    if (/LIBRO III/.test(p)) { x0 = 0; y0 += alto + 160; alto = 0; }
+    const lista = porParte[p], cols = Math.max(2, Math.ceil(Math.sqrt(lista.length * 0.7)));
+    nodes.push({ id: "parte:" + p, data: { label: p.replace(/^(Libro|Título): /, "") }, selectable: false, draggable: false,
+      position: { x: x0, y: y0 - 60 }, style: { background: "transparent", border: 0, fontWeight: 700, fontSize: 22, width: cols * 70, color: "inherit" } });
+    lista.forEach((n, i) => nodes.push({ id: n.id, data: { label: n.id },
+      position: { x: x0 + (i % cols) * 70, y: y0 + Math.floor(i / cols) * 38 },
+      style: caja(n.parte === "Derogados" ? "#e8251a" : cubiertosCT.has(n.id) ? "#0b0d0f" : (oscuro() ? "#2c3238" : "#fff"),
+        n.parte === "Derogados" ? "#e8251a" : "#7b8792", n.parte === "Derogados" || cubiertosCT.has(n.id) ? "#fff" : "inherit",
+        { width: 60, padding: "3px 4px", fontSize: 11, textAlign: "center" }) }));
+    x0 += cols * 70 + 120; alto = Math.max(alto, Math.ceil(lista.length / cols) * 38);
+  }
+  const edges = D.codigo.aristas.filter(a => filtros[a.tipo]).map((a, i) => ({ id: "c" + i, source: a.de, target: a.a, data: a,
+    style: { stroke: ARISTA[a.tipo], strokeWidth: a.tipo === "remision_rota" ? 3 : a.tipo === "remision" ? 0.8 : 1.4,
+      opacity: a.tipo === "remision" ? 0.45 : 0.8 } }));
+  return { nodes, edges };
+}
+
+/* ---------- Panel ---------- */
+function panelModulo(id) {
+  const m = D.modulos.nodos.find(x => x.id === id); if (!m) return;
+  const usa = D.modulos.aristas.filter(a => a.de === id).map(a => a.a), usado = D.modulos.aristas.filter(a => a.a === id).map(a => a.de);
+  const lst = xs => xs.length ? `<ul>${xs.map(x => `<li><button class="ln" data-id="${esc(x)}">${esc(corto(x))}</button></li>`).join("")}</ul>` : `<p class="nota">Ninguno.</p>`;
+  $("#panel").innerHTML = `<h2>${esc(corto(m.id))}</h2><p>${esc(m.titulo)}</p>
+    <p><a href="${REPO}${esc(m.archivo)}" style="color:inherit">Ver el archivo en GitHub</a></p>
+    <div class="cifras"><div><b>${m.teoremas.length}</b>teoremas</div><div><b>${m.fuentes.length}</b>artículos</div></div>
+    <h3>Importa</h3>${lst(usa)}<h3>Lo importan</h3>${lst(usado)}
+    <h3>Artículos que formaliza</h3>${m.fuentes.length ? `<p>${m.fuentes.map(artLabel).map(esc).join(", ")}</p>` : `<p class="nota">Ninguno: es infraestructura.</p>`}
+    <h3>Teoremas</h3>${m.teoremas.length ? `<ul>${m.teoremas.map(t => `<li><code>${esc(t)}</code></li>`).join("")}</ul>` : `<p class="nota">Ninguno.</p>`}`;
+}
+function panelArticuloCobertura(f) {
+  const mods = D.modulos.nodos.filter(m => m.fuentes.includes(f));
+  $("#panel").innerHTML = `<h2>${esc(artLabel(f))}</h2><h3>Formalizado en</h3><ul>${mods.map(m =>
+    `<li><button class="ln" data-id="${esc(m.id)}">${esc(corto(m.id))}</button> · ${m.teoremas.length} teoremas</li>`).join("")}</ul>`;
+}
+function panelCodigo(id) {
+  const n = D.codigo.nodos.find(x => x.id === id); if (!n) return;
+  const rel = t => D.codigo.aristas.filter(a => a.tipo === t || (Array.isArray(t) && t.includes(a.tipo)));
+  const sal = rel(["remision", "remision_rota"]).filter(a => a.de === id).map(a => a.a);
+  const ent = rel(["remision", "remision_rota"]).filter(a => a.a === id).map(a => a.de);
+  const conf = D.codigo.aristas.filter(a => !a.tipo.startsWith("remision") && (a.de === id || a.a === id))
+    .map(a => ({ otro: a.de === id ? a.a : a.de, tipo: a.tipo }));
+  const lst = xs => xs.length ? xs.map(x => `<button class="ln" data-id="${esc(x)}">${esc(x)}</button>`).join(", ") : `<span class="nota">ninguno</span>`;
+  const mods = D.modulos.nodos.filter(m => m.fuentes.includes("codigo-trabajo:" + id));
+  $("#panel").innerHTML = `<h2>Art. ${esc(id)}</h2><p class="nota">${esc(n.parte)}</p><p>${esc(n.texto)}${n.texto.length >= 400 ? "…" : ""}</p>
+    <div class="cifras"><div><b>${n.normas}</b>normas</div><div><b>${conf.length}</b>conflictos</div></div>
+    <h3>Remite a</h3><p>${lst(sal)}</p><h3>Lo citan</h3><p>${lst(ent)}</p>
+    <h3>Conflictos candidatos</h3>${conf.length ? `<ul>${conf.map(c => `<li><span class="sw" style="background:${ARISTA[c.tipo]}"></span><button class="ln" data-id="${esc(c.otro)}">${esc(c.otro)}</button> · ${esc(c.tipo)}</li>`).join("")}</ul>` : `<p class="nota">Ninguno.</p>`}
+    <h3>Teoremas (nivel 2)</h3>${mods.length ? `<ul>${mods.map(m => `<li><a href="${REPO}${esc(m.archivo)}" style="color:inherit">${esc(corto(m.id))}</a></li>`).join("")}</ul>` : `<p class="nota">Aún sin teoremas.</p>`}`;
+}
+function panelInicio() {
+  const v = vista, cod = D.codigo, mods = D.modulos.nodos;
+  const t = cod.aristas.reduce((o, a) => (o[a.tipo] = (o[a.tipo] || 0) + 1, o), {});
+  const filtrosHtml = `<div class="filtros">${[["remision", "Remisiones"], ["remision_rota", "Remisiones rotas"], ["especialidad", "Especialidad"], ["solapamiento", "Solapamiento"]]
+    .map(([k, l]) => `<label><input type="checkbox" id="f-${k}" ${filtros[k] ? "checked" : ""}><span class="sw" style="background:${ARISTA[k]}"></span>${l} (${t[k] || 0})</label>`).join("")}</div>`;
+  const textos = {
+    modulos: `<h2>Módulos Lean</h2><p>Cada caja es un archivo y cada línea un <code>import</code>. Las columnas son las carpetas, de izquierda a derecha: el núcleo (plazos, normas deónticas, vigencia), las materias del Código, y lo que se construye encima (cruces, validadores, experimento), seguido de las otras leyes.</p>
+      <div class="cifras"><div><b>${mods.length}</b>módulos</div><div><b>${mods.reduce((s, m) => s + m.teoremas.length, 0)}</b>teoremas</div></div>
+      <p class="nota">Haz clic en un módulo para ver sus teoremas y los artículos que formaliza.</p>`,
+    cobertura: `<h2>Artículos y teoremas</h2><p>A la izquierda, los módulos con teoremas; a la derecha, los artículos que formalizan según sus anotaciones <code>@fuente</code>. Un artículo con varias flechas se estudia desde varios ángulos.</p>
+      <div class="cifras"><div><b>${new Set(mods.flatMap(m => m.fuentes)).size}</b>artículos</div><div><b>${mods.filter(m => m.fuentes.length).length}</b>módulos</div></div>`,
+    codigo: `<h2>Código del Trabajo</h2><p>Los ${cod.nodos.filter(n => n.parte !== "Derogados").length} artículos vigentes por libro. Negro: tiene teoremas. Rojo: artículo derogado al que todavía se remite. Las líneas son remisiones y conflictos candidatos entre artículos distintos.</p>
+      <div class="buscar"><input id="q" placeholder="Ir al artículo, p. ej. 162 o 152-quater-j" aria-label="Buscar artículo"></div>${filtrosHtml}
+      <p class="nota">Arrastra para moverte y usa la rueda o los botones para el zoom. Haz clic en un artículo para ver sus conexiones.</p>`,
+  };
+  $("#panel").innerHTML = textos[v];
+  if (v === "codigo") {
+    for (const k in filtros) $("#f-" + k).addEventListener("change", e => { filtros[k] = e.target.checked; render(); });
+    $("#q").addEventListener("keydown", e => { if (e.key === "Enter") { const id = e.target.value.trim().toLowerCase().replace(/\s+/g, "-"); if (D.codigo.nodos.some(n => n.id === id)) elegir(id); } });
+  }
+}
+$("#panel").addEventListener("click", e => { const b = e.target.closest("button.ln"); if (b) elegir(b.dataset.id); });
+
+/* ---------- Render ---------- */
+let api = null, root;
+function elegir(id) {
+  sel = id;
+  if (vista === "modulos") panelModulo(id);
+  else if (vista === "cobertura") id.startsWith("art:") ? panelArticuloCobertura(id.slice(4)) : panelModulo(id);
+  else panelCodigo(id);
+  render();
+  const n = api?.getNode(id); if (n && api) api.setCenter(n.position.x + 30, n.position.y + 15, { zoom: Math.max(api.getZoom(), vista === "codigo" ? 1.2 : 1), duration: 400 });
+}
+function render() {
+  const base = vista === "modulos" ? vistaModulos() : vista === "cobertura" ? vistaCobertura() : vistaCodigo();
+  let { nodes, edges } = base;
+  if (sel) {
+    const vec = new Set([sel]); edges.forEach(e => { if (e.source === sel) vec.add(e.target); if (e.target === sel) vec.add(e.source); });
+    nodes = nodes.map(n => n.id.startsWith("parte:") ? n : ({ ...n, style: { ...n.style, opacity: vec.has(n.id) ? 1 : 0.22,
+      boxShadow: n.id === sel ? "0 0 0 3px #e8251a" : "none" } }));
+    edges = edges.map(e => ({ ...e, style: { ...e.style, opacity: e.source === sel || e.target === sel ? 1 : 0.06 } }));
+  }
+  root.render(h(Flow, { nodes, edges, fitView: !sel, minZoom: 0.05, maxZoom: 2.5, onlyRenderVisibleElements: vista === "codigo",
+    nodesConnectable: false, proOptions: { hideAttribution: true },
+    onInit: i => { api = i; }, onNodeClick: (_, n) => { if (!n.id.startsWith("parte:")) elegir(n.id); },
+    onPaneClick: () => { if (sel) { sel = null; panelInicio(); render(); } } },
+    h(Background, { gap: 24, size: 1, color: "#9aa4ad" }), h(Controls, { showInteractive: false }),
+    vista !== "modulos" && h(MiniMap, { pannable: true, zoomable: true, nodeColor: n => n.style?.background || "#999" })));
+}
+function irA() {
+  const v = location.hash.slice(1);
+  vista = ["modulos", "cobertura", "codigo"].includes(v) ? v : "modulos"; sel = null;
+  document.querySelectorAll("nav a").forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + vista));
+  document.querySelectorAll("nav a[aria-current]").forEach(a => a.setAttribute("aria-current", "page"));
+  panelInicio(); render();
+}
+root = ReactDOM.createRoot($("#lienzo"));
+fetch("datos.json").then(r => r.json()).then(d => {
+  D = d;
+  cubiertosCT = new Set(D.modulos.nodos.flatMap(m => m.fuentes).filter(f => f.startsWith("codigo-trabajo:")).map(f => f.split(":")[1]));
+  addEventListener("hashchange", irA); irA();
+}).catch(() => { $("#panel").innerHTML = `<p>No se pudieron cargar los datos del mapa.</p>`; });
+}
+</script>
+</body></html>

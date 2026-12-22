@@ -30,3 +30,7 @@ jobs:
           node experimento/generar.mjs
           git diff --exit-code experimento LeyesChile/Experimento || (echo "experimento/ no está al día: ejecutar node experimento/generar.mjs"; exit 1)
           SIMULAR=1 node experimento/evaluar.mjs extraccion simulado | grep -q "60 de 60"
+      - name: Mapa de nodos al día
+        run: |
+          python3 scripts/grafo.py
+          git diff --exit-code web/grafo/datos.json || (echo "web/grafo/datos.json no está al día: ejecutar scripts/grafo.py"; exit 1)
