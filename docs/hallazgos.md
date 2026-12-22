@@ -686,3 +686,16 @@ del tribunal y queda fuera del modelo.
   de 541 días; un día después, de 41.
 - Cada dos días fuera del país cuentan como uno (art. 100): ausente todo el tiempo,
   el plazo se duplica.
+
+## Derecho penal: concursos (`Penal/Concursos.lean`)
+
+- **Un solo hecho puede castigarse más que dos hechos separados.** Dos delitos con
+  marco de presidio menor en cualquiera de sus grados tienen un piso de 122 días
+  si son hechos distintos (CP art. 74, se suman) y de 3 años y 1 día si son un
+  solo hecho (CP art. 75, "la pena mayor asignada al delito más grave"). A
+  diferencia del art. 351 del Código Procesal Penal, el art. 75 no permite volver
+  al art. 74 cuando este es más favorable.
+- **En la reiteración, la regla más favorable depende del número de delitos:**
+  para delitos con presidio menor en su grado mínimo, sumar penas conviene hasta 8
+  delitos y aumentar un grado desde 9. La cláusula de favorabilidad del art. 351
+  asegura que el resultado nunca es peor que ninguno de los dos.
