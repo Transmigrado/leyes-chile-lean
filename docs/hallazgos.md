@@ -726,3 +726,15 @@ Requisitos objetivos de la Ley 18.216 (duración de la pena y condenas anteriore
   ninguna entre 301 días y 5 años.
 - **Un día cambia todo el régimen:** una pena de 3 años admite remisión
   condicional; una de 3 años y 1 día, sólo libertad vigilada intensiva.
+
+## Derecho penal: adolescentes (`Penal/Adolescentes.lean`)
+
+- **"Menos de dieciséis" y "más de esa edad" (art. 18, Ley 20.084) dejan fuera los
+  dieciséis** si "más de" se lee en años cumplidos: la internación de quien tiene
+  dieciséis años cumplidos queda sin tope. La lectura que cubre a todos es la que
+  el art. 3 necesita para incluir a quien acaba de cumplir catorce.
+- **Para faltas, la ley adolescente no acorta la prescripción** (6 meses, igual que
+  adultos). En simples delitos baja de 5 años a 2, en crímenes de 10 a 5.
+- **La sanción puede durar más que la pena calculada:** en el tramo de 61 a 540 días
+  procede la internación parcial, cuyo mínimo legal es 6 meses. Para penas
+  calculadas de 61 a 179 días, esa sanción excede la pena.
