@@ -9,7 +9,7 @@ import LeyesChile.Penal.Cautelares
 Una sentencia se representa por sus **hechos** (marco penal del delito en grados
 de la escala n.º 1, etapa, participación, circunstancias, antecedentes, tiempo de
 privación cautelar) y por lo que **resuelve** (pena en días, pena sustitutiva,
-días de abono). `observaciones` devuelve la lista exacta de problemas que el
+días de abono). `SentenciaPenal.observaciones` devuelve la lista exacta de problemas que el
 modelo detecta; una lista vacía significa coherencia con las reglas formalizadas.
 
 Reglas que aplica:
@@ -77,7 +77,7 @@ def dentro (r : Option (Nat × Nat)) (d : Nat) : Bool :=
   | some (a, b) => a ≤ d && d ≤ b
   | none => false
 
-def observacionesPena (s : SentenciaPenal) : List ObservacionPenal :=
+def SentenciaPenal.observacionesPena (s : SentenciaPenal) : List ObservacionPenal :=
   match marcoTrasRebaja s with
   | none => if s.penaDias > 0 then [.privativaPeseAMulta] else []
   | some (l, g) =>
@@ -92,9 +92,9 @@ def observacionesPena (s : SentenciaPenal) : List ObservacionPenal :=
       else if okL || okS then [.penaDependeDeLectura]
       else [.penaFueraDeRango s.penaDias a b]
 
-def observaciones (s : SentenciaPenal) : List ObservacionPenal :=
+def SentenciaPenal.observaciones (s : SentenciaPenal) : List ObservacionPenal :=
   let debido := abono s.horasCautelares
-  observacionesPena s ++
+  s.observacionesPena ++
   (match s.sustitutiva with
    | some x => if (sustitutivas s.penaDias s.antecedentes).contains x then []
                else [.sustitutivaImprocedente x]
@@ -110,26 +110,26 @@ def sentenciaEjemplo : SentenciaPenal :=
     horasCautelares := 36, penaDias := 4 * anio, sustitutiva := some .libertadVigiladaIntensiva,
     abonoDias := 2 }
 
-theorem ejemplo_coherente : observaciones sentenciaEjemplo = [] := by decide
+theorem ejemplo_coherente : sentenciaEjemplo.observaciones = [] := by decide
 
 /-- Mismo caso, pero el tribunal concede remisión condicional (exige hasta 3 años) y
     abona sólo un día. -/
 theorem ejemplo_con_errores :
-    observaciones { sentenciaEjemplo with sustitutiva := some .remisionCondicional, abonoDias := 1 } =
+    SentenciaPenal.observaciones { sentenciaEjemplo with sustitutiva := some .remisionCondicional, abonoDias := 1 } =
       [.sustitutivaImprocedente .remisionCondicional, .abonoInferior 1 2] := by decide
 
 /-- Cómplice de tentativa en un simple delito con presidio menor mínimo (grado 8):
     la rebaja de tres grados deja prisión en su grado mínimo (1 a 20 días). Una pena de
     61 días está fuera de rango. -/
 theorem complice_tentativa_fuera_de_rango :
-    observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .complice, penaDias := 61, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.penaFueraDeRango 61 1 20] := by decide
+    SentenciaPenal.observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .complice, penaDias := 61, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.penaFueraDeRango 61 1 20] := by decide
 
 /-- Encubridor de tentativa en ese mismo delito: corresponde multa. -/
 theorem encubridor_tentativa_multa :
-    observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .encubridor, penaDias := 10, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.privativaPeseAMulta] := by decide
+    SentenciaPenal.observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .encubridor, penaDias := 10, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.privativaPeseAMulta] := by decide
 
 /-- Dos agravantes en un marco de dos grados: 3 años y 1 día sólo cabe en la lectura literal. -/
 theorem dos_agravantes_depende_de_lectura :
-    observaciones { sentenciaEjemplo with agravantes := 2, penaDias := 3 * anio + 1, sustitutiva := none } = [.penaDependeDeLectura] := by decide
+    SentenciaPenal.observaciones { sentenciaEjemplo with agravantes := 2, penaDias := 3 * anio + 1, sustitutiva := none } = [.penaDependeDeLectura] := by decide
 
 end LeyesChile.Documentos
