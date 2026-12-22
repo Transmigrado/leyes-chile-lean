@@ -258,12 +258,12 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Código Procesal Penal (Ley 19.696)
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-10-16
-- **Nivel 1, lectura estructural:** 0 de 534 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 1, lectura estructural:** 179 de 534 (33.5%) `███████░░░░░░░░░░░░░`
 - **Nivel 2, semántica con teoremas:** 8 de 534 (1.5%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: Libro Primero | 179 | 0 `░░░░░░░░░░` | 3 `░░░░░░░░░░` |
+| Libro: Libro Primero | 179 | 179 `██████████` | 3 `░░░░░░░░░░` |
 | Libro: Libro Segundo | 208 | 0 `░░░░░░░░░░` | 4 `░░░░░░░░░░` |
 | Libro: Libro Tercero | 36 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
 | Libro: Libro Cuarto | 110 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
