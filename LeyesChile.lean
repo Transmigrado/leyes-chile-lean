@@ -53,3 +53,4 @@ import LeyesChile.Penal.Cautelares
 import LeyesChile.Penal.Conversiones
 import LeyesChile.Documentos.SentenciaPenal
 import LeyesChile.Penal.Revocacion
+import LeyesChile.Documentos.Liquidacion

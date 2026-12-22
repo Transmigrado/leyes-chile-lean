@@ -826,3 +826,16 @@ Si concurren atenuantes y agravantes a la vez, el validador lo informa como
   pena mínima probable". El texto no dice si las dos referencias son alternativas
   según la etapa o si rige la menor. Queda como pregunta abierta para la revisión
   jurídica.
+
+## Validador de liquidaciones de remuneraciones (`Documentos/Liquidacion.lean`)
+
+Tercer validador de documentos. A partir de una liquidación mensual detecta:
+
+- sueldo bajo el ingreso mínimo proporcional a la jornada (art. 44);
+- horas extraordinarias pagadas de menos (art. 32; valor hora con la fórmula de la
+  Dirección del Trabajo);
+- gratificación mensual inferior a la del art. 50;
+- descuentos sobre los topes del art. 58, indicando cuándo el tope del 45 %
+  depende de la lectura;
+- impuesto único distinto del que resulta de la escala del art. 43 de la Ley de la
+  Renta.
