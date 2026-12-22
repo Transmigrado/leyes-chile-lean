@@ -108,9 +108,7 @@ open LeyesChile LeyesChile.Trabajo LeyesChile.Documentos
 def feriadosExperimento : List Nat := [${FERIADOS.map(f => `Fecha.dia0 ${F(f)}`).join(", ")}]
 
 def casos : List Finiquito := [
-${casos.map(({ hechos: h }) => `  { despido := { causal := ${causalLean(h.causal)}, mesesServicio := ${h.meses}, remuneracion := ${h.remuneracion},
-      valorUF := ${h.valorUF}, fechaIngreso := ${F(h.ingreso)}, iasPactada := ${h.iasPactada},
-      conAvisoPrevio := ${h.conAviso}, declaradoInjustificado := false, sinMotivoPlausible := false },
+${casos.map(({ hechos: h }) => `  { despido := { causal := ${causalLean(h.causal)}, mesesServicio := ${h.meses}, remuneracion := ${h.remuneracion}, valorUF := ${h.valorUF}, fechaIngreso := ${F(h.ingreso)}, iasPactada := ${h.iasPactada}, conAvisoPrevio := ${h.conAviso}, declaradoInjustificado := false, sinMotivoPlausible := false },
     fechaSeparacion := ${F(h.separacion)}, fechaOtorgamiento := ${F(h.otorgamiento)},
     feriados := feriadosExperimento, tieneFuero := ${h.fuero}, conLicencia := ${h.licencia},
     cotizacionesImpagas := ${h.cotizacionesImpagas}, iasDeclarada := ${h.iasDeclarada}, avisoDeclarado := ${h.avisoDeclarado} }`).join(",\n")}
