@@ -1,8 +1,11 @@
 norma codigo-procesal-penal (idNorma 176595, idLey None)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595 -> 808178 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
-raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '176595', 'esTratado': 'no tratado', 'fechaVersion': '2026-10-16', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
-hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
-tipos de parte: {'Libro': 4, 'Título': 24, 'Artículo': 564, 'Párrafo': 56, 'Enumeración': 2, 'Parágrafo': 7}
-articulos extraidos: 564
-ids repetidos: ['226']
-primeros ids: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '20-bis', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39']
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=176595 -> error <HTTPError 401: 'Unauthorized'>
+NO SE PUDO DESCARGAR
