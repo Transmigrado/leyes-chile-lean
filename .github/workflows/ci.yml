@@ -20,3 +20,8 @@ jobs:
           if grep -rn --include='*.lean' -w 'sorry' LeyesChile LeyesChile.lean; then
             echo "Hay pruebas pendientes (sorry)."; exit 1
           fi
+      - name: Calculadoras coinciden con Lean
+        run: |
+          node web/verificar.mjs
+          python3 scripts/construir_web.py
+          git diff --exit-code web/index.html || (echo "web/index.html no está al día: ejecutar scripts/construir_web.py"; exit 1)

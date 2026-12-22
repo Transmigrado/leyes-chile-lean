@@ -114,4 +114,4 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 - [ ] Revisión de las formalizaciones por un abogado laboralista
 - [x] Contrastar hallazgos con dictámenes de la Dirección del Trabajo (`docs/contraste-dt.md`; quedan fuentes secundarias por confirmar)
 - [x] Informe de hallazgos (https://claude.ai/artifact/FFzSqCVFqEQHodAohN6Zx7)
-- [ ] Sitio web: calculadoras verificadas generadas desde el código Lean
+- [x] Calculadoras verificadas (`web/`; CI comprueba que coinciden con los valores de Lean)

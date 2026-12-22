@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadoras laborales verificadas</title>
+<meta name="claude:search" content="Calculadoras de derecho laboral y tributario chileno: indemnización por despido, plazo para otorgar el finiquito e impuesto único de segunda categoría. Cada fórmula replica una definición probada en Lean 4 y se comprueba contra sus teoremas. Aspecto de panel de control gris acero con resultados grandes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#eef1f3,#20252a);--ink:light-dark(#0b0d0f,#f2f4f5);--mute:light-dark(#4a535b,#a7b0b8);--red:#e8251a;--line:light-dark(#b9c1c8,#363d44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding:36px 0 20px}header h1{font-size:clamp(32px,5vw,50px)}header p{color:var(--mute);max-width:68ch;margin:12px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:10px 14px;border-radius:6px;font-weight:600}
+nav a:hover,nav a:focus-visible{border-color:var(--red);outline:none}
+</style>
+<header class="w"><h1>Calculadoras verificadas con Lean</h1>
+<p>Cada cálculo replica una definición del repositorio <a href="https://github.com/Transmigrado/leyes-chile-lean" style="color:inherit">leyes-chile-lean</a>, cuyos teoremas Lean comprueba. Antes de publicar, un script contrasta estas fórmulas con los valores que Lean prueba. No es asesoría legal.</p>
+<nav><a href="#despido">Indemnización por despido</a><a href="#finiquito">Plazo del finiquito</a><a href="#renta">Impuesto de segunda categoría</a></nav></header>
+<style>
+section{padding:28px 0;border-top:1px solid var(--line)}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start}
+@media(max-width:760px){.g{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}.lead{color:var(--mute);margin:0 0 16px}
+form{display:grid;gap:12px;background:var(--panel);padding:18px;border-radius:8px}
+label{display:grid;gap:4px;font-weight:500;font-size:15px}
+input,select{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.chk{display:flex;gap:8px;align-items:center;font-weight:500}.chk input{min-height:auto;width:20px;height:20px}
+.out{display:grid;gap:14px}.big{font-family:"Inter Tight",sans-serif;font-size:clamp(38px,6vw,64px);font-weight:700;line-height:1}
+.big small{display:block;font:500 15px Inter,sans-serif;color:var(--mute);margin-top:6px}
+.lines{display:grid;gap:6px;border-top:2px solid var(--ink);padding-top:10px}
+.lines div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0}
+.lines b{font-variant-numeric:tabular-nums}
+.warn{border-left:4px solid var(--red);padding:8px 12px;background:var(--panel)}
+.note{font-size:13px;color:var(--mute)}
+</style>
+<section id="despido"><div class="w g">
+<div><h2>Indemnización por despido</h2><p class="lead">Despido por necesidades de la empresa (art. 161): años de servicio con tope de 11 años y base de 90 UF, más la sustitutiva del aviso.</p>
+<form id="fd"><div class="row"><label>Meses de servicio<input id="d-meses" type="number" min="0" value="188"></label>
+<label>Fecha de ingreso<input id="d-ingreso" type="date" value="2010-03-01"></label></div>
+<div class="row"><label>Última remuneración ($)<input id="d-rem" type="number" min="0" value="2000000"></label>
+<label>Valor de la UF ($)<input id="d-uf" type="number" min="1" value="40000"></label></div>
+<label class="chk"><input id="d-aviso" type="checkbox"> Se dio aviso con 30 días de anticipación</label></form>
+<p class="note">Valores de ejemplo: los del caso que prueba <code>Trabajo/Despido.lean</code>.</p></div>
+<div class="out"><div class="big" id="d-total"></div><div class="lines" id="d-lines"></div><div id="d-warn"></div></div>
+</div></section>
+<section id="finiquito"><div class="w g">
+<div><h2>Plazo del finiquito</h2><p class="lead">Art. 177: diez días hábiles desde la separación. La ley no dice qué días son hábiles; se muestran ambas lecturas.</p>
+<form id="ff"><label>Fecha de separación<input id="f-sep" type="date" value="2026-12-21"></label>
+<label>Feriados (uno por línea, aaaa-mm-dd)<textarea id="f-fer" rows="4" style="font:15px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)">2026-12-25
+2027-01-01</textarea></label></form>
+<p class="note">Agrega los feriados del período: la calculadora no trae un calendario oficial.</p></div>
+<div class="out"><div class="lines" id="f-lines"></div><div class="note">La Dirección del Trabajo, según la prensa, cuenta de lunes a sábado (ver <code>docs/contraste-dt.md</code>).</div></div>
+</div></section>
+<section id="renta"><div class="w g">
+<div><h2>Impuesto único de segunda categoría</h2><p class="lead">Escala mensual del art. 43 de la Ley de la Renta, y comparación con el régimen de obreros agrícolas (3,5 % sobre lo que exceda de 10 UTM).</p>
+<form id="fr"><div class="row"><label>Renta mensual imponible ($)<input id="r-renta" type="number" min="0" value="1800000"></label>
+<label>Valor de la UTM ($)<input id="r-utm" type="number" min="1" value="69000"></label></div></form>
+<p class="note">Ingresa el valor de la UTM del mes: el que aparece es ilustrativo.</p></div>
+<div class="out"><div class="big" id="r-imp"></div><div class="lines" id="r-lines"></div></div>
+</div></section>
+<footer class="w" style="padding:24px 20px 40px;color:var(--mute);font-size:14px">Fórmulas en <code>web/reglas.js</code>; comprobación en <code>web/verificar.mjs</code>. Los resultados dependen de los hechos ingresados.</footer>
+<script>
+// Reglas del repositorio leyes-chile-lean traducidas a JavaScript.
+// Cada función replica una definición Lean (se indica cuál). web/verificar.mjs
+// comprueba que dan los mismos valores que los teoremas y ejemplos de Lean.
+
+// ---- Fechas (Nucleo/Vigencia.lean, Nucleo/Plazos.lean) ----
+function dia0(anio, mes, dia) {            // Fecha.dia0 (días desde 1-1-1970)
+  return Math.round(Date.UTC(anio, mes - 1, dia) / 86400000);
+}
+function desdeDia0(n) {
+  const d = new Date(n * 86400000);
+  return { anio: d.getUTCFullYear(), mes: d.getUTCMonth() + 1, dia: d.getUTCDate() };
+}
+function diaSemana(n) { return (n + 3) % 7; } // 0 = lunes
+function esHabil(calendario, feriados, n) {   // esHabil
+  if (feriados.includes(n) || diaSemana(n) === 6) return false;
+  return calendario === "judicial" ? true : diaSemana(n) !== 5;
+}
+function sumarHabiles(calendario, feriados, d, k) { // sumarHabiles
+  while (k > 0) { d += 1; if (esHabil(calendario, feriados, d)) k -= 1; }
+  return d;
+}
+
+// ---- Indemnizaciones (Trabajo/Despido.lean) ----
+const CORTE_7_TRANSITORIO = dia0(1981, 8, 14);     // fechaCorte7Transitorio
+function aniosComputables(meses) {          // aniosComputables
+  return Math.floor(meses / 12) + (meses % 12 > 6 ? 1 : 0);
+}
+function baseCalculo(remuneracion, valorUF) { // baseCalculo (tope 90 UF)
+  return Math.min(remuneracion, 90 * valorUF);
+}
+function iasLegal({ meses, remuneracion, valorUF, ingreso }) { // iasLegal
+  if (meses < 12) return 0;
+  const sinTope = dia0(ingreso.anio, ingreso.mes, ingreso.dia) < CORTE_7_TRANSITORIO;
+  const anios = aniosComputables(meses);
+  return baseCalculo(remuneracion, valorUF) * (sinTope ? anios : Math.min(11, anios));
+}
+function sustitutivaAviso({ conAviso, remuneracion, valorUF }) { // sustitutivaAviso (art. 161)
+  return conAviso ? 0 : baseCalculo(remuneracion, valorUF);
+}
+
+// ---- Finiquito (Trabajo/Terminacion.lean) ----
+function venceFiniquito(calendario, feriados, separacion) { // venceFiniquito
+  return sumarHabiles(calendario, feriados, separacion, 10);
+}
+
+// ---- Impuesto único de segunda categoría (Renta/SegundaCategoria.lean) ----
+// x en décimas de UTM; devuelve impuesto × 1.000 (mismas unidades que Lean).
+const tramo = (x, a, b) => Math.max(0, Math.min(x, b) - a);
+function impuesto(x) {
+  return 40 * tramo(x, 135, 300) + 80 * tramo(x, 300, 500) + 135 * tramo(x, 500, 700) +
+    230 * tramo(x, 700, 900) + 304 * tramo(x, 900, 1200) + 350 * tramo(x, 1200, 3100) +
+    400 * Math.max(0, x - 3100);
+}
+function impuestoAgricola(x) { return 35 * Math.max(0, x - 100); }
+// En pesos: renta y UTM en pesos.
+function impuestoPesos(renta, utm) {
+  const x = renta * 10 / utm;                      // décimas de UTM (sin redondear)
+  return impuestoReal(x) * utm / 10000;
+}
+function impuestoReal(x) {                         // misma escala, con decimales
+  return 40 * tramo(x, 135, 300) + 80 * tramo(x, 300, 500) + 135 * tramo(x, 500, 700) +
+    230 * tramo(x, 700, 900) + 304 * tramo(x, 900, 1200) + 350 * tramo(x, 1200, 3100) +
+    400 * Math.max(0, x - 3100);
+}
+
+{
+const $=i=>document.getElementById(i),fmt=n=>"$"+Math.round(n).toLocaleString("es-CL");
+const fecha=s=>{const[a,m,d]=s.split("-").map(Number);return{anio:a,mes:m,dia:d}};
+const txt=d=>{const f=desdeDia0(d);return new Date(Date.UTC(f.anio,f.mes-1,f.dia)).toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})};
+const lines=(el,rows)=>{el.innerHTML="";for(const[k,v]of rows){const r=document.createElement("div"),a=document.createElement("span"),b=document.createElement("b");a.textContent=k;b.textContent=v;r.append(a,b);el.append(r)}};
+function despido(){const meses=+$("d-meses").value||0,rem=+$("d-rem").value||0,uf=+$("d-uf").value||1,ing=$("d-ingreso").value?fecha($("d-ingreso").value):{anio:2000,mes:1,dia:1};
+const ias=iasLegal({meses,remuneracion:rem,valorUF:uf,ingreso:ing}),av=sustitutivaAviso({conAviso:$("d-aviso").checked,remuneracion:rem,valorUF:uf});
+const anios=aniosComputables(meses),base=baseCalculo(rem,uf);
+$("d-total").innerHTML="";$("d-total").append(fmt(ias+av));const s=document.createElement("small");s.textContent="total por años de servicio y aviso";$("d-total").append(s);
+lines($("d-lines"),[["Años computables",String(anios)],["Base de cálculo (tope 90 UF)",fmt(base)],["Indemnización por años de servicio",fmt(ias)],["Sustitutiva del aviso",fmt(av)]]);
+$("d-warn").innerHTML="";if(meses<12){const w=document.createElement("p");w.className="warn";w.textContent="Con menos de 12 meses de servicio no hay indemnización por años de servicio.";$("d-warn").append(w)}}
+function finiquito(){if(!$("f-sep").value)return;const s=fecha($("f-sep").value),d=dia0(s.anio,s.mes,s.dia);
+const fer=$("f-fer").value.split(/\s+/).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x)).map(x=>{const f=fecha(x);return dia0(f.anio,f.mes,f.dia)});
+lines($("f-lines"),[["Lunes a sábado",txt(venceFiniquito("judicial",fer,d))],["Lunes a viernes",txt(venceFiniquito("administrativo",fer,d))]])}
+function renta(){const r=+$("r-renta").value||0,u=+$("r-utm").value||1,imp=impuestoPesos(r,u),agr=impuestoAgricola(r*10/u)*u/10000;
+$("r-imp").innerHTML="";$("r-imp").append(fmt(imp));const s=document.createElement("small");s.textContent=`impuesto mensual · ${(r/u).toLocaleString("es-CL",{maximumFractionDigits:2})} UTM`;$("r-imp").append(s);
+lines($("r-lines"),[["Tasa efectiva",r?(100*imp/r).toLocaleString("es-CL",{maximumFractionDigits:2})+" %":"0 %"],["Líquido después del impuesto",fmt(r-imp)],["Régimen de obreros agrícolas",fmt(agr)],["Diferencia (agrícola − general)",fmt(agr-imp)]])}
+for(const[f,fn]of[["fd",despido],["ff",finiquito],["fr",renta]]){$(f).addEventListener("input",fn);$(f).addEventListener("change",fn);$(f).addEventListener("submit",e=>e.preventDefault());fn()}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
