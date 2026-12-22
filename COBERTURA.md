@@ -32,7 +32,7 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 <details><summary>Artículos cubiertos</summary>
 
-- **19**: LeyesChile/Cruces/Constitucion.lean, LeyesChile/Cruces/Nacionalidad.lean
+- **19**: LeyesChile/Cruces/Constitucion.lean, LeyesChile/Cruces/Nacionalidad.lean, LeyesChile/Estructura/Constitucion.lean
 - **66**: LeyesChile/Constitucion/Quorums.lean
 - **92**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
 - **93**: LeyesChile/Jurisprudencia/TribunalConstitucional.lean
