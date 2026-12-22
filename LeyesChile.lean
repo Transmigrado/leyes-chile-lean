@@ -36,3 +36,4 @@ import LeyesChile.CodigoCivil.Sucesion
 import LeyesChile.Documentos.Finiquito
 import LeyesChile.Estructura.Constitucion
 import LeyesChile.Cruces.KarinFuero
+import LeyesChile.Cruces.SeguroCesantia52

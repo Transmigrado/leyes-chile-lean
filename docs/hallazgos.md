@@ -622,3 +622,14 @@ como antinomia).
 - **La lectura armónica siempre puede cumplirse:** aplicar la sanción es iniciar
   el desafuero dentro del plazo y pedir la separación provisional del art. 174.
   La ley no dice cuál rige.
+
+## Seguro de cesantía, art. 52 (`Cruces/SeguroCesantia52.lean`)
+
+- **El texto del art. 52 de la Ley 19.728 presupone la lectura literal del art. 13.**
+  Cuando el despido se declara injustificado, el art. 52 calcula los recargos
+  sobre la prestación directa del empleador más lo retirado de la cuenta por sus
+  cotizaciones. Con la imputación (lectura literal), esa suma es exactamente la
+  indemnización. Sin imputación (lectura de la Corte Suprema), excede la
+  indemnización en todo lo retirado: en el ejemplo, una base de $25.000.000 para
+  una indemnización de $22.000.000. La jurisprudencia de la Corte entra en
+  tensión con el texto de la misma ley.
