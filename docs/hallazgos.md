@@ -608,3 +608,17 @@ como antinomia).
 - **La reserva legal es lo que salva al art. 305:** sin la frase "salvo los casos
   en que la ley expresamente no permita negociar", sus dos prohibiciones de
   negociar serían posibles inconstitucionalidades.
+
+## Ley Karin frente al fuero (`Cruces/KarinFuero.lean`)
+
+- **El análisis estructural marca seis choques entre la obligación de despedir del
+  art. 211-E y prohibiciones de despedir** (arts. 161, 161 bis, 174, 201, 215 y
+  289). El más serio es el fuero.
+- **Con fuero, el art. 211-E puede ser imposible de cumplir al pie de la letra.**
+  El empleador debe aplicar la sanción (el despido por acoso) dentro de 15 días
+  desde el informe, pero a un trabajador con fuero sólo puede despedirlo con
+  autorización judicial previa. Si el juicio de desafuero dura más que el
+  plazo, ningún empleador cumple, aunque demande el mismo día.
+- **La lectura armónica siempre puede cumplirse:** aplicar la sanción es iniciar
+  el desafuero dentro del plazo y pedir la separación provisional del art. 174.
+  La ley no dice cuál rige.
