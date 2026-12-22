@@ -1,6 +1,9 @@
 -- Archivo generado por scripts/estructura.py. No editar a mano.
 import LeyesChile.Estructura.CodigoProcesalPenal.Libro1
 import LeyesChile.Estructura.CodigoProcesalPenal.Libro2
+import LeyesChile.Estructura.CodigoProcesalPenal.Libro3
+import LeyesChile.Estructura.CodigoProcesalPenal.Libro4
+import LeyesChile.Estructura.CodigoProcesalPenal.Transitorios
 import LeyesChile.Nucleo.Deontico
 
 /-!
@@ -16,7 +19,7 @@ namespace LeyesChile.Estructura.CodigoProcesalPenal
 
 open LeyesChile.Estructura
 
-def normas : List Norma := Libro1.normas ++ Libro2.normas
+def normas : List Norma := Libro1.normas ++ Libro2.normas ++ Libro3.normas ++ Libro4.normas ++ Transitorios.normas
 
 def vigentes0 : List String := ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "20-bis", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60"]
 def vigentes1 : List String := ["61", "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "76-bis", "77", "78", "78-bis", "78-ter", "79", "80", "81", "82", "83", "84", "85", "86", "87", "87-bis", "88", "89", "90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "100", "101", "102", "103", "103-bis", "104", "105", "106", "107", "108", "109", "109-bis", "109-ter", "110", "110-bis", "111", "112"]
@@ -36,7 +39,7 @@ theorem remisiones_rotas :
   native_decide
 
 /-- Pares de condiciones mutuamente excluyentes (fuentes/codigo-procesal-penal/vocabulario.json). -/
-def excluyentes : List (String × String) := []
+def excluyentes : List (String × String) := [("resolucion_de_tribunal_oral", "resolucion_de_juez_de_garantia"), ("resolucion_de_tribunal_oral", "resolucion_de_corte_de_apelaciones"), ("resolucion_de_tribunal_oral", "resolucion_de_ministro_de_corte_suprema"), ("resolucion_de_juez_de_garantia", "resolucion_de_corte_de_apelaciones"), ("resolucion_de_juez_de_garantia", "resolucion_de_ministro_de_corte_suprema"), ("resolucion_de_corte_de_apelaciones", "resolucion_de_ministro_de_corte_suprema")]
 
 def esperados0 : List (String × String × TipoConflicto) := [
     ("139", "141", TipoConflicto.especialidad),
@@ -47,6 +50,6 @@ def esperados : List (String × String × TipoConflicto) := esperados0
 theorem conflictos_candidatos : conflictos excluyentes normas = esperados := by
   native_decide
 
-theorem total_normas : normas.length = 387 := by native_decide
+theorem total_normas : normas.length = 534 := by native_decide
 
 end LeyesChile.Estructura.CodigoProcesalPenal

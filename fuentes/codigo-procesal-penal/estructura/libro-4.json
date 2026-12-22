@@ -1,0 +1,1789 @@
+[
+ {
+  "articulo": "388",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_simplificado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Faltas y simples delitos con pena requerida hasta presidio menor mínimo."
+   }
+  ]
+ },
+ {
+  "articulo": "389",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Supletoriamente rige el procedimiento ordinario."
+   }
+  ]
+ },
+ {
+  "articulo": "390",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "presentar_requerimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal presenta requerimiento ante el juez de garantía."
+   }
+  ]
+ },
+ {
+  "articulo": "391",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "cumplir_requisitos_de_requerimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido del requerimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "392",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "aplicar_procedimiento_monitorio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Faltas con multa: el juez puede acoger el requerimiento sin audiencia; reclamo en 15 días.",
+    "cantidad": "15 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "393",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "juez",
+    "conducta": "citar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia no antes de 20 ni después de 40 días.",
+    "cantidad": "40 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "393-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "requerir_en_flagrancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Falta o simple delito flagrante: requerimiento verbal en la audiencia de control."
+   }
+  ]
+ },
+ {
+  "articulo": "394",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "relatar_requerimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Relación del requerimiento e instancia a acuerdos."
+   }
+  ]
+ },
+ {
+  "articulo": "395",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "resolver_inmediatamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el imputado admite responsabilidad, sentencia inmediata sin exceder lo pedido."
+   }
+  ]
+ },
+ {
+  "articulo": "395-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "preparar_juicio_simplificado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no admite, se prepara el juicio en la misma audiencia."
+   }
+  ]
+ },
+ {
+  "articulo": "396",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "realizar_juicio_simplificado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juicio se realiza en la misma audiencia o en otra próxima."
+   }
+  ]
+ },
+ {
+  "articulo": "397",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "penar_reiteracion_de_faltas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "351"
+    ],
+    "resumen": "Reiteración de faltas: reglas del art. 351."
+   }
+  ]
+ },
+ {
+  "articulo": "398",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "suspender_condena_por_falta",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-18216"
+    ],
+    "resumen": "Suspende la pena por seis meses; no se acumula con sustitutivas.",
+    "cantidad": "6 meses"
+   }
+  ]
+ },
+ {
+  "articulo": "399",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "interponer_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra la sentencia sólo procede la nulidad."
+   }
+  ]
+ },
+ {
+  "articulo": "400",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "victima",
+    "conducta": "interponer_querella_privada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acción privada: sólo con querella del habilitado."
+   }
+  ]
+ },
+ {
+  "articulo": "401",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "sobreseer_por_desistimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El desistimiento produce sobreseimiento definitivo y costas."
+   }
+  ]
+ },
+ {
+  "articulo": "402",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "declarar_abandono",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inasistencia o 30 días de inactividad: abandono de la acción privada.",
+    "cantidad": "30 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "403",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:partes",
+    "conducta": "comparecer_con_apoderado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Querellante y querellado pueden comparecer por apoderado."
+   }
+  ]
+ },
+ {
+  "articulo": "404",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "llamar_a_conciliacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al inicio, el juez insta a un acuerdo; en injurias, puede haber explicaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "405",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Supletoriamente rige el procedimiento simplificado."
+   }
+  ]
+ },
+ {
+  "articulo": "406",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_procedimiento_abreviado",
+    "condiciones": [
+     "acepta_hechos"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procede si el fiscal pide hasta 10 años de presidio mayor mínimo y el imputado acepta los hechos.",
+    "cantidad": "10 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "407",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_abreviado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Desde la formalización hasta la audiencia de preparación."
+   }
+  ]
+ },
+ {
+  "articulo": "408",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:querellante",
+    "conducta": "oponerse_al_abreviado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El querellante sólo se opone por calificación o participación distinta."
+   }
+  ]
+ },
+ {
+  "articulo": "409",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "verificar_consentimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez verifica que el acusado consiente libremente."
+   }
+  ]
+ },
+ {
+  "articulo": "410",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "aceptar_abreviado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acepta si los antecedentes son suficientes y el consentimiento libre."
+   }
+  ]
+ },
+ {
+  "articulo": "411",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "debatir_en_abreviado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Debate breve tras la aceptación."
+   }
+  ]
+ },
+ {
+  "articulo": "411-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "ministerio_publico",
+    "conducta": "abandonar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sanciones al fiscal que no asiste."
+   }
+  ]
+ },
+ {
+  "articulo": "412",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "juez",
+    "conducta": "imponer_pena_superior_a_la_requerida",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No puede imponer pena superior a la requerida; no condena sólo por la aceptación; no impide sustitutivas."
+   }
+  ]
+ },
+ {
+  "articulo": "413",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "cumplir_requisitos_de_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido de la sentencia del abreviado."
+   }
+  ]
+ },
+ {
+  "articulo": "414",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_juez_de_garantia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia del abreviado es apelable en ambos efectos."
+   }
+  ]
+ },
+ {
+  "articulo": "415",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Supletoriamente rigen las normas del procedimiento ordinario."
+   }
+  ]
+ },
+ {
+  "articulo": "415-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_comiso_sin_condena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Procedimiento de comiso sin condena previa."
+   }
+  ]
+ },
+ {
+  "articulo": "415-ter",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "requerir_comiso_sin_condena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal presenta requerimiento de comiso."
+   }
+  ]
+ },
+ {
+  "articulo": "415-quater",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "cumplir_requisitos_de_requerimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido del requerimiento de comiso."
+   }
+  ]
+ },
+ {
+  "articulo": "415-quinquies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "citar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia especial de comiso."
+   }
+  ]
+ },
+ {
+  "articulo": "415-sexies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "conducir_audiencia_de_comiso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Desarrollo de la audiencia de comiso."
+   }
+  ]
+ },
+ {
+  "articulo": "415-septies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "cumplir_requisitos_de_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido de la sentencia de comiso."
+   }
+  ]
+ },
+ {
+  "articulo": "415-octies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "interponer_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra la sentencia de comiso procede la nulidad."
+   }
+  ]
+ },
+ {
+  "articulo": "415-nonies",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "ejecutar_comiso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El comiso se ejecuta conforme al art. 468 bis."
+   }
+  ]
+ },
+ {
+  "articulo": "416",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_desafuero",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Antes de acusar a un aforado, se pide el desafuero a la Corte de Apelaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "417",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "informar_detencion_de_aforado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Aforado detenido en flagrancia: se informa a la Corte."
+   }
+  ]
+ },
+ {
+  "articulo": "418",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_corte_de_apelaciones"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La resolución sobre el desafuero es apelable ante la Corte Suprema."
+   }
+  ]
+ },
+ {
+  "articulo": "419",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "comunicar_desafuero",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Desafuero de parlamentarios: se comunica a la Cámara respectiva."
+   }
+  ]
+ },
+ {
+  "articulo": "420",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "formar_causa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con desafuero, sigue el procedimiento ordinario."
+   }
+  ]
+ },
+ {
+  "articulo": "421",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "sobreseer_definitivamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin desafuero, sobreseimiento definitivo respecto del aforado."
+   }
+  ]
+ },
+ {
+  "articulo": "422",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "continuar_respecto_de_otros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sigue el procedimiento contra los no aforados."
+   }
+  ]
+ },
+ {
+  "articulo": "423",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_reglas_de_desafuero",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se aplica a los demás aforados."
+   }
+  ]
+ },
+ {
+  "articulo": "424",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:querella_de_capitulos",
+    "conducta": "querella_de_capitulos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Responsabilidad penal de jueces y fiscales por actos funcionarios."
+   }
+  ]
+ },
+ {
+  "articulo": "425",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_admisibilidad_de_capitulos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Antes de acusar, se pide a la Corte la admisibilidad de los capítulos."
+   }
+  ]
+ },
+ {
+  "articulo": "426",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "informar_detencion_de_aforado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Juez o fiscal detenido en flagrancia: se informa a la Corte."
+   }
+  ]
+ },
+ {
+  "articulo": "427",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_corte_de_apelaciones"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La resolución es apelable ante la Corte Suprema."
+   }
+  ]
+ },
+ {
+  "articulo": "428",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:juez_querellado",
+    "conducta": "quedar_suspendido",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Admitidos los capítulos, el juez queda suspendido."
+   }
+  ]
+ },
+ {
+  "articulo": "429",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "sobreseer_definitivamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Inadmisibles los capítulos, sobreseimiento definitivo."
+   }
+  ]
+ },
+ {
+  "articulo": "430",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "continuar_respecto_de_otros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sigue contra los no aforados."
+   }
+  ]
+ },
+ {
+  "articulo": "431",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_extradicion_activa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extradición activa por delitos con pena superior a un año.",
+    "cantidad": "1 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "432",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "formalizar_a_ausente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El ausente es representado por un defensor."
+   }
+  ]
+ },
+ {
+  "articulo": "433",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "citar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte fija audiencia sobre la extradición."
+   }
+  ]
+ },
+ {
+  "articulo": "434",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_detencion_previa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Detención previa del imputado en el extranjero."
+   }
+  ]
+ },
+ {
+  "articulo": "435",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "resolver_extradicion_activa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte resuelve si procede la extradición."
+   }
+  ]
+ },
+ {
+  "articulo": "436",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "remitir_al_ministerio_de_relaciones_exteriores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acogida, se remite al Ministerio de Relaciones Exteriores."
+   }
+  ]
+ },
+ {
+  "articulo": "437",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:ministerio_de_relaciones_exteriores",
+    "conducta": "tramitar_extradicion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Legaliza y traduce la solicitud."
+   }
+  ]
+ },
+ {
+  "articulo": "438",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "devolver_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Improcedente la extradición, se devuelven los antecedentes."
+   }
+  ]
+ },
+ {
+  "articulo": "439",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "continuar_respecto_de_otros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sigue el procedimiento contra los imputados presentes."
+   }
+  ]
+ },
+ {
+  "articulo": "440",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "tramitar_extradicion_pasiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extradición pasiva a solicitud de un país extranjero."
+   }
+  ]
+ },
+ {
+  "articulo": "441",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "designar_ministro",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un ministro de la Corte Suprema conoce en primera instancia."
+   }
+  ]
+ },
+ {
+  "articulo": "442",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "decretar_detencion_previa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Detención previa antes de la solicitud formal."
+   }
+  ]
+ },
+ {
+  "articulo": "443",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "representar_estado_requirente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El ministerio público representa al Estado requirente."
+   }
+  ]
+ },
+ {
+  "articulo": "444",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "rendir_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Prueba del Estado requirente y del imputado."
+   }
+  ]
+ },
+ {
+  "articulo": "445",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "declarar_como_defensa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El imputado puede declarar en la audiencia."
+   }
+  ]
+ },
+ {
+  "articulo": "446",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "ordenar_prision_preventiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Prisión preventiva en la extradición pasiva."
+   }
+  ]
+ },
+ {
+  "articulo": "447",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "modificar_cautelares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las cautelares pueden modificarse."
+   }
+  ]
+ },
+ {
+  "articulo": "448",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "conducir_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia pública de extradición."
+   }
+  ]
+ },
+ {
+  "articulo": "449",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "conceder_extradicion",
+    "condiciones": [
+     "delito_extraditable",
+     "antecedentes_suficientes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se concede si hay delito extraditable, no prescrito y con antecedentes suficientes."
+   }
+  ]
+ },
+ {
+  "articulo": "450",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_ministro_de_corte_suprema"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia es apelable ante la Corte Suprema."
+   }
+  ]
+ },
+ {
+  "articulo": "451",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "comunicar_extradicion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ejecutoriada, se pone al extraditado a disposición del Estado requirente."
+   }
+  ]
+ },
+ {
+  "articulo": "452",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "liberar_al_imputado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Denegada la extradición, se pone en libertad al imputado."
+   }
+  ]
+ },
+ {
+  "articulo": "453",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "sobreseer_definitivamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Desistimiento del Estado requirente: sobreseimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "454",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "imputado",
+    "conducta": "consentir_extradicion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extradición simplificada con consentimiento del requerido."
+   }
+  ]
+ },
+ {
+  "articulo": "455",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_medida_de_seguridad",
+    "condiciones": [
+     "enajenacion_mental",
+     "riesgo_de_dano"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sólo se aplica medida de seguridad al enajenado mental que cometió un hecho típico y antijurídico con riesgo."
+   }
+  ]
+ },
+ {
+  "articulo": "456",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Supletoriamente rigen las normas del Libro Segundo."
+   }
+  ]
+ },
+ {
+  "articulo": "457",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "imponer_medida_de_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Internación o custodia y tratamiento."
+   }
+  ]
+ },
+ {
+  "articulo": "458",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "pedir_informe_psiquiatrico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante sospecha de enajenación mental se pide informe psiquiátrico."
+   }
+  ]
+ },
+ {
+  "articulo": "459",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:curador",
+    "conducta": "ejercer_derechos_del_imputado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El curador ejerce los derechos del imputado."
+   }
+  ]
+ },
+ {
+  "articulo": "460",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "requerir_medida_de_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal requiere medida de seguridad o sobreseimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "461",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "requerir_medida_de_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Requerimiento de medidas de seguridad."
+   }
+  ]
+ },
+ {
+  "articulo": "462",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "resolver_requerimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez declara si el sujeto es enajenado mental."
+   }
+  ]
+ },
+ {
+  "articulo": "463",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_reglas_especiales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reglas especiales: sin juicio abreviado, sin audiencia pública."
+   }
+  ]
+ },
+ {
+  "articulo": "464",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "ordenar_internacion_provisional",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Internación provisional como cautelar."
+   }
+  ]
+ },
+ {
+  "articulo": "465",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "suspender_procedimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si el imputado cae en enajenación mental, se suspende el procedimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "466",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:intervinientes",
+    "conducta": "intervenir_en_la_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En la ejecución sólo intervienen el fiscal, el imputado y su defensor."
+   }
+  ]
+ },
+ {
+  "articulo": "467",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "ejecutar_sentencias_penales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La ejecución se rige por el Código y las leyes especiales."
+   }
+  ]
+ },
+ {
+  "articulo": "468",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "estado",
+    "conducta": "ejecutar_sentencia_no_ejecutoriada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las condenas sólo se cumplen ejecutoriadas."
+   }
+  ]
+ },
+ {
+  "articulo": "468-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "ejecutar_comiso_de_ganancias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ejecución del comiso de ganancias."
+   }
+  ]
+ },
+ {
+  "articulo": "469",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "destinar_especies_decomisadas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Destino de dineros y especies decomisados."
+   }
+  ]
+ },
+ {
+  "articulo": "470",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "estado",
+    "conducta": "rematar_especies_no_reclamadas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Especies no reclamadas en seis meses se rematan o destruyen.",
+    "cantidad": "6 meses"
+   }
+  ]
+ },
+ {
+  "articulo": "471",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "informar_especies",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En junio de cada año se informan las especies en custodia."
+   }
+  ]
+ },
+ {
+  "articulo": "472",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "ejecutar_decision_civil",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La ejecución civil sigue el Código de Procedimiento Civil."
+   }
+  ]
+ },
+ {
+  "articulo": "473",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "revisar_sentencia_firme",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Revisión de condenas firmes por causales taxativas."
+   }
+  ]
+ },
+ {
+  "articulo": "474",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "pedir_revision",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La revisión puede pedirse en cualquier tiempo."
+   }
+  ]
+ },
+ {
+  "articulo": "475",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "fundar_revision",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La solicitud expresa la causal y acompaña los documentos."
+   }
+  ]
+ },
+ {
+  "articulo": "476",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "probar_por_testigos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los hechos de la revisión no pueden probarse por testigos."
+   }
+  ]
+ },
+ {
+  "articulo": "477",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "suspender_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La revisión no suspende la sentencia."
+   }
+  ]
+ },
+ {
+  "articulo": "478",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "anular_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acogida, se anula la sentencia y puede ordenarse nuevo juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "479",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "condenado",
+    "conducta": "obtener_indemnizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Absuelto en la revisión, devolución de multas y derecho a indemnización."
+   }
+  ]
+ },
+ {
+  "articulo": "480",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "informar_revision",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En un nuevo juicio se informa la revisión."
+   }
+  ]
+ },
+ {
+  "articulo": "481",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "extender_medida_de_seguridad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La medida de seguridad no excede la pena que se habría impuesto o la pena mínima probable, según la lectura."
+   }
+  ]
+ },
+ {
+  "articulo": "482",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "tratar_demencia_sobreviniente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Condenado que cae en enajenación mental: internación."
+   }
+  ]
+ },
+ {
+  "articulo": "483",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_codigo_a_hechos_anteriores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Código sólo se aplica a hechos posteriores a su vigencia."
+   }
+  ]
+ },
+ {
+  "articulo": "484",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "entrar_en_vigencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Vigencia gradual por regiones."
+   }
+  ]
+ },
+ {
+  "articulo": "485",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "entrar_en_vigencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hechos en el extranjero: desde la vigencia en la Región Metropolitana."
+   }
+  ]
+ }
+]

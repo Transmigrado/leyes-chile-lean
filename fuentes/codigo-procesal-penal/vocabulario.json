@@ -1,0 +1,31 @@
+{
+  "_descripcion": "Normalización del vocabulario de la lectura estructural del Código Procesal Penal. 'excluyentes': pares de condiciones que no pueden darse a la vez (una resolución tiene un solo tribunal de origen).",
+  "conductas": {},
+  "condiciones": {},
+  "excluyentes": [
+    [
+      "resolucion_de_tribunal_oral",
+      "resolucion_de_juez_de_garantia"
+    ],
+    [
+      "resolucion_de_tribunal_oral",
+      "resolucion_de_corte_de_apelaciones"
+    ],
+    [
+      "resolucion_de_tribunal_oral",
+      "resolucion_de_ministro_de_corte_suprema"
+    ],
+    [
+      "resolucion_de_juez_de_garantia",
+      "resolucion_de_corte_de_apelaciones"
+    ],
+    [
+      "resolucion_de_juez_de_garantia",
+      "resolucion_de_ministro_de_corte_suprema"
+    ],
+    [
+      "resolucion_de_corte_de_apelaciones",
+      "resolucion_de_ministro_de_corte_suprema"
+    ]
+  ]
+}

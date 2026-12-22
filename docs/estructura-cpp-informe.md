@@ -3,8 +3,8 @@
 Generado por `NORMA=codigo-procesal-penal scripts/estructura.py generar`. Verificado en Lean por
 `LeyesChile/Estructura/CodigoProcesalPenal.lean`.
 
-- Artículos leídos: **387**
-- Normas extraídas: **387**
+- Artículos leídos: **534**
+- Normas extraídas: **534**
 - Conflictos deónticos candidatos: **2** (0 antinomias, 1 resueltos por especialidad, 1 solapamientos)
 - Remisiones a artículos inexistentes o derogados: **0**
 
@@ -12,48 +12,48 @@ Generado por `NORMA=codigo-procesal-penal scripts/estructura.py generar`. Verifi
 
 | Clase | Artículos |
 |---|---:|
-| procedimental | 171 |
-| deontico | 159 |
-| computable | 33 |
-| organico | 10 |
-| definicion | 10 |
-| remision | 4 |
+| procedimental | 252 |
+| deontico | 195 |
+| computable | 49 |
+| remision | 15 |
+| organico | 12 |
+| definicion | 11 |
 
 ## Modalidades
 
 | Modalidad | Normas |
 |---|---:|
-| obligacion | 128 |
-| permiso | 97 |
-| derecho | 39 |
-| otra | 36 |
-| prohibicion | 33 |
-| plazo | 21 |
-| competencia | 10 |
-| definicion | 10 |
-| sancion | 6 |
-| nulidad | 4 |
+| obligacion | 174 |
+| permiso | 116 |
+| otra | 79 |
+| derecho | 49 |
+| prohibicion | 45 |
+| plazo | 32 |
+| competencia | 12 |
+| definicion | 11 |
+| sancion | 7 |
+| nulidad | 6 |
 | presuncion | 3 |
 
 ## Sujetos más regulados
 
 | Sujeto | Normas |
 |---|---:|
-| tribunal | 102 |
-| ministerio_publico | 73 |
-| juez | 51 |
-| otro:intervinientes | 31 |
-| imputado | 22 |
+| tribunal | 140 |
+| ministerio_publico | 91 |
+| juez | 71 |
+| otro:intervinientes | 59 |
+| estado | 27 |
+| imputado | 24 |
 | otro:policia | 21 |
-| estado | 15 |
-| victima | 11 |
-| otro:querellante | 11 |
+| otro:corte_suprema | 13 |
+| victima | 12 |
+| otro:querellante | 12 |
 | otro:testigo | 11 |
+| otro:corte_de_apelaciones | 8 |
 | defensor | 5 |
 | otro:funcionarios | 3 |
-| otro:cualquier_persona | 2 |
-| otro:denunciante | 2 |
-| otro:establecimientos_de_salud | 2 |
+| condenado | 2 |
 
 ## Conflictos deónticos candidatos
 
@@ -87,3 +87,4 @@ Ninguna.
 | Norma | Remisiones |
 |---|---:|
 | codigo-penal | 2 |
+| ley-18216 | 1 |

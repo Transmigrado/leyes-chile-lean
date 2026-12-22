@@ -1,0 +1,18 @@
+[
+ {
+  "articulo": "t1",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_penas_entre_procedimientos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reglas de penas para tribunales con distintos procedimientos."
+   }
+  ]
+ }
+]

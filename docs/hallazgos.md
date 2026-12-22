@@ -814,3 +814,15 @@ Si concurren atenuantes y agravantes a la vez, el validador lo informa como
   protección de agentes e informantes) vienen todos con el identificador `226`:
   27 artículos distintos comparten un id. La lectura del Libro II cubre por eso 208
   ids para 234 artículos, y esas normas quedan resumidas en una sola entrada.
+- **Libros III y IV y transitorio:** con ellos la lectura estructural del Código
+  Procesal Penal queda completa: 534 normas, sin remisiones rotas. Una primera
+  versión mostraba siete antinomias entre el art. 364 ("son inapelables las
+  resoluciones del tribunal de juicio oral") y las normas que conceden apelación.
+  Eran un artefacto del modelo: se resolvieron anotando el tribunal de origen de
+  cada resolución, como condiciones mutuamente excluyentes
+  (`fuentes/codigo-procesal-penal/vocabulario.json`).
+- **Medidas de seguridad (art. 481):** la medida no puede extenderse "más allá de la
+  sanción … que hubiere podido imponérsele o del tiempo que correspondiere a la
+  pena mínima probable". El texto no dice si las dos referencias son alternativas
+  según la etapa o si rige la menor. Queda como pregunta abierta para la revisión
+  jurídica.

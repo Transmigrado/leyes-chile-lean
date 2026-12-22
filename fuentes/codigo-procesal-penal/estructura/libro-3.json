@@ -1,0 +1,594 @@
+[
+ {
+  "articulo": "352",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "recurrir",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden recurrir el ministerio público y los intervinientes agraviados, sólo por los medios legales."
+   }
+  ]
+ },
+ {
+  "articulo": "353",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "recurrir",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Aumento de plazos si el tribunal funcionó fuera de su asiento."
+   }
+  ]
+ },
+ {
+  "articulo": "354",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "renunciar_recursos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los recursos pueden renunciarse o desistirse; el defensor necesita mandato expreso."
+   }
+  ]
+ },
+ {
+  "articulo": "355",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "suspender_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El recurso no suspende la ejecución, salvo norma en contrario."
+   }
+  ]
+ },
+ {
+  "articulo": "356",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "suspender_vista_por_integracion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No se suspende la vista por falta de integración del tribunal."
+   }
+  ]
+ },
+ {
+  "articulo": "357",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "suspender_vista",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La vista sólo se suspende por las causales de este artículo."
+   }
+  ]
+ },
+ {
+  "articulo": "358",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "conocer_en_audiencia_publica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Vista en audiencia pública; la inasistencia del recurrente lo deja desierto."
+   }
+  ]
+ },
+ {
+  "articulo": "359",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "rendir_prueba_en_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En el recurso de nulidad puede rendirse prueba sobre la causal."
+   }
+  ]
+ },
+ {
+  "articulo": "360",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "exceder_lo_pedido",
+    "condiciones": [
+     "recurre_solo_el_imputado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal se pronuncia sólo sobre lo pedido; reforma en perjuicio prohibida."
+   }
+  ]
+ },
+ {
+  "articulo": "361",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_supletoriamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Supletoriamente rigen las reglas del juicio oral."
+   }
+  ]
+ },
+ {
+  "articulo": "362",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "reponer",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reposición de resoluciones fuera de audiencia dentro de tres días.",
+    "cantidad": "3 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "363",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "reponer",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La reposición en audiencia se plantea apenas dictada la resolución."
+   }
+  ]
+ },
+ {
+  "articulo": "364",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_tribunal_oral"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las resoluciones del tribunal de juicio oral son inapelables."
+   }
+  ]
+ },
+ {
+  "articulo": "365",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_juez_de_garantia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La apelación se interpone ante el mismo juez."
+   }
+  ]
+ },
+ {
+  "articulo": "366",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Apelación dentro de cinco días.",
+    "cantidad": "5 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "367",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_juez_de_garantia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Por escrito, con fundamentos y peticiones concretas."
+   }
+  ]
+ },
+ {
+  "articulo": "368",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "suspender_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La apelación se concede en el solo efecto devolutivo."
+   }
+  ]
+ },
+ {
+  "articulo": "369",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "recurrir_de_hecho",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Recurso de hecho si la apelación se deniega o concede mal, dentro de tres días.",
+    "cantidad": "3 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "370",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar",
+    "condiciones": [
+     "resolucion_de_juez_de_garantia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Son apelables las resoluciones del juez de garantía que terminan o suspenden más de 30 días, y las que la ley señala."
+   }
+  ]
+ },
+ {
+  "articulo": "371",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "remitir_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Concedida la apelación, se remiten copias al tribunal de alzada."
+   }
+  ]
+ },
+ {
+  "articulo": "372",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "interponer_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Nulidad dentro de 15 días; un día más por cada dos sobre cinco de juicio; máximo 30.",
+    "cantidad": "30 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "373",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "nulidad",
+    "sujeto": "tribunal",
+    "conducta": "anular_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Causales: infracción sustancial de garantías o errónea aplicación del derecho."
+   }
+  ]
+ },
+ {
+  "articulo": "374",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "nulidad",
+    "sujeto": "tribunal",
+    "conducta": "anular_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Motivos absolutos de nulidad."
+   }
+  ]
+ },
+ {
+  "articulo": "375",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "anular_por_defecto_no_esencial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Errores que no influyen en lo dispositivo no causan nulidad."
+   }
+  ]
+ },
+ {
+  "articulo": "376",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:corte_suprema",
+    "conducta": "conocer_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte Suprema conoce la causal de garantías; las Cortes de Apelaciones, las demás."
+   }
+  ]
+ },
+ {
+  "articulo": "377",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "preparar_recurso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Vicios de procedimiento deben reclamarse oportunamente."
+   }
+  ]
+ },
+ {
+  "articulo": "378",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "fundar_recurso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El escrito expresa fundamentos y peticiones concretas."
+   }
+  ]
+ },
+ {
+  "articulo": "379",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "suspender_ejecucion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La nulidad suspende los efectos de la sentencia condenatoria."
+   }
+  ]
+ },
+ {
+  "articulo": "380",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "declarar_admisibilidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal a quo revisa plazo y agravio."
+   }
+  ]
+ },
+ {
+  "articulo": "381",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "remitir_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se remiten sentencia, registros y escrito."
+   }
+  ]
+ },
+ {
+  "articulo": "382",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "adherir_al_recurso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cinco días ante la Corte para fijar domicilio, adherir u observar.",
+    "cantidad": "5 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "383",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "declarar_admisibilidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal ad quem se pronuncia en cuenta sobre la admisibilidad."
+   }
+  ]
+ },
+ {
+  "articulo": "384",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "fallar_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La Corte falla dentro de 20 días desde la vista.",
+    "cantidad": "20 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "385",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "dictar_sentencia_de_reemplazo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede anular sólo la sentencia y dictar la de reemplazo."
+   }
+  ]
+ },
+ {
+  "articulo": "386",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:corte_de_apelaciones",
+    "conducta": "ordenar_nuevo_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Anulado el juicio, nuevo juicio ante tribunal no inhabilitado."
+   }
+  ]
+ },
+ {
+  "articulo": "387",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "recurrir_contra_nulidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contra el fallo de nulidad no hay recurso; tampoco contra la sentencia del nuevo juicio, salvo absolución previa."
+   }
+  ]
+ }
+]
