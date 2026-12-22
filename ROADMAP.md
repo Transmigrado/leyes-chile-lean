@@ -112,6 +112,6 @@ se resuelve por especialidad ni por fecha, sino a su favor.
 ## Fase 6 — Validación y difusión
 
 - [ ] Revisión de las formalizaciones por un abogado laboralista
-- [ ] Contrastar hallazgos con dictámenes de la Dirección del Trabajo
+- [x] Contrastar hallazgos con dictámenes de la Dirección del Trabajo (`docs/contraste-dt.md`; quedan fuentes secundarias por confirmar)
 - [ ] Informe o paper de hallazgos
 - [ ] Sitio web: calculadoras verificadas generadas desde el código Lean
