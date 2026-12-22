@@ -132,3 +132,12 @@ sean sus condiciones: la especialidad sólo se aplica entre normas del mismo
 rango. `posibleInconstitucionalidad` marca los conflictos de jerarquía en que
 una de las normas es constitucional. En el JSON estructural, el campo opcional
 `"rango"` tiene el mismo significado.
+
+## Trazabilidad de versiones
+
+`fuentes/trazabilidad.json` guarda, para cada artículo formalizado (anotado con
+`@fuente`), la `fechaVersion` del texto de la BCN con que se formalizó. En cada
+importación semanal, `scripts/cobertura.py` compara esa fecha con la del texto
+recién importado y, si una reforma cambió el artículo, lo lista en
+`COBERTURA.md` bajo "Artículos formalizados cuyo texto cambió desde entonces".
+Después de revisar el módulo se ejecuta `python scripts/cobertura.py --registrar`.

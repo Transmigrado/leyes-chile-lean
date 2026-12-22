@@ -35,6 +35,16 @@ def anotaciones() -> dict[str, dict[str, list[str]]]:
     return res
 
 
+TRAZA = RAIZ / "fuentes" / "trazabilidad.json"
+
+
+def cargar_traza() -> dict[str, dict[str, str]]:
+    """norma -> artículo -> fechaVersion del texto con que se formalizó."""
+    if TRAZA.exists():
+        return json.loads(TRAZA.read_text(encoding="utf-8"))
+    return {}
+
+
 def barra(p: float, ancho: int = 20) -> str:
     llenos = round(p * ancho)
     return "█" * llenos + "░" * (ancho - llenos)
@@ -43,6 +53,9 @@ def barra(p: float, ancho: int = 20) -> str:
 def main() -> int:
     normas = json.loads((RAIZ / "fuentes" / "normas.json").read_text(encoding="utf-8"))
     hechas = anotaciones()
+    traza = cargar_traza()
+    actualizar = "--registrar" in sys.argv
+    cambiados_total: list[str] = []
     lineas = [
         "# Cobertura",
         "",
@@ -97,6 +110,22 @@ def main() -> int:
             lineas.append(f"| {libro} | {t} | {c1} `{barra(c1 / t if t else 0, 10)}` | {c} `{barra(c / t if t else 0, 10)}` |")
         lineas.append("")
 
+        # Trazabilidad: versión del texto con que se formalizó cada artículo.
+        version = {a["id"]: a.get("fechaVersion", "") for a in vigentes}
+        tn = traza.setdefault(nid, {})
+        cambiados = []
+        for aid in sorted(cubiertos):
+            if aid not in tn or actualizar:
+                tn[aid] = version.get(aid, "")
+            elif tn[aid] != version.get(aid, ""):
+                cambiados.append(f"{aid} ({tn[aid]} → {version.get(aid, '')})")
+        if cambiados:
+            cambiados_total += [f"{nid}:{c}" for c in cambiados]
+            lineas.append("**Artículos formalizados cuyo texto cambió desde entonces** "
+                          "(revisar el módulo y luego ejecutar `cobertura.py --registrar`): "
+                          + ", ".join(cambiados))
+            lineas.append("")
+
         desconocidos = sorted(set(anotados) - ids)
         if desconocidos:
             lineas.append("Anotaciones que no coinciden con ningún artículo vigente "
@@ -111,6 +140,8 @@ def main() -> int:
             lineas.append("</details>")
             lineas.append("")
 
+    TRAZA.write_text(json.dumps(traza, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+                     encoding="utf-8")
     (RAIZ / "COBERTURA.md").write_text("\n".join(lineas), encoding="utf-8")
     print("\n".join(lineas[:12]))
     return 0

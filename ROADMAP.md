@@ -11,7 +11,7 @@ cobertura actualizada.
 - [x] **0.1 Importador BCN (Ley Chile).** Script que descarga el texto y las
       versiones históricas de una norma y lo guarda en `fuentes/<norma>/<artículo>.md`
       con fecha de versión. Corre en GitHub Actions o en local.
-- [ ] **0.2 Trazabilidad.** Cada `Regla` y cada definición apunta a norma, artículo,
+- [x] **0.2 Trazabilidad.** (`fuentes/trazabilidad.json`: versión del texto con que se formalizó cada artículo; `COBERTURA.md` avisa si cambia) Cada `Regla` y cada definición apunta a norma, artículo,
       inciso y versión. Convención actual: `-- @fuente codigo-trabajo: 161, 163, t7` por módulo; falta
       bajar al nivel de inciso y versión.
 - [x] **0.3 Medidor de cobertura.** Script que cruza `fuentes/` con las anotaciones
@@ -32,7 +32,7 @@ cobertura actualizada.
 
 - [x] **Lectura estructural (nivel 1) de los 717 artículos vigentes** del Código del Trabajo
 - [x] **Normalizar conductas** entre libros y repetir el análisis de conflictos
-- [ ] Recuperar los artículos cortados en la fuente (38, 40 bis E, 152 ter D, 156)
+- [ ] Recuperar los artículos cortados en la fuente (38, 40 bis E, 152 ter D, 156). Verificado: el XML de la BCN viene cortado; el art. 38 completo está en el sitio de la SUSESO
 
 ## Fase 1 — Código del Trabajo, Libro I: contrato individual
 
