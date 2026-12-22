@@ -648,3 +648,24 @@ como antinomia).
 - **Los grados de las penas menores no son iguales:** 480, 555 y 730 días, mientras
   los de las penas mayores duran 5 años cada uno. Bajar un grado no equivale a
   restar un tiempo fijo.
+
+## Derecho penal: determinación de la pena (`Penal/Determinacion.lean`)
+
+Arts. 67, 68 y 68 bis del Código Penal, en la escala de presidio, reclusión y
+prisión. La compensación racional de atenuantes y agravantes es una valoración
+del tribunal y queda fuera del modelo.
+
+- **Una pena más grave puede terminar en menos días.** Con dos atenuantes, un
+  marco de presidio menor en sus grados medio a máximo puede bajar hasta 21 días
+  de prisión (el art. 68 permite bajar tres grados), mientras el marco más leve de
+  presidio menor en su grado medio sólo baja hasta 41 días (el art. 67 permite
+  dos).
+- **Leído literalmente, dos agravantes pueden dejar una pena menor que una sola.**
+  Con una agravante, los arts. 67 y 68 excluyen la parte baja del marco; con dos o
+  más, el texto sólo permite subir un grado y no excluye nada. En el marco de
+  presidio menor medio a máximo, el piso pasa de 3 años y 1 día (una agravante) a
+  541 días (dos). Con la lectura sistemática no ocurre.
+- **Asimetría:** las atenuantes pueden bajar la pena hasta tres grados; las
+  agravantes, subirla uno.
+- En los marcos de la escala entre los grados 3 y 8, ninguna combinación sin
+  compensación saca la pena de la escala ni deja un piso por sobre el techo.
