@@ -220,11 +220,11 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-12-18
 - **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 6 de 608 (1.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 10 de 608 (1.6%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 6 `█░░░░░░░░░` |
+| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 10 `█░░░░░░░░░` |
 | Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 
@@ -235,6 +235,10 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **59**: LeyesChile/Penal/Penas.lean
 - **67**: LeyesChile/Penal/Determinacion.lean
 - **68**: LeyesChile/Penal/Determinacion.lean
+- **94**: LeyesChile/Penal/Prescripcion.lean
+- **96**: LeyesChile/Penal/Prescripcion.lean
+- **100**: LeyesChile/Penal/Prescripcion.lean
+- **103**: LeyesChile/Penal/Prescripcion.lean
 - **68-bis**: LeyesChile/Penal/Determinacion.lean
 
 </details>

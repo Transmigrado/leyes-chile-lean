@@ -1,8 +1,11 @@
 norma ley-consumidor (idNorma 61438, idLey None)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=61438 -> 299332 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
-raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '61438', 'esTratado': 'no tratado', 'fechaVersion': '2021-04-20', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
-hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion', 'Anexos']
-tipos de parte: {'Título': 7, 'Artículo': 148, 'Párrafo': 14, 'Disposición Transitoria': 1}
-articulos extraidos: 148
-ids repetidos: ['12', '15', '16', '17', '24', '25', '28', '39', '50', '53', '54', '55', '56']
-primeros ids: ['1', '2', '2-bis', '3', '3-bis', '3-ter', '4', '5', '6', '7', '8', '9', '10', '11', '11-bis', '11-ter', '12', '12', '12', '13', '14', '15', '15', '15', '15', '16', '16', '16', '17', '17', '17', '17', '17', '17', '17', '17', '17', '17', '17', '17']
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=61438 -> error <HTTPError 401: 'Unauthorized'>
+NO SE PUDO DESCARGAR
