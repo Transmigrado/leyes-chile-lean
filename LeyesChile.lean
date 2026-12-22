@@ -23,6 +23,7 @@ import LeyesChile.Nucleo.Deontico
 import LeyesChile.Estructura.CodigoTrabajo
 import LeyesChile.Estructura.CodigoPenal
 import LeyesChile.Estructura.Ley18216
+import LeyesChile.Estructura.CodigoProcesalPenal
 import LeyesChile.Transitorias.Ley21561
 import LeyesChile.Cruces.SeguroCesantia
 import LeyesChile.Cruces.Constitucion

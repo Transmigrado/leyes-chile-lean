@@ -803,3 +803,11 @@ Si concurren atenuantes y agravantes a la vez, el validador lo informa como
   Mientras no se completen las horas, el saldo nunca baja de cinco sextos de la pena.
 - **La reclusión parcial dura lo mismo que la pena** (8 horas por día a 56 horas
   semanales).
+
+## Código Procesal Penal: lectura estructural del Libro I
+
+- 179 artículos, 179 normas (`fuentes/codigo-procesal-penal/estructura/libro-1.json`,
+  informe en `docs/estructura-cpp-informe.md`). Sin remisiones rotas. Los dos
+  conflictos candidatos son la regla y sus excepciones de la prisión preventiva
+  (arts. 139 y 140 frente al 141).
+- **Dato de la BCN:** el identificador `226` aparece dos veces en el Libro II.
