@@ -59,9 +59,10 @@ const oscuro = () => document.documentElement.dataset.theme === "dark" ||
   (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
 const COL = { Nucleo: "#e8251a", Trabajo: "#1f5f99", Cruces: "#8a4fbf", Estructura: "#2f7d4f", Constitucion: "#b8860b",
   Jurisprudencia: "#a0522d", Documentos: "#0e7c86", Verificador: "#555f69", Transitorias: "#6b7d2a", Experimento: "#7a3e5d",
-  Renta: "#3d6b8f", Consumidor: "#c2410c", CodigoCivil: "#4b5563" };
+  Renta: "#3d6b8f", Consumidor: "#c2410c", CodigoCivil: "#4b5563", Penal: "#7f1d1d" };
 const NORMA = { "codigo-trabajo": "CT", constitucion: "CPR", "ley-19728": "Ley 19.728", "ley-renta": "LIR",
-  "ley-consumidor": "LPC", "codigo-civil": "CC" };
+  "ley-consumidor": "LPC", "codigo-civil": "CC", "codigo-penal": "CP", "codigo-procesal-penal": "CPP",
+  "ley-18216": "Ley 18.216", "ley-20084": "Ley 20.084" };
 const ARISTA = { remision: "#7b8792", remision_rota: "#e8251a", especialidad: "#1f5f99", solapamiento: "#d58a1a", jerarquia: "#b8860b" };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const corto = id => id.replace(/^LeyesChile\./, "");
@@ -81,7 +82,7 @@ let D, vista = "modulos", sel = null, filtros = { remision: true, remision_rota:
 
 /* ---------- Vista 1: módulos (una columna por carpeta, de la base a lo derivado) ---------- */
 const ORDEN = ["Nucleo", "Trabajo", "Transitorias", "Estructura", "Constitucion", "Jurisprudencia", "Cruces",
-  "Documentos", "Verificador", "Experimento", "Renta", "Consumidor", "CodigoCivil"];
+  "Documentos", "Verificador", "Experimento", "Renta", "Consumidor", "CodigoCivil", "Penal"];
 function vistaModulos() {
   const nodes = [];
   ORDEN.forEach((g, c) => {
