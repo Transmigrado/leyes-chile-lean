@@ -1,5 +1,6 @@
 norma ley-20084 (idNorma None, idLey 20084)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> 175689 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 429: 'Too Many Requests'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> 175689 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
 raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '244803', 'esTratado': 'no tratado', 'fechaVersion': '2023-01-12', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
 hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion', 'Anexos']
 tipos de parte: {'Título': 5, 'Artículo': 100, 'Párrafo': 15}
