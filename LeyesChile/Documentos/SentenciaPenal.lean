@@ -102,12 +102,12 @@ def observaciones (s : SentenciaPenal) : List ObservacionPenal :=
   (if s.abonoDias < debido then [.abonoInferior s.abonoDias debido] else [])
 
 /-- Robo con violencia simplificado: presidio menor máximo a presidio mayor mínimo
-    (grados 6 a 5), autor, consumado, sin circunstancias, 5 años y 1 día, 36 horas
+    (grados 6 a 5), autor, consumado, sin circunstancias, 4 años, 36 horas
     de detención abonadas como 2 días. Coherente. -/
 def sentenciaEjemplo : SentenciaPenal :=
   { marcoLeve := 6, marcoGrave := 5, etapa := .consumado, participacion := .autor,
     atenuantes := 0, agravantes := 0, muyCalificada := false, antecedentes := .ninguno,
-    horasCautelares := 36, penaDias := 5 * anio + 1, sustitutiva := some .libertadVigiladaIntensiva,
+    horasCautelares := 36, penaDias := 4 * anio, sustitutiva := some .libertadVigiladaIntensiva,
     abonoDias := 2 }
 
 theorem ejemplo_coherente : observaciones sentenciaEjemplo = [] := by decide
@@ -122,19 +122,14 @@ theorem ejemplo_con_errores :
     la rebaja de tres grados deja prisión en su grado mínimo (1 a 20 días). Una pena de
     61 días está fuera de rango. -/
 theorem complice_tentativa_fuera_de_rango :
-    observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa,
-      participacion := .complice, penaDias := 61, sustitutiva := none, horasCautelares := 0,
-      abonoDias := 0 } = [.penaFueraDeRango 61 1 20] := by decide
+    observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .complice, penaDias := 61, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.penaFueraDeRango 61 1 20] := by decide
 
 /-- Encubridor de tentativa en ese mismo delito: corresponde multa. -/
 theorem encubridor_tentativa_multa :
-    observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa,
-      participacion := .encubridor, penaDias := 10, sustitutiva := none, horasCautelares := 0,
-      abonoDias := 0 } = [.privativaPeseAMulta] := by decide
+    observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .encubridor, penaDias := 10, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.privativaPeseAMulta] := by decide
 
 /-- Dos agravantes en un marco de dos grados: 3 años y 1 día sólo cabe en la lectura literal. -/
 theorem dos_agravantes_depende_de_lectura :
-    observaciones { sentenciaEjemplo with agravantes := 2, penaDias := 3 * anio + 1,
-      sustitutiva := none } = [.penaDependeDeLectura] := by decide
+    observaciones { sentenciaEjemplo with agravantes := 2, penaDias := 3 * anio + 1, sustitutiva := none } = [.penaDependeDeLectura] := by decide
 
 end LeyesChile.Documentos
