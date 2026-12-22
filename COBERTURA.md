@@ -220,19 +220,26 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-12-18
 - **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 12 de 608 (2.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 19 de 608 (3.1%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 12 `█░░░░░░░░░` |
+| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 19 `██░░░░░░░░` |
 | Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
+- **7**: LeyesChile/Penal/Participacion.lean
 - **25**: LeyesChile/Penal/Penas.lean
+- **51**: LeyesChile/Penal/Participacion.lean
+- **52**: LeyesChile/Penal/Participacion.lean
+- **53**: LeyesChile/Penal/Participacion.lean
+- **54**: LeyesChile/Penal/Participacion.lean
 - **56**: LeyesChile/Penal/Penas.lean
 - **59**: LeyesChile/Penal/Penas.lean
+- **60**: LeyesChile/Penal/Participacion.lean
+- **61**: LeyesChile/Penal/Participacion.lean
 - **67**: LeyesChile/Penal/Determinacion.lean
 - **68**: LeyesChile/Penal/Determinacion.lean
 - **74**: LeyesChile/Penal/Concursos.lean
