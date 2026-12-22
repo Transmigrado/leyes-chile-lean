@@ -110,26 +110,26 @@ def sentenciaEjemplo : SentenciaPenal :=
     horasCautelares := 36, penaDias := 4 * anio, sustitutiva := some .libertadVigiladaIntensiva,
     abonoDias := 2 }
 
-theorem ejemplo_coherente : sentenciaEjemplo.observaciones = [] := by decide
+theorem SentenciaPenal.ejemplo_coherente : sentenciaEjemplo.observaciones = [] := by decide
 
 /-- Mismo caso, pero el tribunal concede remisión condicional (exige hasta 3 años) y
     abona sólo un día. -/
-theorem ejemplo_con_errores :
+theorem SentenciaPenal.ejemplo_con_errores :
     SentenciaPenal.observaciones { sentenciaEjemplo with sustitutiva := some .remisionCondicional, abonoDias := 1 } =
       [.sustitutivaImprocedente .remisionCondicional, .abonoInferior 1 2] := by decide
 
 /-- Cómplice de tentativa en un simple delito con presidio menor mínimo (grado 8):
     la rebaja de tres grados deja prisión en su grado mínimo (1 a 20 días). Una pena de
     61 días está fuera de rango. -/
-theorem complice_tentativa_fuera_de_rango :
+theorem SentenciaPenal.complice_tentativa_fuera_de_rango :
     SentenciaPenal.observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .complice, penaDias := 61, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.penaFueraDeRango 61 1 20] := by decide
 
 /-- Encubridor de tentativa en ese mismo delito: corresponde multa. -/
-theorem encubridor_tentativa_multa :
+theorem SentenciaPenal.encubridor_tentativa_multa :
     SentenciaPenal.observaciones { sentenciaEjemplo with marcoLeve := 8, marcoGrave := 8, etapa := .tentativa, participacion := .encubridor, penaDias := 10, sustitutiva := none, horasCautelares := 0, abonoDias := 0 } = [.privativaPeseAMulta] := by decide
 
 /-- Dos agravantes en un marco de dos grados: 3 años y 1 día sólo cabe en la lectura literal. -/
-theorem dos_agravantes_depende_de_lectura :
+theorem SentenciaPenal.dos_agravantes_depende_de_lectura :
     SentenciaPenal.observaciones { sentenciaEjemplo with agravantes := 2, penaDias := 3 * anio + 1, sustitutiva := none } = [.penaDependeDeLectura] := by decide
 
 end LeyesChile.Documentos
