@@ -710,3 +710,19 @@ del tribunal y queda fuera del modelo.
   en prisión en su grado máximo (hasta 60 días) para el autor de delito frustrado.
 - **La rebaja puede salir de la escala y terminar en multa** (art. 60): con presidio
   menor en su grado mínimo, al encubridor de tentativa le corresponde multa.
+
+## Derecho penal: penas sustitutivas (`Penal/Sustitutivas.lean`)
+
+Requisitos objetivos de la Ley 18.216 (duración de la pena y condenas anteriores).
+
+- **Sin antecedentes, toda pena de hasta 5 años tiene alguna sustitutiva:** los
+  umbrales no dejan huecos.
+- **Los servicios en beneficio de la comunidad son la red de último recurso:** sólo
+  proceden cuando los antecedentes cierran las demás. Una persona sin antecedentes
+  nunca accede a ellos, y toda pena de hasta 300 días tiene alguna sustitutiva,
+  cualesquiera sean los antecedentes.
+- **Con antecedentes, se cierran tramos completos:** con condenas anteriores de
+  hasta 2 años, ninguna pena sobre 3 años tiene sustitutiva; con más de 2 años,
+  ninguna entre 301 días y 5 años.
+- **Un día cambia todo el régimen:** una pena de 3 años admite remisión
+  condicional; una de 3 años y 1 día, sólo libertad vigilada intensiva.
