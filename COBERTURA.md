@@ -302,13 +302,23 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2023-01-12
 - **Nivel 1, lectura estructural:** 0 de 94 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 94 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 5 de 94 (5.3%) `█░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Título: TITULO PRELIMINAR | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TITULO I | 21 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO PRELIMINAR | 5 | 0 `░░░░░░░░░░` | 2 `████░░░░░░` |
+| Título: TITULO I | 21 | 0 `░░░░░░░░░░` | 3 `█░░░░░░░░░` |
 | Título: TITULO II | 32 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TITULO III | 18 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TITULO FINAL | 15 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Artículos transitorios | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **3**: LeyesChile/Penal/Adolescentes.lean
+- **5**: LeyesChile/Penal/Adolescentes.lean
+- **18**: LeyesChile/Penal/Adolescentes.lean
+- **21**: LeyesChile/Penal/Adolescentes.lean
+- **23**: LeyesChile/Penal/Adolescentes.lean
+
+</details>
