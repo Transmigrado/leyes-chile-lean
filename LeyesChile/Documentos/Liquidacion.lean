@@ -113,23 +113,23 @@ def liquidacionEjemplo : Liquidacion :=
 
 set_option maxRecDepth 100000
 
-theorem ejemplo_coherente : liquidacionEjemplo.observaciones = [] := by decide
+theorem ejemplo_coherente : liquidacionEjemplo.observaciones = [] := by native_decide
 
 /-- Horas extra y gratificación pagadas de menos, descuentos voluntarios sobre el 15 %
     e impuesto omitido. -/
 theorem ejemplo_con_errores :
     Liquidacion.observaciones { liquidacionEjemplo with pagoExtraDeclarado := 80000, gratificacionDeclarada := 150000, descuentos := { obligatorios := 260000, mutuosEmpleador := 0, viviendaEducacion := 0, voluntarios := 300000 }, impuestoDeclarado := 0 } =
       [.horasExtraInferiores 80000 99990, .gratificacionInferior 150000 209791, .voluntariosSobre15,
-       .impuestoIncorrecto 0 10064] := by decide
+       .impuestoIncorrecto 0 10064] := by native_decide
 
 /-- Descuentos que superan el 45 % sólo si se cuentan los obligatorios. -/
 theorem ejemplo_tope45 :
     Liquidacion.observaciones { liquidacionEjemplo with descuentos := { obligatorios := 500000, mutuosEmpleador := 0, viviendaEducacion := 0, voluntarios := 200000 } } =
-      [.tope45DependeDeLectura] := by decide
+      [.tope45DependeDeLectura] := by native_decide
 
 /-- Media jornada pagada bajo el mínimo proporcional. -/
 theorem ejemplo_bajo_minimo :
     (Liquidacion.observaciones { liquidacionEjemplo with sueldoBase := 250000, jornadaSemanal := 21, minutosExtra := 0, pagoExtraDeclarado := 0, gratificacionArt50 := false, gratificacionDeclarada := 0, cotizacionesObligatorias := 0, descuentos := { obligatorios := 0, mutuosEmpleador := 0, viviendaEducacion := 0, voluntarios := 0 }, impuestoDeclarado := 0 }).head? =
-      some (.sueldoBajoElMinimo 265000) := by decide
+      some (.sueldoBajoElMinimo 265000) := by native_decide
 
 end LeyesChile.Documentos
