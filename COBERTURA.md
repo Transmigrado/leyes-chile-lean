@@ -276,17 +276,27 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2025-02-12
 - **Nivel 1, lectura estructural:** 0 de 55 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 55 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 5 de 55 (9.1%) `██░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Título: TITULO PRELIMINAR | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TITULO I | 13 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TITULO II | 14 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO I | 13 | 0 `░░░░░░░░░░` | 3 `██░░░░░░░░` |
+| Título: TITULO II | 14 | 0 `░░░░░░░░░░` | 2 `█░░░░░░░░░` |
 | Título: TÍTULO III | 8 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TÍTULO IV | 8 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TÍTULO V | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Título: TITULO VI | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **4**: LeyesChile/Penal/Sustitutivas.lean
+- **8**: LeyesChile/Penal/Sustitutivas.lean
+- **11**: LeyesChile/Penal/Sustitutivas.lean
+- **15**: LeyesChile/Penal/Sustitutivas.lean
+- **15-bis**: LeyesChile/Penal/Sustitutivas.lean
+
+</details>
 
 ## Ley 20.084 de responsabilidad penal adolescente
 
