@@ -1,11 +1,9 @@
 norma ley-20084 (idNorma None, idLey 20084)
 https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=20084 -> error <HTTPError 401: 'Unauthorized'>
-NO SE PUDO DESCARGAR
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idLey=20084 -> 175689 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '244803', 'esTratado': 'no tratado', 'fechaVersion': '2023-01-12', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
+hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion', 'Anexos']
+tipos de parte: {'Título': 5, 'Artículo': 100, 'Párrafo': 15}
+articulos extraidos: 97
+ids repetidos: []
+primeros ids: ['1', '2', '3', '4', '5', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '20', '21', '22', '23', '24', '25', '25-bis', '25-ter', '25-quater', '25-quinquies', '26', '27', '27-bis', '28', '29', '29-bis', '29-ter', '30', '31', '32', '32-bis', '32-ter', '33']

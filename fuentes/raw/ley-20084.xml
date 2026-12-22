@@ -1,0 +1,3372 @@
+<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.leychile.cl/esquemas" xsi:schemaLocation="http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd" normaId="244803" esTratado="no tratado" fechaVersion="2023-01-12" SchemaVersion="1.0" derogado="no derogado">
+  <Identificador fechaPromulgacion="2005-11-28" fechaPublicacion="2005-12-07">
+    <TiposNumeros>
+      <TipoNumero>
+        <Tipo>Ley</Tipo>
+        <Numero>20084</Numero>
+      </TipoNumero>
+    </TiposNumeros>
+    <Organismos>
+      <Organismo>MINISTERIO DE JUSTICIA</Organismo>
+    </Organismos>
+  </Identificador>
+  <Metadatos>
+    <TituloNorma>ESTABLECE UN SISTEMA DE RESPONSABILIDAD DE LOS ADOLESCENTES POR INFRACCIONES A LA LEY PENAL</TituloNorma>
+    <Materias>
+      <Materia>Responsabilidad Penal Juvenil </Materia>
+      <Materia>Ley no. 20.084</Materia>
+    </Materias>
+    
+    
+    <IdentificacionFuente>Bolet&#237;n de Leyes y Decretos de Gobierno</IdentificacionFuente>
+    <NumeroFuente>38331</NumeroFuente>
+  </Metadatos>
+  <Encabezado fechaVersion="2005-12-07" derogado="no derogado">
+    <Texto>                  LEY NUM. 20.084
+
+ESTABLECE UN SISTEMA DE RESPONSABILIDAD DE LOS ADOLESCENTES
+POR INFRACCIONES A LA LEY PENAL
+
+     Teniendo presente que el H. Congreso Nacional ha dado
+su aprobaci&#243;n al siguiente
+
+      Proyecto de ley:
+
+</Texto>
+  </Encabezado>
+  <EstructurasFuncionales>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="T&#237;tulo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189334">
+      <Texto>               TITULO PRELIMINAR
+
+         Disposiciones generales
+</Texto>
+      <Metadatos>
+        <NombreParte presente="no">&#160;</NombreParte>
+        <TituloParte presente="si">TITULO PRELIMINAR Disposiciones generales</TituloParte>
+        
+      </Metadatos>
+      <EstructurasFuncionales>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189333">
+          <Texto>     Art&#237;culo 1&#186;.- Contenido de la ley. La presente ley
+regula la responsabilidad penal de los adolescentes por los
+delitos que cometan, el procedimiento para la averiguaci&#243;n
+y establecimiento de dicha responsabilidad, la
+determinaci&#243;n de las sanciones procedentes y la forma de
+ejecuci&#243;n de &#233;stas.
+     En lo no previsto por ella ser&#225;n aplicables,
+supletoriamente, las disposiciones contenidas en el C&#243;digo
+Penal y en las leyes penales especiales.
+     Trat&#225;ndose de faltas, s&#243;lo ser&#225;n responsables en
+conformidad con la presente ley los adolescentes mayores de
+diecis&#233;is a&#241;os y exclusivamente trat&#225;ndose de aquellas
+tipificadas en los art&#237;culos 494 n&#250;meros 1, 4, 5 y 19,
+s&#243;lo en relaci&#243;n con el art&#237;culo 477, 494 bis, 495,
+n&#250;mero 21, y 496, n&#250;meros 5 y 26, del C&#243;digo Penal y de
+las tipificadas en la ley N&#186; 20.000. En los dem&#225;s casos se
+estar&#225; a lo dispuesto en la ley 19.968.
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">1 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189335">
+          <Texto>     Art&#237;culo 2&#186;.- Inter&#233;s superior del adolescente. En
+todas las actuaciones judiciales o administrativas relativas
+a los procedimientos, sanciones y medidas aplicables a los
+adolescentes infractores de la ley penal, se deber&#225; tener
+en consideraci&#243;n el inter&#233;s superior del adolescente, que
+se expresa en el reconocimiento y respeto de sus derechos.
+     En la aplicaci&#243;n de la presente ley, las autoridades
+tendr&#225;n en consideraci&#243;n todos los derechos y garant&#237;as
+que les son reconocidos en la Constituci&#243;n, en las leyes,
+en la Convenci&#243;n sobre los Derechos del Ni&#241;o y en los
+dem&#225;s instrumentos internacionales ratificados por Chile
+que se encuentren vigentes. </Texto>
+          <Metadatos>
+            <NombreParte presente="si">2 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189336">
+          <Texto>     Art&#237;culo 3&#186;.- L&#237;mites de edad a la responsabilidad.
+La presente ley se aplicar&#225; a quienes al momento en que se
+hubiere dado principio de ejecuci&#243;n del delito sean mayores
+de catorce y menores de dieciocho a&#241;os, los que, para los
+efectos de esta ley, se consideran adolescentes.
+     En el caso que el delito tenga su inicio entre los
+catorce y los dieciocho a&#241;os del imputado y su consumaci&#243;n
+se prolongue en el tiempo m&#225;s all&#225; de los dieciocho a&#241;os
+de edad, la legislaci&#243;n aplicable ser&#225; la que rija para
+los imputados mayores de edad.
+     La edad del imputado deber&#225; ser determinada por el
+juez competente en cualquiera de las formas establecidas en
+el T&#237;tulo XVII del Libro I del C&#243;digo Civil. </Texto>
+          <Metadatos>
+            <NombreParte presente="si">3 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2022-12-30" derogado="no derogado" idParte="8189337">
+          <Texto>     Art&#237;culo 4&#186;.- Regla especial para delitos sexuales.
+No podr&#225; procederse penalmente respecto de los delitos
+previstos en los art&#237;culos 362, 365, 366 bis, 366 qu&#225;ter y
+367 qu&#225;ter inciso segundo, del C&#243;digo Penal, cuando la
+conducta se hubiere realizado con una persona menor de 14
+a&#241;os y no concurra ninguna de las circunstancias enumeradas
+en los art&#237;culos 361 &#243; 363 de dicho C&#243;digo, seg&#250;n sea el
+caso, a menos que exista entre aqu&#233;lla y el imputado una
+diferencia de, a lo menos, dos a&#241;os de edad, trat&#225;ndose de
+la conducta descrita en el art&#237;culo 362, o de tres a&#241;os en
+los dem&#225;s casos.
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">4 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189338">
+          <Texto>     Art&#237;culo 5&#186;.- Prescripci&#243;n. La prescripci&#243;n de la
+acci&#243;n penal y de la pena ser&#225; de dos a&#241;os, con
+excepci&#243;n de las conductas constitutivas de cr&#237;menes,
+respecto de las cuales ser&#225; de cinco a&#241;os, y de las
+faltas, en que ser&#225; de seis meses.
+     No obstante, trat&#225;ndose de los cr&#237;menes y simples
+delitos descritos y sancionados en los art&#237;culos 141,
+inciso final; 142, inciso final, ambos en relaci&#243;n con la
+violaci&#243;n; los art&#237;culos 150 B y 150 E, ambos en relaci&#243;n
+con los art&#237;culos 361, 362 y 365 bis; los art&#237;culos 361,
+362, 363, 365 bis, 366, 366 bis, 366 qu&#225;ter, 366 quinquies,
+367, 367 ter; el art&#237;culo 411 qu&#225;ter en relaci&#243;n con la
+explotaci&#243;n sexual; y el art&#237;culo 433, N&#176; 1, en relaci&#243;n
+con la violaci&#243;n; todos del C&#243;digo Penal, cuando al
+momento de la perpetraci&#243;n del hecho la v&#237;ctima fuere
+menor de edad, el plazo de prescripci&#243;n de la acci&#243;n penal
+ser&#225; de cinco a&#241;os trat&#225;ndose de simples delitos y de
+diez a&#241;os trat&#225;ndose de cr&#237;menes. En dichos casos, se
+suspende el c&#243;mputo del plazo hasta que la v&#237;ctima cumpla
+dieciocho a&#241;os.
+     La prescripci&#243;n de la acci&#243;n penal se suspende si se
+hubiere derivado el conflicto a una instancia de mediaci&#243;n
+y mientras &#233;sta dure.
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">5 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+      </EstructurasFuncionales>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="T&#237;tulo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282714">
+      <Texto>              TITULO I
+
+Consecuencias de la declaraci&#243;n de responsabilidad de
+los adolescentes por infracciones a la Ley Penal</Texto>
+      <Metadatos>
+        <NombreParte presente="no">&#160;</NombreParte>
+        <TituloParte presente="si">TITULO I  Consecuencias de la declaraci&#243;n de responsabilidad de los adolescentes por infracciones a la Ley Penal</TituloParte>
+        <Materias>
+          <Materia>Responsabilidad Penal Juvenil </Materia>
+          <Materia>Ley no. 20.084</Materia>
+        </Materias>
+      </Metadatos>
+      <EstructurasFuncionales>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282715">
+          <Texto>              P&#225;rrafo 1&#186;
+
+     De las sanciones en general</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 1&#186;       De las sanciones en general</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189339">
+              <Texto>              TITULO I
+
+Consecuencias de la declaraci&#243;n de responsabilidad de
+los adolescentes por infracciones a la Ley Penal
+
+              P&#225;rrafo 1&#186;
+
+     De las sanciones en general
+
+     Art&#237;culo 6&#176;.- Sanciones. En sustituci&#243;n de las penas
+contempladas en el C&#243;digo Penal y en las leyes
+complementarias, a las personas condenadas seg&#250;n esta ley
+s&#243;lo se les aplicar&#225; la siguiente Escala General de
+Sanciones Penales para Adolescentes:
+
+a)   Internaci&#243;n en r&#233;gimen cerrado con programa de
+reinserci&#243;n social;
+b)   Libertad asistida especial con internaci&#243;n parcial.
+c)   Libertad asistida especial;
+d)   Libertad asistida simple;
+e)   Prestaci&#243;n de servicios en beneficio de la comunidad;
+f)   Reparaci&#243;n del da&#241;o causado, y
+g)   Suprimida
+h)   Amonestaci&#243;n.
+
+     Penas accesorias:
+
+a)   Prohibici&#243;n de conducci&#243;n de veh&#237;culos motorizados.
+b)   Comiso de los objetos, documentos e instrumentos de los
+delitos seg&#250;n lo dispuesto en el C&#243;digo Penal, el C&#243;digo
+Procesal Penal y las leyes complementarias.
+c)   Las medidas accesorias previstas en el art&#237;culo 9&#186; de
+la ley N&#186; 20.066 que establece la ley de violencia
+intrafamiliar.
+d)   La prohibici&#243;n de asistir a cualquier espect&#225;culo de
+f&#250;tbol profesional y a sus inmediaciones prevista en la
+letra b) del art&#237;culo 16 de la ley N&#176; 19.327, de derechos
+y deberes en los espect&#225;culos de f&#250;tbol profesional,
+aplic&#225;ndose lo dispuesto en los incisos tercero y cuarto de
+dicha disposici&#243;n.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">6 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189340">
+              <Texto>     Art&#237;culo 7&#186;.- Derogado.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">7 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282716">
+          <Texto>              P&#225;rrafo 2&#186;
+
+      De las sanciones no privativas de libertad</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 2&#186;        De las sanciones no privativas de libertad</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189341">
+              <Texto>     Art&#237;culo 8&#186;.- Amonestaci&#243;n. La amonestaci&#243;n
+consiste en la reprensi&#243;n en&#233;rgica al adolescente hecha
+por el juez, en forma oral, clara y directa, en un acto
+&#250;nico, dirigida a hacerle comprender la gravedad de los
+hechos cometidos y las consecuencias que los mismos han
+tenido o podr&#237;an haber tenido, tanto para la v&#237;ctima como
+para el propio adolescente, inst&#225;ndole a cambiar de
+comportamiento y formul&#225;ndole recomendaciones para el
+futuro.
+     La aplicaci&#243;n de esta sanci&#243;n, en todo caso,
+requerir&#225; una previa declaraci&#243;n del adolescente asumiendo
+su responsabilidad en la infracci&#243;n cometida.
+     En caso alguno se podr&#225; imponer una amonestaci&#243;n en
+m&#225;s de dos ocasiones a un mismo adolescente. Lo dispuesto
+en el presente inciso no tendr&#225; lugar si ha transcurrido un
+tiempo prolongado desde la &#250;ltima infracci&#243;n o si la
+naturaleza del delito hiciere razonable imponer nuevamente
+esta misma sanci&#243;n.
+     Los padres o guardadores del adolescente ser&#225;n
+notificados de la imposici&#243;n de la sanci&#243;n, en caso de no
+encontrarse presentes en la audiencia.
+
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">8 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189342">
+              <Texto>     Art&#237;culo 9&#186;.- Derogado.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">9 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189343">
+              <Texto>     Art&#237;culo 10.- Reparaci&#243;n del da&#241;o. La reparaci&#243;n
+del da&#241;o consiste en la obligaci&#243;n de resarcir a la
+v&#237;ctima el perjuicio causado con la infracci&#243;n, sea
+mediante una prestaci&#243;n en dinero, la restituci&#243;n o
+reposici&#243;n de la cosa objeto de la infracci&#243;n o un
+servicio no remunerado en su favor. En este &#250;ltimo caso, la
+imposici&#243;n de la sanci&#243;n requerir&#225; de la aceptaci&#243;n
+previa del condenado y de la v&#237;ctima.
+     El cumplimiento de la sanci&#243;n no obstar&#225; a que la
+v&#237;ctima persiga la responsabilidad contemplada en el
+art&#237;culo 2320 del C&#243;digo Civil, pero s&#243;lo en aquello en
+que la reparaci&#243;n sea declarada como insuficiente. </Texto>
+              <Metadatos>
+                <NombreParte presente="si">10 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189344">
+              <Texto>     Art&#237;culo 11.- Servicios en beneficio de la comunidad.
+La sanci&#243;n de prestaci&#243;n de servicios en beneficio de la
+comunidad consiste en la realizaci&#243;n de actividades no
+remuneradas a favor de la colectividad o en beneficio de
+personas en situaci&#243;n de precariedad.
+     La prestaci&#243;n de servicios en beneficio de la
+comunidad no podr&#225; exceder en ning&#250;n caso de cuatro horas
+diarias y deber&#225; ser compatible con la actividad
+educacional o laboral que el adolescente realice. La
+sanci&#243;n tendr&#225; una extensi&#243;n m&#237;nima de 30 horas y
+m&#225;xima de 120.
+     La imposici&#243;n de esta sanci&#243;n requerir&#225; del acuerdo
+del condenado, debiendo, en su caso, ser sustituida por una
+sanci&#243;n superior, no privativa de libertad. </Texto>
+              <Metadatos>
+                <NombreParte presente="si">11 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189345">
+              <Texto>     Art&#237;culo 12.- Prohibici&#243;n de conducir veh&#237;culos
+motorizados. La prohibici&#243;n de conducir veh&#237;culos
+motorizados se podr&#225; imponer a un adolescente como sanci&#243;n
+accesoria cuando la conducta en que se funda la infracci&#243;n
+por la cual se le condena haya sido ejecutada mediante la
+conducci&#243;n de dichos veh&#237;culos.
+     La sanci&#243;n se har&#225; efectiva desde el momento de
+dictaci&#243;n de la sentencia condenatoria.
+     En caso de quebrantamiento, se estar&#225; a lo dispuesto
+en el art&#237;culo 52 de esta ley, a menos que a consecuencia
+de la conducci&#243;n se hubiere afectado la vida, la integridad
+corporal o la salud de alguna persona, caso en el cual se
+remitir&#225;n los antecedentes al Ministerio P&#250;blico para el
+ejercicio de las acciones que correspondan.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">12 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189346">
+              <Texto>     Art&#237;culo 13.- Libertad asistida simple. La libertad
+asistida simple consiste en la sujeci&#243;n del adolescente al
+control de un delegado conforme a un plan de desarrollo
+personal basado en programas y servicios que favorezcan su
+integraci&#243;n social.
+     La funci&#243;n del delegado consistir&#225; en la
+orientaci&#243;n, control y motivaci&#243;n del adolescente e
+incluir&#225; la obligaci&#243;n de procurar por todos los medios a
+su alcance el acceso efectivo a los programas y servicios
+requeridos.
+     El control del delegado se ejercer&#225; en base a las
+medidas de supervigilancia que sean aprobadas por el
+tribunal, que incluir&#225;n, en todo caso, la asistencia
+obligatoria del adolescente a encuentros peri&#243;dicos
+previamente fijados con &#233;l mismo y a programas
+socioeducativos. Para ello, una vez designado, el delegado
+propondr&#225; al tribunal un plan personalizado de cumplimiento
+de actividades peri&#243;dicas en programas o servicios de
+car&#225;cter educativo, socio-educativo, de terapia, de
+promoci&#243;n y protecci&#243;n de sus derechos y de
+participaci&#243;n. En &#233;l, deber&#225; incluir la asistencia
+regular al sistema escolar o de ense&#241;anza que corresponda.
+     Podr&#225;n incluirse en dicho plan medidas como la
+prohibici&#243;n de asistir a determinadas reuniones, recintos o
+espect&#225;culos p&#250;blicos, de visitar determinados lugares o
+de aproximarse a la v&#237;ctima, a sus familiares o a otras
+personas, u otras condiciones similares.
+     La duraci&#243;n de esta sanci&#243;n no podr&#225; ser inferior a
+los seis ni superior a los dieciocho meses.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">13 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189347">
+              <Texto>     Art&#237;culo 14.- Libertad asistida especial. En esta
+modalidad de libertad asistida, deber&#225; asegurarse la
+asistencia del adolescente a un programa intensivo de
+actividades socioeducativas y de reinserci&#243;n social en el
+&#225;mbito comunitario que permita la participaci&#243;n en el
+proceso de educaci&#243;n formal, la capacitaci&#243;n laboral, la
+posibilidad de acceder a programas de tratamiento y
+rehabilitaci&#243;n de drogas en centros previamente acreditados
+por los organismos competentes y el fortalecimiento del
+v&#237;nculo con su familia o adulto responsable.
+     En la resoluci&#243;n que apruebe el plan, el tribunal
+fijar&#225; la frecuencia y duraci&#243;n de los encuentros
+obligatorios y las tareas de supervisi&#243;n que ejercer&#225; el
+delegado.
+     La duraci&#243;n de esta sanci&#243;n no podr&#225; ser inferior a
+los 6 meses ni superior a los tres a&#241;os.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">14 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282717">
+          <Texto>              P&#225;rrafo 3&#186;
+
+     De las sanciones privativas de libertad</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 3&#186;      De las sanciones privativas de libertad</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189348">
+              <Texto>
+     Art&#237;culo 15.- Sanciones privativas de libertad. Las
+sanciones privativas de libertad consisten en la libertad
+asistida especial con internaci&#243;n parcial y en la
+internaci&#243;n en r&#233;gimen cerrado con programa de
+reinserci&#243;n social.
+     El programa de reinserci&#243;n social se realizar&#225;, en lo
+posible, con la colaboraci&#243;n de la familia.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">15 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189349">
+              <Texto>     Art&#237;culo 16.- Libertad asistida especial con
+internaci&#243;n parcial. La sanci&#243;n de libertad asistida
+especial con internaci&#243;n parcial consistir&#225; en la
+residencia obligatoria del adolescente en un centro de
+privaci&#243;n de libertad, sujeto a un programa de actividades
+socioeducativas intensivas a ser desarrollado tanto al
+interior del recinto como en el medio libre.
+     Una vez impuesta la pena y determinada su duraci&#243;n, el
+director del centro que haya sido designado para su
+cumplimiento, propondr&#225; al tribunal un r&#233;gimen o programa
+personalizado de actividades, que considerar&#225; las
+siguientes prescripciones:
+
+     a) Las medidas a adoptar para la asistencia y
+cumplimiento del adolescente del proceso de educaci&#243;n
+formal o de reescolarizaci&#243;n. El director del centro
+deber&#225; velar por el cumplimiento de esta obligaci&#243;n y para
+dicho efecto mantendr&#225; comunicaci&#243;n permanente con el
+respectivo establecimiento educacional;
+     b) El desarrollo peri&#243;dico e intensivo de actividades
+de formaci&#243;n, socioeducativas y de participaci&#243;n,
+especificando las que ser&#225;n ejecutadas al interior del
+recinto y las que se desarrollar&#225;n en el medio libre, y c)
+Las actividades a desarrollar en el medio libre
+contemplar&#225;n, a lo menos, ocho horas, no pudiendo llevarse
+a cabo entre las 22.00 y las 07.00 horas del d&#237;a siguiente,
+a menos que excepcionalmente ello sea necesario para el
+cumplimiento de los fines se&#241;alados en las letras
+precedentes y en el art&#237;culo 20.
+     El programa ser&#225; aprobado judicialmente en la
+audiencia de lectura de la sentencia o en otra posterior,
+que deber&#225; realizarse dentro de los quince d&#237;as siguientes
+a aqu&#233;lla.
+     El director del centro informar&#225; peri&#243;dicamente al
+tribunal acerca del cumplimiento y evoluci&#243;n de las medidas
+a que se refiere la letra a).
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">16 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189350">
+              <Texto>     Art&#237;culo 17.- Internaci&#243;n en r&#233;gimen cerrado con
+programa de reinserci&#243;n social. La internaci&#243;n en r&#233;gimen
+cerrado con programa de reinserci&#243;n social importar&#225; la
+privaci&#243;n de libertad en un centro especializado para
+adolescentes, bajo un r&#233;gimen orientado al cumplimiento de
+los objetivos previstos en el art&#237;culo 20 de esta ley.
+     En virtud de ello, dicho r&#233;gimen considerar&#225;
+necesariamente la plena garant&#237;a de la continuidad de sus
+estudios b&#225;sicos, medios y especializados, incluyendo su
+reinserci&#243;n escolar, en el caso de haber desertado del
+sistema escolar formal, y la participaci&#243;n en actividades
+de car&#225;cter socioeducativo, de formaci&#243;n, de preparaci&#243;n
+para la vida laboral y de desarrollo personal. Adem&#225;s,
+deber&#225; asegurar el tratamiento y rehabilitaci&#243;n del
+consumo de drogas para quienes lo requieran y accedan a
+ello.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">17 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189351">
+              <Texto>     Art&#237;culo 18.- L&#237;mite m&#225;ximo de las penas privativas
+de libertad. Las penas de internaci&#243;n en r&#233;gimen cerrado
+con programa de reinserci&#243;n social, que se impongan a los
+adolescentes no podr&#225;n exceder de cinco a&#241;os si el
+infractor tuviere menos de diecis&#233;is a&#241;os, o de diez a&#241;os
+si tuviere m&#225;s de esa edad. Tampoco se podr&#225;n imponer por
+un per&#237;odo inferior a un a&#241;o de duraci&#243;n.
+     La pena de libertad asistida especial con internaci&#243;n
+parcial no se podr&#225; imponer por un lapso superior a los 5
+a&#241;os, ni inferior a los 6 meses.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">18 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282718">
+          <Texto>              P&#225;rrafo 4&#186;
+
+             Sanciones mixtas</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 4&#186;              Sanciones mixtas</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189352">
+              <Texto>              P&#225;rrafo 4&#186;
+             Sanciones mixtas
+
+     Art&#237;culo 19. En el caso del numeral 1 del art&#237;culo
+23, el tribunal s&#243;lo podr&#225; imponer complementariamente la
+sanci&#243;n de libertad asistida especial con internaci&#243;n
+parcial, despu&#233;s del segundo a&#241;o del tiempo de la condena.
+
+     - Sanciones mixtas. En los dem&#225;s casos en que fuere
+procedente la internaci&#243;n en r&#233;gimen cerrado con programa
+de reinserci&#243;n social o la libertad asistida especial con
+internaci&#243;n parcial, el tribunal podr&#225; imponer
+complementariamente una sanci&#243;n de libertad asistida en
+cualquiera de sus formas, por un m&#225;ximo que no supere el
+tiempo de la condena principal. Esta &#250;ltima se cumplir&#225;:
+
+     a) Con posterioridad a la ejecuci&#243;n de la pena
+privativa de libertad, siempre y cuando en total no se
+supere la duraci&#243;n m&#225;xima de &#233;sta, o
+     b) En forma previa a su ejecuci&#243;n. En este caso la
+pena principal quedar&#225; en suspenso y en car&#225;cter
+condicional, para ejecutarse en caso de incumplimiento de la
+libertad asistida en cualquiera de sus formas, en el caso de
+las penas que se extienden hasta quinientos cuarenta d&#237;as.
+
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">19 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282719">
+          <Texto>              P&#225;rrafo 5&#186;
+
+     De la determinaci&#243;n de las sanciones</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 5&#186;       De la determinaci&#243;n de las sanciones</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189353">
+              <Texto>     Art&#237;culo 20.- Finalidad de las sanciones y otras
+consecuencias. Las sanciones y consecuencias que esta ley
+establece tienen por objeto hacer efectiva la
+responsabilidad de los adolescentes por los hechos
+delictivos que cometan, de tal manera que la sanci&#243;n forme
+parte de una intervenci&#243;n socioeducativa amplia y orientada
+a la plena integraci&#243;n social.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">20 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189354">
+              <Texto>
+     Art&#237;culo 21.- Reglas para la determinaci&#243;n de la pena
+de base. Para establecer la pena que servir&#225; de base a la
+determinaci&#243;n de la que deba imponerse con arreglo a la
+presente ley, el tribunal deber&#225; aplicar, a partir de la
+pena inferior en un grado al m&#237;nimo de los se&#241;alados por
+la ley para cada uno de los delitos correspondientes, las
+reglas previstas en los art&#237;culos 50 a 78 del C&#243;digo Penal
+que resulten aplicables, con excepci&#243;n de lo dispuesto en
+el art&#237;culo 69 de dicho C&#243;digo. No se aplicar&#225; por ello
+ninguna de las dem&#225;s disposiciones que inciden en la
+cuantificaci&#243;n de la pena conforme a las reglas generales
+incluyendo al art&#237;culo 351 del C&#243;digo Procesal Penal.
+
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">21 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2007-06-02" derogado="no derogado" idParte="8189355">
+              <Texto>
+     Art&#237;culo 22.- Aplicaci&#243;n de los l&#237;mites m&#225;ximos de
+las penas privativas de libertad. Si la sanci&#243;n calculada
+en la forma dispuesta en el art&#237;culo precedente supera los
+l&#237;mites m&#225;ximos dispuestos en el art&#237;culo 18, su
+extensi&#243;n definitiva deber&#225; ajustarse a dichos l&#237;mites.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">22 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189356">
+              <Texto>
+     Art&#237;culo 23.- Reglas para la determinaci&#243;n de las
+alternativas de pena. La determinaci&#243;n de las penas que
+podr&#225;n imponerse a los adolescentes conforme al siguiente
+art&#237;culo, se regir&#225; por las reglas siguientes:
+
+     1. Si la extensi&#243;n de la pena aplicable conforme a los
+art&#237;culos precedentes supera los cinco a&#241;os de privaci&#243;n
+de libertad, el tribunal deber&#225; aplicar la pena de
+internaci&#243;n en r&#233;gimen cerrado con programa de
+reinserci&#243;n social.
+     2. Si la pena va de tres a&#241;os y un d&#237;a a cinco a&#241;os
+de privaci&#243;n de libertad o si se trata de una pena
+restrictiva de libertad superior a tres a&#241;os, el tribunal
+podr&#225; imponer las penas de internaci&#243;n en r&#233;gimen cerrado
+con programa de reinserci&#243;n social, la libertad asistida
+especial con internaci&#243;n parcial o libertad asistida
+especial.
+     3. Si la pena privativa o restrictiva de libertad se
+extiende entre quinientos cuarenta y un d&#237;as y tres a&#241;os,
+el tribunal podr&#225; imponer las penas de libertad asistida
+especial con internaci&#243;n parcial, libertad asistida en
+cualquiera de sus formas y prestaci&#243;n de servicios en
+beneficio de la comunidad.
+     4. Si la pena privativa o restrictiva de libertad se
+ubica entre sesenta y uno y quinientos cuarenta d&#237;as, el
+tribunal podr&#225; imponer las penas de libertad asistida
+especial con internaci&#243;n parcial, libertad asistida en
+cualquiera de sus formas, prestaci&#243;n de servicios en
+beneficio de la comunidad o reparaci&#243;n del da&#241;o causado.
+     5. Si la pena es igual o inferior a sesenta d&#237;as, o si
+no constituye una pena privativa o restrictiva de libertad o
+multa, el tribunal podr&#225; imponer las penas de prestaci&#243;n
+de servicios en beneficio de la comunidad, reparaci&#243;n del
+da&#241;o causado o amonestaci&#243;n.
+
+     Tabla Demostrativa Extensi&#243;n de la sanci&#243;n y penas
+aplicables 
+
+     Desde 5 a&#241;os y 1 d&#237;a:
+
+     - Internaci&#243;n en r&#233;gimen cerrado con programa de
+reinserci&#243;n social.
+     
+     Desde 3 a&#241;os y un d&#237;a a 5 a&#241;os:
+
+     - Internaci&#243;n en r&#233;gimen cerrado con programa de
+reinserci&#243;n social.
+     - Libertad asistida especial con internaci&#243;n parcial.
+     - Libertad asistida especial.
+
+     Desde 541 d&#237;as a 3 a&#241;os:
+
+     - Libertad asistida especial con internaci&#243;n parcial.
+     - Libertad asistida simple o especial.
+     - Prestaci&#243;n de servicios en beneficio de la
+comunidad.
+
+     Desde 61 a 540 d&#237;as:
+
+     - Libertad asistida especial con internaci&#243;n parcial.
+     - Libertad asistida simple o especial.
+     - Prestaci&#243;n de servicios en beneficio de la
+comunidad.
+     - Reparaci&#243;n del da&#241;o causado.
+
+     Desde 1 a 60 d&#237;as:
+
+     - Prestaci&#243;n de servicios en beneficio de la
+comunidad.
+     - Reparaci&#243;n del da&#241;o causado.
+     - Amonestaci&#243;n.
+
+     La duraci&#243;n de las sanciones de libertad asistida
+simple, libertad asistida especial y prestaci&#243;n de
+servicios a la comunidad se regir&#225; por lo dispuesto en los
+art&#237;culos 11, 13 y 14 de la presente ley.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">23 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189357">
+              <Texto>     Art&#237;culo 24.- Individualizaci&#243;n de la pena. Sin
+perjuicio de lo dispuesto en los art&#237;culos 19, 25 y 25 bis,
+el tribunal impondr&#225; una sola pena de entre las que fueren
+procedentes, cualquiera fuera el n&#250;mero de los delitos
+cometidos. En su caso, se tomar&#225; como base las sanciones
+aplicables al delito que merezca las de mayor gravedad.
+     La naturaleza y la extensi&#243;n de la pena a imponer se
+orientar&#225; por los objetivos se&#241;alados en el art&#237;culo 20 y
+se determinar&#225; considerando exclusivamente los siguientes
+criterios, debiendo, en cualquier caso, darse estricto
+cumplimiento a lo dispuesto en el art&#237;culo 63 del C&#243;digo
+Penal:
+      
+     1. La gravedad del delito o delitos cometidos,
+considerando especialmente:
+      
+     a. El bien jur&#237;dico protegido, la modalidad escogida
+para su afectaci&#243;n y la extensi&#243;n del da&#241;o causado con su
+comisi&#243;n.
+     b. El empleo de la violencia f&#237;sica o de ensa&#241;amiento
+y la naturaleza y entidad de ellas.
+     c. La utilizaci&#243;n y clase de armas o la provocaci&#243;n
+de un riesgo grave para la vida o la integridad de las
+v&#237;ctimas.
+     d. La calidad en que interviene el condenado y el grado
+de ejecuci&#243;n del hecho.
+      
+     2. Los m&#243;viles y dem&#225;s antecedentes que expliquen la
+ocurrencia de los hechos y el comportamiento delictivo.
+     3. La edad y el desarrollo psicosocial del condenado.
+     4. El comportamiento demostrado con anterioridad y
+posterioridad a la ocurrencia de los hechos, y durante la
+instrucci&#243;n del proceso, particularmente en lo referido a
+la comisi&#243;n previa de otros hechos il&#237;citos sancionados de
+conformidad con esta ley, y lo que fuere relevante para la
+valoraci&#243;n de los hechos enjuiciados.
+      
+     Trat&#225;ndose de la reiteraci&#243;n de delitos el tribunal
+tomar&#225; como base la pena que corresponda al hecho m&#225;s
+grave debiendo, alternativamente, ampliar su extensi&#243;n o
+imponer una m&#225;s gravosa dentro de las alternativas y plazos
+previstos en la ley, seg&#250;n cual fuere el n&#250;mero de los
+delitos, las relaciones o nexos existentes entre ellos y su
+valoraci&#243;n de conjunto conforme a los criterios se&#241;alados
+en los numerales precedentes. En cualquier caso, la pena
+aplicable ser&#225; impuesta con una mayor extensi&#243;n o ser&#225;
+sustituida por una m&#225;s gravosa dentro de las alternativas y
+plazos previstos en la ley, respecto de quienes cometieren
+un crimen habiendo sido sancionado previamente por otro.
+     Las respectivas penas no se impondr&#225;n en caso alguno
+con una extensi&#243;n inferior o superior a la prevista en los
+art&#237;culos 9&#176;, 11, 13, 14 o 18, respectivamente.
+Trat&#225;ndose de las sanciones privativas de libertad, &#233;stas
+tampoco se podr&#225;n imponer con una extensi&#243;n inferior o
+superior a la de la pena resultante de la aplicaci&#243;n del
+art&#237;culo 21, a no ser que sobrepase los l&#237;mites m&#237;nimos o
+m&#225;ximos previstos para cada caso en la presente ley. En
+este &#250;ltimo caso, el l&#237;mite se ajustar&#225; a aquellos.
+     El tribunal deber&#225; especificar y fundamentar en el
+fallo la forma como ha procedido a la fijaci&#243;n de la pena a
+partir de los criterios se&#241;alados indicando los hechos que
+los respaldan.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">24 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189358">
+              <Texto>     Art&#237;culo 25.- Imposici&#243;n conjunta de m&#225;s de una
+pena. Sin perjuicio de lo dispuesto en el art&#237;culo 19,
+s&#243;lo en las situaciones regladas en los numerales 3 y 4 del
+art&#237;culo 23, el tribunal podr&#225; imponer conjuntamente dos
+de las penas que las mismas reglas se&#241;alan, siempre que la
+naturaleza de &#233;stas permita su cumplimiento simult&#225;neo.
+     Lo dispuesto en el inciso precedente tendr&#225; lugar
+s&#243;lo cuando ello permita el mejor cumplimiento de las
+finalidades de las sanciones de esta ley expresadas en el
+art&#237;culo 20 y as&#237; se consigne circunstanciadamente en
+resoluci&#243;n fundada.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">25 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398091">
+              <Texto>
+     Art&#237;culo 25 bis.- Determinaci&#243;n de las sanciones
+accesorias. El comiso de los objetos, documentos e
+instrumentos del delito se impondr&#225; en todas las condenas.
+La prohibici&#243;n de conducir veh&#237;culos motorizados se
+impondr&#225;, en todo caso, cuando concurran los presupuestos
+descritos en el inciso primero del art&#237;culo 12 de la
+presente ley, con una extensi&#243;n m&#237;nima de 6 meses y
+m&#225;xima de 4 a&#241;os.
+     Las medidas accesorias previstas en el art&#237;culo 9&#176; de
+la ley N&#176; 20.066, que establece la Ley de Violencia
+Intrafamiliar, se impondr&#225;n en los casos y formas que las
+justifican conforme a las reglas generales, a excepci&#243;n de
+las previstas en las letras a) y b) cuando el condenado y la
+v&#237;ctima compartieren domicilio, residencia o lugar de
+estudio o trabajo y el primero fuese menor de edad. Estas
+&#250;ltimas s&#243;lo se podr&#225;n imponer en dicho caso, en
+situaciones extremadamente calificadas, debiendo fundarse en
+antecedentes objetivos y espec&#237;ficos de los que se deber&#225;
+dar cuenta de forma detallada en la sentencia debiendo
+adem&#225;s adoptarse los resguardos que garanticen que el
+condenado no quedar&#225; privado de condiciones m&#237;nimas para
+su desarrollo. Las sanciones accesorias de que trata este
+inciso se podr&#225;n imponer, con una extensi&#243;n m&#237;nima de 6
+meses y m&#225;xima de 2 a&#241;os.
+     La prohibici&#243;n de asistir a cualquier espect&#225;culo de
+f&#250;tbol profesional y a sus inmediaciones se aplicar&#225; en
+los casos y formas previstos en la ley N&#176; 19.327,
+incluyendo lo dispuesto en los incisos tercero y cuarto de
+la letra b) del art&#237;culo 16 de dicho cuerpo legal. Las
+sanciones accesorias de que trata este inciso se podr&#225;n
+imponer, con una extensi&#243;n m&#237;nima de 6 meses y m&#225;xima de
+4 a&#241;os.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">25 BIS</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398093">
+              <Texto>
+     Art&#237;culo 25 ter.- Concurso de infracciones
+correspondientes a reg&#237;menes diversos. Si en un mismo
+proceso se debiera imponer condena por delitos cometidos
+siendo menor y mayor de dieciocho a&#241;os de edad se impondr&#225;
+exclusivamente la pena aplicable a estos &#250;ltimos.
+     Se except&#250;a el caso en que fuere m&#225;s grave el delito
+cometido siendo menor de edad, en cuyo caso la pena
+aplicable a las diversas infracciones se impondr&#225; de
+conformidad a las reglas previstas en el presente t&#237;tulo.
+     A los efectos de este art&#237;culo y del siguiente se
+considerar&#225; m&#225;s grave el delito o conjunto de ellos que
+tuviere asignada en la ley una mayor pena de conformidad con
+las reglas generales. No obstante, el tribunal tambi&#233;n
+podr&#225; calificar su mayor gravedad teniendo en cuenta la
+naturaleza y extensi&#243;n o cuant&#237;a de la sanci&#243;n
+comparativa que fuere aplicable en concreto en uno y otro
+caso.
+     Lo dispuesto en el inciso primero, tambi&#233;n se
+aplicar&#225; si la ejecuci&#243;n del delito se iniciare antes del
+cumplimiento de la mayor&#237;a de edad y terminare luego que
+&#233;sta se hubiere alcanzado.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">25 ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398092">
+              <Texto>
+     Art&#237;culo 25 qu&#225;ter.- Unificaci&#243;n de condenas. Si con
+posterioridad a la acusaci&#243;n o requerimiento o durante la
+ejecuci&#243;n de una sanci&#243;n prevista en esta ley, el
+responsable fuere condenado por la comisi&#243;n de un delito
+diverso al que la justifica, el tribunal que deba
+sancionarlo proceder&#225; a regular la pena que hubiere
+correspondido aplicar a la totalidad de los delitos
+cometidos en caso que hubieren sido juzgados conjuntamente
+de conformidad con lo dispuesto en las dem&#225;s reglas del
+presente T&#237;tulo. En dicho caso el tiempo de ejecuci&#243;n que
+se hubiere satisfecho ser&#225; abonado a la nueva condena,
+salvo que se trate de las penas previstas en las letras e) o
+f) del art&#237;culo 6&#176;.
+     Lo dispuesto precedentemente no tendr&#225; lugar
+trat&#225;ndose de la comisi&#243;n de uno o m&#225;s simples delitos de
+menor gravedad respecto de aquellos que fundan la condena en
+curso de ejecuci&#243;n. En dicho caso se aplicar&#225; lo dispuesto
+en el art&#237;culo 52, considerando los hechos, a estos
+efectos, como un quebrantamiento de condena.
+     Lo dispuesto en el inciso precedente tambi&#233;n tendr&#225;
+lugar respecto de todos aquellos que ya se encontraren
+cumpliendo una condena por el m&#225;ximo de las penas que
+autoriza la ley para la sanci&#243;n de los delitos de que se
+trate. Se except&#250;a de esta regla el caso en que el
+condenado cumpliere una pena de internamiento en r&#233;gimen
+cerrado por el m&#225;ximo que autoriza la ley, en cuyo caso se
+aplicar&#225; lo dispuesto en el inciso primero. Si en dicho
+caso el resultado fuese equivalente se podr&#225; aumentar la
+extensi&#243;n del internamiento hasta por un per&#237;odo de tres
+a&#241;os adicionales.
+     A estos efectos no tendr&#225; lugar lo dispuesto en el
+art&#237;culo 164 del C&#243;digo Org&#225;nico de Tribunales.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">25 qu&#225;ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398094">
+              <Texto>
+     Art&#237;culo 25 quinquies.- Unificaci&#243;n de condenas de
+diversos reg&#237;menes. Lo dispuesto en el art&#237;culo anterior
+tambi&#233;n se aplicar&#225; si el nuevo delito ha sido cometido
+siendo el condenado mayor de 18 a&#241;os, a menos que se trate
+de un delito de mayor gravedad o que deba recibir una
+sanci&#243;n superior. En dicho caso tendr&#225; lugar lo dispuesto
+en el art&#237;culo 25 ter, extingui&#233;ndose de pleno derecho la
+condena que se encontrare en curso de ejecuci&#243;n.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">25 QUINQUIES</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189359">
+              <Texto>     Art&#237;culo 26.- L&#237;mites a la imposici&#243;n de sanciones.
+La privaci&#243;n de libertad se utilizar&#225; s&#243;lo como medida de
+&#250;ltimo recurso.
+     En ning&#250;n caso se podr&#225; imponer en virtud de esta ley
+una pena que fuere m&#225;s gravosa que aquella que hubiere de
+ser aplicada en forma efectiva a un adulto que
+hipot&#233;ticamente hubiese sido condenado por un hecho
+an&#225;logo y en equivalentes circunstancias. A dichos efectos
+se tendr&#225; en cuenta su naturaleza y, cuando fuere
+equivalente, su extensi&#243;n. 
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">26 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+      </EstructurasFuncionales>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="T&#237;tulo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282720">
+      <Texto>              TITULO II
+
+            Procedimiento</Texto>
+      <Metadatos>
+        <NombreParte presente="no">&#160;</NombreParte>
+        <TituloParte presente="si">TITULO II             Procedimiento</TituloParte>
+        <Materias>
+          <Materia>Responsabilidad Penal Juvenil </Materia>
+          <Materia>Ley no. 20.084</Materia>
+        </Materias>
+      </Metadatos>
+      <EstructurasFuncionales>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282721">
+          <Texto>              P&#225;rrafo 1&#186;
+
+            Disposiciones generales</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 1&#186;              Disposiciones generales</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189360">
+              <Texto>     Art&#237;culo 27.- Reglas de procedimiento. La
+investigaci&#243;n, juzgamiento y ejecuci&#243;n de la
+responsabilidad por infracciones a la ley penal por parte de
+adolescentes se regir&#225; por las disposiciones contenidas en
+la presente ley y supletoriamente por las normas del C&#243;digo
+Procesal Penal.
+     El conocimiento y fallo de las infracciones respecto de
+las cuales el Ministerio P&#250;blico requiera una pena no
+privativa de libertad se sujetar&#225; a las reglas del
+procedimiento simplificado, seg&#250;n sea el caso, regulados en
+el T&#237;tulo I del Libro IV del C&#243;digo Procesal Penal.
+     El procedimiento abreviado proceder&#225; conforme a las
+reglas generales, a menos que la pena solicitada sea la
+internaci&#243;n en r&#233;gimen cerrado con programa de
+reinserci&#243;n social con una duraci&#243;n superior a los 5
+a&#241;os. Tambi&#233;n podr&#225; solicitarse una sanci&#243;n mixta en la
+medida que se ajuste al plazo antes se&#241;alado.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">27 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398095">
+              <Texto>
+     Art&#237;culo 27 bis.- Consentimiento informado. Siempre
+que el consentimiento del adolescente sea condici&#243;n para
+acceder a un determinado procedimiento, suspenderlo o
+ponerle t&#233;rmino, o que se requiera para efectos de la
+aplicaci&#243;n de la cooperaci&#243;n eficaz contemplada en el
+art&#237;culo 36 bis de esta ley, el Juez deber&#225; cerciorarse,
+antes de resolver, de que ha conversado con el defensor
+privadamente; y que ha sido adecuadamente informado de sus
+derechos y de las implicancias procesales que conllevan
+dichas decisiones. Trat&#225;ndose del procedimiento abreviado
+verificar&#225; en particular si comprende que renuncia al
+juicio oral y que podr&#237;a ser condenado o absuelto. En
+dichas actuaciones el Juez deber&#225; usar un lenguaje
+comprensible acorde a la madurez y desarrollo del
+adolescente.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">27 BIS</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189361">
+              <Texto>     Art&#237;culo 28.- Concurso de procedimientos. Si a una
+misma persona se le imputa una infracci&#243;n sancionada por
+esta ley y un delito cometido siendo mayor de dieciocho
+a&#241;os, la investigaci&#243;n y juzgamiento de estos hechos se
+regir&#225; por las normas del C&#243;digo Procesal Penal aplicable
+a los imputados mayores de edad.
+     Lo dispuesto en el inciso precedente no tendr&#225; lugar
+en los casos previstos en el inciso segundo del art&#237;culo 25
+ter, debiendo en dicho caso darse estricto cumplimiento a lo
+previsto en el presente T&#237;tulo.
+     Por su parte, si en un mismo procedimiento se investiga
+la participaci&#243;n punible de personas mayores y menores de
+edad, tendr&#225; lugar lo dispuesto en el art&#237;culo 185 del
+C&#243;digo Procesal Penal. Sin perjuicio de ello se proceder&#225;
+a la acusaci&#243;n conjunta de todos los delitos y
+responsabilidades, debiendo en todo caso darse estricto
+cumplimiento a las normas que conforme a esta ley son
+aplicables al juzgamiento de los adolescentes, debiendo
+conocer del asunto el Juzgado o Tribunal que ejerciere
+competencia en materia penal de adolescentes. S&#243;lo podr&#225;n
+dictarse diversos autos de apertura del juicio oral si se
+trata estrictamente de alguno de los casos de que trata el
+inciso segundo del art&#237;culo 274 del C&#243;digo Procesal Penal.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">28 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282722">
+          <Texto>              P&#225;rrafo 2&#186;
+
+      Sistema de justicia especializada</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 2&#186;       Sistema de justicia especializada</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189362">
+              <Texto>     Art&#237;culo 29.- Especializaci&#243;n de la justicia penal
+para adolescentes. Los jueces de garant&#237;a, los jueces del
+tribunal de juicio oral en lo penal, as&#237; como los fiscales
+adjuntos y los defensores penales p&#250;blicos que intervengan
+en las causas de adolescentes, deber&#225;n estar capacitados en
+los estudios e informaci&#243;n criminol&#243;gica vinculada a la
+ocurrencia de estas infracciones, en la Convenci&#243;n de los
+Derechos del Ni&#241;o, en las caracter&#237;sticas y
+especificidades de la etapa adolescente y en el sistema de
+ejecuci&#243;n de sanciones establecido en esta misma ley.
+     No obstante, todo fiscal, defensor o juez con
+competencia en materias criminales se encuentra habilitado
+para intervenir, en el marco de sus competencias, si,
+excepcionalmente, por circunstancias derivadas del sistema
+de distribuci&#243;n del trabajo, ello fuere necesario.
+     En virtud de lo dispuesto en los incisos precedentes,
+los comit&#233;s de jueces de los tribunales de garant&#237;a y
+orales en lo penal considerar&#225;n, en el procedimiento
+objetivo y general de distribuci&#243;n de causas, la
+radicaci&#243;n e integraci&#243;n preferente de quienes cuenten con
+dicha capacitaci&#243;n.
+     Cada instituci&#243;n adoptar&#225; las medidas pertinentes
+para garantizar la especializaci&#243;n a que se refiere la
+presente disposici&#243;n.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">29 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398096">
+              <Texto>
+     Art&#237;culo 29 bis.- Especializaci&#243;n de la justicia
+penal para adolescentes. Sin perjuicio de lo dispuesto en el
+art&#237;culo precedente el conocimiento de los procesos
+referidos a la responsabilidad penal regulada en la presente
+ley y su fallo, cuando proceda, corresponder&#225; en exclusiva
+a las salas especializadas, en los lugares en que
+existieren. En dichos casos las competencias
+correspondientes a los fiscales del Ministerio P&#250;blico
+ser&#225;n ejercidas por fiscales adjuntos especializados en la
+instrucci&#243;n de procesos asociados a la responsabilidad
+penal de adolescentes. Asimismo, la defensa penal de quienes
+fueren imputados o acusados y de quienes cumplieren condena
+en virtud de dicha responsabilidad corresponder&#225; igualmente
+a defensores especializados en responsabilidad penal de
+adolescentes, en la medida en que carezcan de abogado.
+     En dichos casos los fiscales y defensores que fueren
+designados como especializados ejercer&#225;n dichas funciones
+en forma exclusiva mientras conserven dicha calidad.
+     El Ministerio P&#250;blico y la Defensor&#237;a Penal P&#250;blica
+procurar&#225; la misma asignaci&#243;n de especializaci&#243;n de
+fiscales y defensores, respectivamente, en los lugares donde
+funcionaren, salas, jornadas o d&#237;as preferentes para el
+conocimiento de los procesos asociados a la responsabilidad
+penal de los adolescentes regulada en la ley N&#176; 20.084, aun
+y cuando no sea obligatorio que su desempe&#241;o en dichas
+funciones se ejerza en forma exclusiva.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">29 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398097">
+              <Texto>
+     Art&#237;culo 29 ter.- Formaci&#243;n y capacitaci&#243;n. Los
+jueces y funcionarios judiciales que se desempe&#241;en en las
+salas especializadas en responsabilidad penal de
+adolescentes de los juzgados de garant&#237;a deber&#225;n haber
+aprobado una formaci&#243;n especializada impartida en el marco
+del programa de perfeccionamiento destinado a los miembros
+de los escalafones primario, secundario y de empleados del
+Poder Judicial. Lo se&#241;alado tambi&#233;n ser&#225; aplicable a
+quienes cumplan dichas funciones en casos de suplencia,
+subrogancia o interinato.
+     Quienes deban cumplir funciones como fiscal o defensor
+especializado, y quienes deban suplirlos o subrogarlos en
+conformidad a la ley, tambi&#233;n deber&#225;n haber aprobado una
+formaci&#243;n especializada, aun y cuando no ejerzan dichas
+funciones en forma exclusiva.
+     El perfeccionamiento y capacitaci&#243;n de que trata el
+presente art&#237;culo deber&#225; comprender, como m&#237;nimo, los
+contenidos de la ley N&#176; 20.084, su reglamento,
+jurisprudencia relevante y la normativa internacional af&#237;n,
+y la normativa institucional del Servicio de Reinserci&#243;n
+Social Juvenil. Incluir&#225;, adem&#225;s, las referencias
+necesarias para comprender los caracteres de las principales
+teor&#237;as explicativas del comportamiento delictivo juvenil
+que cuenten con evidencia emp&#237;rica y del desarrollo
+evolutivo psicosocial y biol&#243;gico de la adolescencia y los
+principales modelos de intervenci&#243;n y pr&#225;cticas efectivas
+que se orienten a motivar un cambio. Deber&#225;, asimismo,
+considerar informaci&#243;n sobre los est&#225;ndares exigidos en
+forma transversal y por programa; sobre la existencia o
+disponibilidad de estos &#250;ltimos en la red y su
+funcionamiento, y sobre los caracteres generales del sistema
+de supervisi&#243;n.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">29 ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189363">
+              <Texto>     Art&#237;culo 30.- Capacitaci&#243;n de las polic&#237;as. Las
+instituciones policiales incorporar&#225;n dentro de sus
+programas de formaci&#243;n y perfeccionamiento, los estudios
+necesarios para que los agentes policiales cuenten con los
+conocimientos relativos a los objetivos y contenidos de la
+presente ley, a la Convenci&#243;n de los Derechos del Ni&#241;o y a
+los fen&#243;menos criminol&#243;gicos asociados a la ocurrencia de
+estas infracciones.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">30 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282723">
+          <Texto>              P&#225;rrafo 3&#186;
+
+       De las medidas cautelares personales</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 3&#186;         De las medidas cautelares personales</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2007-06-02" derogado="no derogado" idParte="8189364">
+              <Texto>     Art&#237;culo 31.- Detenci&#243;n en caso de flagrancia.
+Carabineros de Chile y la Polic&#237;a de Investigaciones, en
+sus respectivos &#225;mbitos de competencia, deber&#225;n poner a
+los adolescentes que se encuentren en las situaciones
+previstas en los art&#237;culos 129 y 131 del C&#243;digo Procesal
+Penal, a disposici&#243;n del juez de garant&#237;a, de manera
+directa y en el menor tiempo posible, no pudiendo exceder de
+24 horas. La audiencia judicial que se celebre gozar&#225; de
+preferencia en su programaci&#243;n. El adolescente s&#243;lo podr&#225;
+declarar ante el fiscal en presencia de un defensor, cuya
+participaci&#243;n ser&#225; indispensable en cualquier actuaci&#243;n
+en que se requiera al adolescente y que exceda de la mera
+acreditaci&#243;n de su identidad. Dicha detenci&#243;n se
+regular&#225;, salvo en los aspectos previstos en este
+art&#237;culo, por el p&#225;rrafo 3&#176; del T&#237;tulo V del Libro I del
+C&#243;digo Procesal Penal. Si se diere lugar a la ampliaci&#243;n
+del plazo de la detenci&#243;n conforme al art&#237;culo 132 de
+dicho C&#243;digo, &#233;sta s&#243;lo podr&#225; ser ejecutada en los
+centros de internaci&#243;n provisoria de que trata la presente
+ley.
+     La detenci&#243;n de una persona visiblemente menor en un
+establecimiento distinto de los se&#241;alados en el inciso
+anterior, constituir&#225; una infracci&#243;n funcionaria grave y
+ser&#225; sancionada con la medida disciplinaria que proceda de
+acuerdo al m&#233;rito de los antecedentes, sin perjuicio de las
+dem&#225;s responsabilidades en que pueda haber incurrido el
+infractor.
+     En la ejecuci&#243;n de la detenci&#243;n e internaci&#243;n
+provisoria que sea decretada deber&#225; darse cumplimiento a lo
+previsto en los art&#237;culos 17 de la ley N&#186; 16.618 y 37,
+letra c), de la Convenci&#243;n Internacional sobre los Derechos
+del Ni&#241;o. El menor privado de libertad siempre podr&#225;
+ejercer los derechos consagrados en los art&#237;culos 93 y 94
+del C&#243;digo Procesal Penal y 37 y 40 de esa Convenci&#243;n. Los
+encargados de dichos centros no podr&#225;n aceptar el ingreso
+de menores sino en virtud de &#243;rdenes impartidas por el juez
+de garant&#237;a competente.
+     Si el hecho imputado al menor fuere alguno de aquellos
+se&#241;alados en el art&#237;culo 124 del C&#243;digo Procesal Penal,
+Carabineros de Chile se limitar&#225; a citar al menor a la
+presencia del fiscal y lo dejar&#225; en libertad, previo
+se&#241;alamiento de domicilio en la forma prevista por el
+art&#237;culo 26 del mismo C&#243;digo.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">31 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189365">
+              <Texto>     Art&#237;culo 32.- Medidas cautelares del procedimiento. La
+internaci&#243;n provisoria en un centro cerrado s&#243;lo ser&#225;
+procedente trat&#225;ndose de la imputaci&#243;n de las conductas
+que de ser cometidas por una persona mayor de dieciocho
+a&#241;os constituir&#237;an cr&#237;menes, debiendo aplicarse cuando
+los objetivos se&#241;alados en el inciso primero del art&#237;culo
+155 del C&#243;digo Procesal Penal no pudieren ser alcanzados
+mediante la aplicaci&#243;n de alguna de las dem&#225;s medidas
+cautelares personales.
+     Se deber&#225; levantar el informe t&#233;cnico de que trata el
+art&#237;culo 37 bis respecto de todo imputado que permaneciere
+m&#225;s de 15 d&#237;as sujeto a internaci&#243;n provisoria o bajo
+sujeci&#243;n a la vigilancia de una autoridad.
+
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">32 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398098">
+              <Texto>
+     Art&#237;culo 32 bis.- Sujeci&#243;n a la vigilancia. Las
+instituciones encargadas de ejecutar la medida cautelar de
+sujeci&#243;n a la vigilancia prevista en la letra b) del inciso
+primero del art&#237;culo 155 del C&#243;digo Procesal Penal, cuando
+procediere, deber&#225;n supervisar el cumplimiento de las
+obligaciones que impone el proceso mediante acciones de
+control, monitoreo y orientaci&#243;n. Deber&#225;n, asimismo,
+coordinar la atenci&#243;n de las necesidades sociales,
+psicol&#243;gicas, educativas, de salud y de orientaci&#243;n
+judicial del adolescente imputado mediante acciones de
+derivaci&#243;n asistida.
+     Finalmente, deber&#225;n tambi&#233;n informar al tribunal
+sobre el curso y desarrollo de la medida con la periodicidad
+que &#233;ste determine.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">32 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398099">
+              <Texto>
+     Art&#237;culo 32 ter.- Cautelares previstas en leyes
+especiales. Las medidas accesorias previstas en el art&#237;culo
+6&#176; podr&#225;n ser impuestas como cautelares conforme a las
+reglas generales, debiendo en cualquier caso tener lugar lo
+dispuesto en el inciso segundo del art&#237;culo 25 bis de la
+presente ley.
+     Asimismo, la prohibici&#243;n de asistir a cualquier
+espect&#225;culo de f&#250;tbol profesional y a sus inmediaciones
+tambi&#233;n se podr&#225; imponer como medida cautelar de
+conformidad con lo dispuesto en el art&#237;culo 15 de la ley
+N&#186; 19.327, de derechos y deberes en los espect&#225;culos de
+f&#250;tbol profesional.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">32 ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189366">
+              <Texto>     Art&#237;culo 33.- Proporcionalidad de las medidas
+cautelares. En ning&#250;n caso podr&#225; el juez dar lugar a una
+medida que parezca desproporcionada en relaci&#243;n con la
+sanci&#243;n que resulte probable de aplicar en caso de condena.
+     El tiempo que el imputado cumpliere en internaci&#243;n
+provisoria, detenido o bajo arresto domiciliario, deber&#225;
+ser abonado &#237;ntegramente en caso que fuere condenado a
+alguna de las penas previstas en las letras a) a d) del
+art&#237;culo 6&#176;, a raz&#243;n de un d&#237;a de cumplimiento por cada
+d&#237;a de internamiento o arresto, o fracci&#243;n igual o
+superior a doce horas, indistintamente. De igual modo, el
+tiempo que el imputado cumpliere bajo arresto domiciliario o
+sujeto a la vigilancia de una instituci&#243;n deber&#225; ser
+abonado &#237;ntegramente trat&#225;ndose de las penas previstas en
+las letras b) a d) del art&#237;culo 6&#176;.
+     En caso que la pena a cumplir fuere inferior al m&#237;nimo
+previsto en la ley para la pena de que se trate, la
+extensi&#243;n efectiva que se deber&#225; cumplir se ajustar&#225; a
+dicho l&#237;mite.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">33 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189367">
+              <Texto>     Art&#237;culo 34.- Permiso de salida diaria. Trat&#225;ndose de
+un adolescente imputado sujeto a una medida de internaci&#243;n
+provisoria, el juez podr&#225;, en casos calificados, concederle
+permiso para salir durante el d&#237;a, siempre que ello no
+vulnere los objetivos de la medida. Al efecto, el juez
+podr&#225; adoptar las providencias que estime convenientes.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">34 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398100">
+          <Texto>
+     P&#225;rrafo 4&#176; De las salidas alternativas al
+procedimiento
+</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 4&#176; De las salidas alternativas al procedimiento</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398101">
+              <Texto>     Art&#237;culo 35.- Principio de oportunidad. Para el
+ejercicio del principio de oportunidad establecido en el
+art&#237;culo 170 del C&#243;digo Procesal Penal, los fiscales
+tendr&#225;n en especial consideraci&#243;n la incidencia que su
+decisi&#243;n podr&#237;a tener en la vida futura del adolescente
+imputado.
+     Asimismo, para la aplicaci&#243;n de dicha norma se tendr&#225;
+como base la pena resultante de la aplicaci&#243;n del art&#237;culo
+21 de la presente ley.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398102">
+              <Texto>      
+     Art&#237;culo 35 bis.- Suspensi&#243;n condicional del
+procedimiento. La suspensi&#243;n condicional del procedimiento
+proceder&#225; conforme a las reglas generales, sin perjuicio de
+las siguientes excepciones:
+      
+     1. No ser&#225; aplicable lo dispuesto en la letra a) del
+inciso tercero del art&#237;culo 237 del C&#243;digo Procesal Penal,
+pudiendo decretarse en cualquier caso, a menos que la pena
+resultante de lo dispuesto en el art&#237;culo 21 fuese de
+aquellas que se&#241;ala el numeral 1 del art&#237;culo 23.
+     2. Se podr&#225; decretar por un plazo no inferior a 6 ni
+superior a los 12 meses.
+     3. El tribunal podr&#225; imponer una o m&#225;s de las
+condiciones se&#241;aladas en el art&#237;culo 238 del C&#243;digo
+Procesal Penal, a excepci&#243;n de las dispuestas en las letras
+e), f) y h) y de la obligaci&#243;n de no residir en un lugar
+determinado. Podr&#225;, asimismo, decretar la obligaci&#243;n de
+reparar a la v&#237;ctima, prestar un servicio a la comunidad o
+de asistir a programas de entrenamiento cognitivo, terapia
+familiar, de tratamiento de alcohol y/u otras drogas, de
+intervenci&#243;n en violencia o abuso sexual u otro semejante.
+     4. Tambi&#233;n se podr&#225; imponer alguna de las medidas
+accesorias previstas en la letra c) del art&#237;culo 6&#176;, en
+cuyo caso tendr&#225; lugar lo dispuesto en el inciso segundo
+del art&#237;culo 25 bis de la presente ley.
+     5. Se deber&#225; precisar la instituci&#243;n o la estrategia
+interinstitucional para ejecutar las condiciones impuestas,
+as&#237; como para supervisar su cumplimiento y la periodicidad
+de la intervenci&#243;n. Se podr&#225;n, asimismo, fijar audiencias
+de control y de seguimiento peri&#243;dicas para verificar el
+cumplimiento de las condiciones impuestas o monitorear la
+asistencia al programa al que hubiere sido derivado.
+Cualquiera de dichas instituciones podr&#225; tambi&#233;n solicitar
+la revocaci&#243;n en los t&#233;rminos del art&#237;culo 239 del
+C&#243;digo Procesal Penal.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398103">
+          <Texto>
+     P&#225;rrafo 5&#186; De la mediaci&#243;n
+</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 5&#186; De la mediaci&#243;n</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398105">
+              <Texto>
+     Art&#237;culo 35 ter.- Mediaci&#243;n. Las causas en que fuere
+procedente la suspensi&#243;n condicional del procedimiento, el
+acuerdo reparatorio o el principio de oportunidad se podr&#225;n
+derivar a mediaci&#243;n, siempre y cuando la v&#237;ctima y el
+imputado consientan libre y voluntariamente en someter el
+conflicto a dicha instancia. La intervenci&#243;n y permanencia
+en el mismo ser&#225;, igualmente, personal y voluntaria, en
+todo momento.
+     Se entiende por mediaci&#243;n la realizaci&#243;n de un
+proceso restaurativo y especializado, en virtud del cual la
+v&#237;ctima y el imputado acuerdan determinar conjuntamente la
+reparaci&#243;n real o simb&#243;lica del da&#241;o ocasionado con la
+comisi&#243;n del delito, asistidos por un mediador.
+     La derivaci&#243;n al procedimiento de mediaci&#243;n, deber&#225;
+realizarla el tribunal, si se hubiere procedido a la
+formalizaci&#243;n del imputado, o la llevar&#225; a cabo el fiscal,
+en caso contrario. En este &#250;ltimo caso, tambi&#233;n podr&#225;
+efectuarla el tribunal a petici&#243;n de la v&#237;ctima y el
+imputado, si se cumplen las condiciones previstas en el
+protocolo de que trata el inciso final del presente
+art&#237;culo. El proceso de mediaci&#243;n no podr&#225; durar m&#225;s de
+90 d&#237;as contados desde su derivaci&#243;n, pudiendo prorrogarse
+hasta por el mismo t&#233;rmino a solicitud fundada del
+mediador.
+     En cualquier caso, la derivaci&#243;n suspende el curso del
+correspondiente proceso. Si en la causa existiere pluralidad
+de imputados o v&#237;ctimas, el procedimiento continuar&#225;
+respecto de quienes no hubieren concurrido a la mediaci&#243;n.
+     Una vez cumplido por parte del imputado lo acordado en
+la mediaci&#243;n, se dar&#225; lugar al archivo provisional o al
+sobreseimiento, seg&#250;n sea el caso, sin perjuicio de lo
+convenido respecto a los efectos civiles del delito.
+     No proceder&#225; la mediaci&#243;n si se hubiere declarado el
+cierre de la investigaci&#243;n ni trat&#225;ndose de procesos
+referidos a delitos dolosos contra la vida, contra la
+libertad ambulatoria, contra la libertad sexual cometidos
+contra personas menores de edad y respecto de los delitos y
+faltas tipificados en la ley N&#176; 20.000, a excepci&#243;n de los
+previstos en los art&#237;culos 4&#176; y 50.
+     El Ministerio de Justicia y Derechos Humanos, el
+Ministerio P&#250;blico y la Defensor&#237;a Penal P&#250;blica
+establecer&#225;n conjuntamente un protocolo estructurado de
+condiciones personales y procesales bajo las que se estima
+procedente la derivaci&#243;n, cuyos contenidos deber&#225;n
+reevaluarse anualmente. Se establecer&#225;n, asimismo,
+exigencias particulares y de car&#225;cter excepcional para la
+derivaci&#243;n de los hechos que fueren constitutivos de
+violencia intrafamiliar. En todo caso deber&#225; darse estricto
+cumplimiento a lo dispuesto en los incisos segundo y tercero
+del art&#237;culo 2&#176; de la ley N&#176; 20.609, que establece
+medidas contra la discriminaci&#243;n.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398106">
+              <Texto>
+     Art&#237;culo 35 qu&#225;ter.- Principios esenciales de la
+mediaci&#243;n. El mediador se cerciorar&#225; de que los
+participantes se encuentren en igualdad de condiciones para
+participar del proceso y adoptar acuerdos. Si no fuese as&#237;,
+propondr&#225; o adoptar&#225;, en su caso, las medidas necesarias
+para que se obtenga ese equilibrio. De no ser ello posible,
+declarar&#225; terminada la mediaci&#243;n.
+     Asimismo, se deber&#225; abstener de realizar actuaciones
+que comprometan la debida imparcialidad que debe
+caracterizar su actuaci&#243;n con los participantes. Si tal
+imparcialidad se viere afectada por cualquier causa, se
+deber&#225; abstener de realizar el proceso de mediaci&#243;n.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 qu&#225;ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398107">
+              <Texto>
+     Art&#237;culo 35 quinquies.- Mediaci&#243;n excepcional. En
+todo caso, tambi&#233;n podr&#225; ser derivado a mediaci&#243;n un
+proceso que no cumpla con las exigencias se&#241;aladas en los
+incisos primero y sexto del art&#237;culo 35 ter, a solicitud de
+la v&#237;ctima, con consentimiento libre e informado del
+imputado y autorizado por el juez de garant&#237;a competente, y
+cumpli&#233;ndose las dem&#225;s exigencias legales. En dicho caso,
+la derivaci&#243;n no suspende el curso del proceso, salvo en
+los delitos del inciso sexto del art&#237;culo 35 ter, respecto
+de los cuales aqu&#233;l no podr&#225; suspenderse.
+     En estos casos la mediaci&#243;n exitosa, con acuerdo
+cumplido por parte del imputado, podr&#225; ser considerada como
+un antecedente para la determinaci&#243;n o suspensi&#243;n de la
+imposici&#243;n de la pena, en la imposici&#243;n o mantenci&#243;n de
+medidas cautelares y en las audiencias de sustituci&#243;n y
+remisi&#243;n de condena.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 quinquies</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398108">
+              <Texto>
+     Art&#237;culo 35 sexies.- Efectos de la mediaci&#243;n
+frustrada. Si la mediaci&#243;n se frustrare por una causa que
+no fuere atribuible al imputado y hubiere sido posible
+constatar signos concretos de responsabilizaci&#243;n, el
+mediador deber&#225; dejar constancia de los mismos en el acta
+respectiva, a efectos de que sean evaluados por el tribunal
+para atenuar su responsabilidad penal si, se llegare a
+imponer una condena. Asimismo, seg&#250;n cual fuere su
+contenido, podr&#225; tambi&#233;n servir como antecedente en las
+audiencias de sustituci&#243;n y remisi&#243;n de condena.
+     Fuera de los casos mencionados en el inciso precedente,
+todo proceso de mediaci&#243;n, frustrada o exitosa, y todos los
+antecedentes referidos a aqu&#233;l, se regir&#225;n por lo
+dispuesto en el art&#237;culo 335 del C&#243;digo Procesal Penal.
+Con ello ninguna de las actuaciones o comunicaciones,
+verbales o escritas, de las partes que se realicen durante
+el proceso de mediaci&#243;n, podr&#225; ser ventilada o comunicada
+a terceros, sin el expreso consentimiento previo y por
+escrito de ambas partes, encontr&#225;ndose el mediador
+resguardado por el secreto profesional. Con todo, el
+mediador quedar&#225; exento del deber de confidencialidad en
+aquellos casos en que se constatare un riesgo inminente
+respecto de la integridad f&#237;sica y/o ps&#237;quica de ni&#241;os,
+ni&#241;as, adolescentes o personas que se encuentren en
+situaci&#243;n de vulnerabilidad.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 sexies</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398109">
+              <Texto>
+     Art&#237;culo 35 septies.- Programa de mediaci&#243;n. A los
+efectos de lo dispuesto en el presente P&#225;rrafo, el Servicio
+Nacional de Reinserci&#243;n Social Juvenil dispondr&#225; de un
+programa especial de mediaci&#243;n penal, integrado por
+mediadores p&#250;blicos o contratados de conformidad a la ley
+N&#176; 19.886, de Bases sobre Contratos Administrativos de
+Suministro y Prestaci&#243;n de Servicios, y su Reglamento.
+     Los mediadores deber&#225;n encontrarse acreditados en un
+Registro de Mediadores Penales. El procedimiento, requisitos
+de ingreso y permanencia, supervisi&#243;n y sanci&#243;n, as&#237; como
+tambi&#233;n las causales de eliminaci&#243;n del Registro, se
+establecer&#225;n a trav&#233;s de un Reglamento, de conformidad a
+lo dispuesto en el art&#237;culo 33 de la ley org&#225;nica que crea
+el Servicio Nacional de Reinserci&#243;n Social Juvenil.
+     En todo caso, para inscribirse en el Registro del
+inciso anterior, se requerir&#225; poseer t&#237;tulo profesional de
+una carrera universitaria que tenga, al menos, ocho
+semestres de duraci&#243;n, otorgado por una instituci&#243;n de
+educaci&#243;n superior del Estado o reconocida por &#233;ste;
+acreditar formaci&#243;n especializada en mediaci&#243;n y en
+materias de infancia, adolescencia, victimolog&#237;a, proceso
+penal juvenil y justicia restaurativa, y no haber sido
+condenada por crimen o simple delito, por maltrato
+constitutivo de violencia intrafamiliar, en conformidad a lo
+dispuesto por el art&#237;culo 8&#176; de la ley N&#176; 20.066, o
+sancionada por la ley N&#176; 20.609, que establece medidas
+contra la discriminaci&#243;n.
+     El incumplimiento de los requisitos y de los principios
+establecidos en el art&#237;culo siguiente por parte del
+mediador, ser&#225; considerado una falta grave y dar&#225; lugar a
+las sanciones administrativas procedentes. Se deber&#225;n
+asimismo adoptar las medidas sancionatorias que procedieren
+en ejercicio de las facultades de supervisi&#243;n y asistencia
+t&#233;cnica que se reconocen al Servicio Nacional de
+Reinserci&#243;n Social Juvenil. En su caso, se deber&#225; hacer
+uso de las sanciones previstas en el art&#237;culo 49 de la Ley
+que crea dicho Servicio.
+     El programa de mediaci&#243;n penal deber&#225; tambi&#233;n
+ofrecer un mecanismo que permita a las partes acceder a la
+informaci&#243;n necesaria para resolver su intervenci&#243;n en el
+programa de mediaci&#243;n. El programa se encargar&#225; adem&#225;s de
+la supervisi&#243;n del cumplimiento de los acuerdos alcanzados
+y de las certificaciones que correspondan.
+     La mediaci&#243;n de que trata este P&#225;rrafo ser&#225; siempre
+gratuita para las partes.
+     Toda persona que cumpla funciones como mediador deber&#225;
+informar mensualmente al Ministerio P&#250;blico o al Tribunal,
+seg&#250;n corresponda, sobre las mediaciones que est&#233;n a su
+cargo, indicando exclusivamente si se encuentran activas.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">35 septies</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2023-01-12" derogado="no derogado" idParte="9282724">
+          <Texto>              P&#225;rrafo 6&#186;
+
+Inicio de la persecuci&#243;n de la responsabilidad por la
+infracci&#243;n a la ley penal por parte de un adolescente
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 6&#186; Inicio de la persecuci&#243;n de la responsabilidad por la infracci&#243;n a la ley penal por parte de un adolescente</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189369">
+              <Texto>     Art&#237;culo 36.- Primera audiencia.- De la realizaci&#243;n
+de la primera audiencia a que deba comparecer el imputado
+deber&#225; notificarse a sus padres o a la persona que lo tenga
+bajo su cuidado. Si el juez lo considera necesario,
+permitir&#225; la intervenci&#243;n de &#233;stos, si estuvieren
+presentes en la audiencia.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">36 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398110">
+              <Texto>
+     Art&#237;culo 36 bis.- Cooperaci&#243;n eficaz. Lo dispuesto en
+el art&#237;culo 22 y el P&#225;rrafo 2&#186; del T&#237;tulo III de la ley
+N&#186; 20.000 ser&#225; aplicable a la sustanciaci&#243;n y fallo de
+cualquiera de los procesos incoados en virtud de la presente
+ley. En estos casos se dar&#225; tambi&#233;n aplicaci&#243;n a lo
+previsto en el art&#237;culo 27 bis. Se tendr&#225;n especialmente
+en cuenta las circunstancias y necesidades de los
+adolescentes al adoptarse las medidas especiales de
+protecci&#243;n previstas en los art&#237;culos 30 y siguientes de
+la ley N&#186; 20.000.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">36 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189370">
+              <Texto>     Art&#237;culo 37.- Juicio Inmediato. Las reglas del juicio
+inmediato establecidas en el art&#237;culo 235 del C&#243;digo
+Procesal Penal ser&#225;n plenamente aplicables cada vez que el
+fiscal lo solicite y especialmente cuando se trate de una
+infracci&#243;n flagrante imputada a un adolescente.
+     En estos casos, s&#243;lo por razones fundadas que el
+fiscal se&#241;alar&#225; en su petici&#243;n, el juez de garant&#237;a
+podr&#225; autorizar la realizaci&#243;n de diligencias concretas y
+determinadas para la investigaci&#243;n de una infracci&#243;n
+flagrante, las que no podr&#225;n exceder de 60 d&#237;as, rigiendo,
+en lo dem&#225;s, lo dispuesto en el art&#237;culo siguiente. Igual
+derecho asistir&#225; a la defensa del imputado, en el mismo
+caso.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">37 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398111">
+              <Texto>
+     Art&#237;culo 37 bis.- Informe t&#233;cnico. El Ministerio
+P&#250;blico o la Defensa podr&#225;n solicitar al tribunal
+correspondiente, por escrito o verbalmente, la emisi&#243;n de
+un informe t&#233;cnico en cualquier etapa del procedimiento, a
+ser evacuado por el Servicio Nacional de Reinserci&#243;n Social
+Juvenil.
+     Dicho informe deber&#225; referirse a los criterios
+se&#241;alados en el inciso segundo del art&#237;culo 24. S&#243;lo
+podr&#225; ser utilizado en las actuaciones judiciales relativas
+a la determinaci&#243;n de la pena, una vez evacuado el
+veredicto condenatorio.
+     La infracci&#243;n de la obligaci&#243;n de reserva se
+sancionar&#225; conforme a las reglas generales.
+     La resoluci&#243;n que apruebe la expedici&#243;n del informe
+se&#241;alado en este art&#237;culo deber&#225; indicar el plazo m&#225;ximo
+en que &#233;ste debe ser evacuado, el cual no podr&#225; superar
+los quince d&#237;as. En casos calificados, el tribunal, en la
+misma resoluci&#243;n, podr&#225; fundadamente disponer de un plazo
+de hasta veinte d&#237;as. Con todo, en ning&#250;n caso el tribunal
+podr&#225; establecer un plazo inferior a los ocho d&#237;as. La
+resoluci&#243;n de que trata este art&#237;culo no ser&#225; susceptible
+de recurso alguno.
+     El tribunal deber&#225; notificar al Servicio Nacional de
+Reinserci&#243;n Social Juvenil dicha resoluci&#243;n inmediatamente
+por la v&#237;a m&#225;s expedita posible.
+     El incumplimiento del plazo se&#241;alado en el inciso
+cuarto ser&#225; considerado una falta grave y dar&#225; lugar a las
+sanciones administrativas procedentes. Este apercibimiento
+deber&#225; constar expresamente en la resoluci&#243;n de que tratan
+los incisos precedentes.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">37 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189371">
+              <Texto>     Art&#237;culo 38.- Plazo para declarar el cierre de la
+investigaci&#243;n. Transcurrido el plazo m&#225;ximo de seis meses
+desde la fecha en que la investigaci&#243;n hubiere sido
+formalizada, el fiscal proceder&#225; a cerrarla, a menos que el
+juez le hubiere fijado un plazo inferior, y sin perjuicio de
+la posibilidad de solicitar una ampliaci&#243;n en dicho caso de
+conformidad con las reglas generales. Antes de cumplirse
+cualquiera de estos plazos, el fiscal podr&#225; solicitar,
+fundadamente, su ampliaci&#243;n por un m&#225;ximo de dos meses.
+     En cualquier caso, dicho plazo se deber&#225; suspender si
+se hubiere derivado el conflicto a una instancia de
+mediaci&#243;n y mientras &#233;sta dure.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">38 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2023-01-12" derogado="no derogado" idParte="9282725">
+          <Texto>              P&#225;rrafo 7&#186;
+
+           Juicio oral y sentencia
+
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 7&#186;            Juicio oral y sentencia</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189372">
+              <Texto>     Art&#237;culo 39.- Audiencia del juicio oral. El juicio
+oral, en su caso, deber&#225; tener lugar no antes de los 15 ni
+despu&#233;s de los 30 d&#237;as siguientes a la notificaci&#243;n del
+auto de apertura del juicio oral.
+     En ning&#250;n caso el juicio podr&#225; suspenderse o
+interrumpirse por un t&#233;rmino superior a 72 horas.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">39 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189373">
+              <Texto>     Art&#237;culo 40.- Audiencia de determinaci&#243;n de la pena.
+La audiencia a que se refiere el inciso final del art&#237;culo
+343 del C&#243;digo Procesal Penal deber&#225; siempre llevarse a
+cabo en caso de dictarse sentencia condenatoria, pudiendo el
+tribunal diferir la determinaci&#243;n de la pena y la
+redacci&#243;n y lectura del fallo hasta por un m&#225;ximo de 2
+d&#237;as adicionales. Antes de finalizar la audiencia el
+tribunal podr&#225; realizar consultas a los intervinientes o
+pedir aclaraciones necesarias para resolver.
+     Si ninguna de las partes hubiere solicitado un informe
+t&#233;cnico proceder&#225; el Tribunal a requerirlo, pudiendo en
+dicho caso ampliarse la audiencia de determinaci&#243;n de la
+pena hasta por un m&#225;ximo de 8 d&#237;as en total. Podr&#225;,
+asimismo, requerir la presencia de quienes hubieren
+intervenido en su preparaci&#243;n en calidad de peritos o
+solicitar la actualizaci&#243;n de un informe evacuado en el
+curso del procedimiento, sea de oficio o a petici&#243;n de
+alguna de las partes.
+     En todo caso el tribunal requerir&#225; la informaci&#243;n
+actualizada de los centros y programas vigentes, su
+cobertura y disponibilidad.
+     Lo dispuesto en el presente art&#237;culo ser&#225; aplicable a
+toda condena, sea que se pronuncie en un juicio oral, tras
+un procedimiento simplificado o abreviado.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">40 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398143">
+              <Texto>
+     Art&#237;culo 40 bis.- Plan de intervenci&#243;n. La ejecuci&#243;n
+de las condenas impuestas quedar&#225; sujeta a la aprobaci&#243;n
+judicial de un plan de intervenci&#243;n, estructurado a partir
+de las reglas t&#233;cnicas que al efecto determine el Servicio
+Nacional de Reinserci&#243;n Social Juvenil, y que deber&#225; tener
+lugar en un m&#225;ximo de 15 d&#237;as desde la fecha en que se
+comunica la sentencia conforme lo dispuesto en el art&#237;culo
+468 del C&#243;digo Procesal Penal. Dicha comunicaci&#243;n se har&#225;
+en audiencia ante el Tribunal encargado de la ejecuci&#243;n de
+la sentencia, siendo obligatoria la presencia del condenado.
+     El plan de intervenci&#243;n deber&#225; responder al
+diagn&#243;stico sociocriminol&#243;gico del adolescente condenado
+debiendo precisar los objetivos, los indicadores de logro de
+dichos objetivos, las &#225;reas de intervenci&#243;n conforme a lo
+dispuesto en los art&#237;culos 13, 14, 16 y 17 de la presente
+ley y las actividades a desarrollar por parte del equipo
+t&#233;cnico encargado de su ejecuci&#243;n. Asimismo, fijar&#225; los
+plazos para la evaluaci&#243;n de dicha ejecuci&#243;n.
+     El incumplimiento del plazo de 15 d&#237;as se&#241;alado en el
+inciso primero, ser&#225; considerado una falta grave y dar&#225;
+lugar a las sanciones administrativas procedentes. Se
+deber&#225;n asimismo adoptar las medidas sancionatorias que
+procedieren en ejercicio de las facultades de supervisi&#243;n y
+asistencia t&#233;cnica que se reconocen al Servicio Nacional de
+Reinserci&#243;n Social Juvenil. En su caso, se deber&#225; hacer
+uso de las sanciones previstas en el art&#237;culo 49 de la ley
+que crea dicho Servicio.
+     En todo caso, siempre tendr&#225; lugar lo dispuesto en el
+art&#237;culo 41 bis de la presente ley.
+     Toda modificaci&#243;n que sufra el plan de intervenci&#243;n
+requerir&#225; de una nueva autorizaci&#243;n en audiencia judicial
+en la medida en que var&#237;e las condiciones de ejecuci&#243;n de
+la condena y a menos que las razones que lo motivan hayan
+sido objeto de controversia judicial.
+     Lo dispuesto en el presente art&#237;culo no ser&#225;
+aplicable a la condena prevista en la letra h) del art&#237;culo
+6&#176;. Trat&#225;ndose de las condenas previstas en las letras e)
+y f) de dicha disposici&#243;n tendr&#225; lugar lo se&#241;alado en el
+art&#237;culo siguiente.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">40 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398144">
+              <Texto>
+     Art&#237;culo 40 ter.- Si la condena impusiere las penas de
+reparaci&#243;n del da&#241;o causado o prestaci&#243;n de servicios en
+beneficio de la comunidad, el tribunal derivar&#225; al
+condenado a un programa de mediaci&#243;n para la fijaci&#243;n de
+una propuesta sobre las condiciones espec&#237;ficas de
+cumplimiento de dichas condenas, suspendiendo el plazo a que
+se refiere el art&#237;culo precedente.
+     En caso alguno la mediaci&#243;n podr&#225; extenderse m&#225;s
+all&#225; de dicho objetivo. Los mediadores deber&#225;n asimismo
+observar los protocolos y orientaciones t&#233;cnicas que
+imparta el Servicio Nacional de Reinserci&#243;n Social Juvenil
+en relaci&#243;n a la ejecuci&#243;n de dichas condenas.
+     Si se frustrare la mediaci&#243;n o si esta no fuere
+procedente acorde a lo dispuesto en el art&#237;culo 35 ter, el
+tribunal determinar&#225; las condiciones de cumplimiento de
+dichas condenas conforme a las reglas generales. En dicho
+caso, se tendr&#225; en cuenta el caso en que la frustraci&#243;n se
+produjere por causas que no fueren atribuibles al condenado</Texto>
+              <Metadatos>
+                <NombreParte presente="si">40 ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398145">
+              <Texto>
+     Art&#237;culo 40 qu&#225;ter.- Remisi&#243;n de antecedentes. Si la
+condena impusiere las penas de reparaci&#243;n del da&#241;o
+causado, prestaci&#243;n de servicios en beneficio de la
+comunidad o amonestaci&#243;n y en el curso del proceso se
+conocieren antecedentes que den cuenta de que el condenado
+presenta adicci&#243;n a las drogas o al alcohol, el tribunal
+ordenar&#225; en la misma sentencia que dichos antecedentes sean
+remitidos a la autoridad competente, seg&#250;n se trate de un
+condenado menor o mayor de edad, para la adopci&#243;n de las
+medidas o acciones que corresponda aplicar.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">40 qu&#225;ter</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2021-11-30" derogado="no derogado" idParte="8189374">
+              <Texto>     Art&#237;culo 41.- Suspensi&#243;n de la imposici&#243;n de
+condena. Cuando hubiere m&#233;rito para aplicar sanciones
+privativas o restrictivas de libertad iguales o inferiores a
+540 d&#237;as, pero concurrieren antecedentes favorables que
+hicieren desaconsejable su imposici&#243;n, el juez podr&#225;
+dictar la sentencia y disponer en ella la suspensi&#243;n de la
+pena y sus efectos por un plazo de seis meses.
+     Transcurrido el plazo previsto en el inciso anterior
+sin que el imputado hubiere sido objeto de nuevo
+requerimiento o de una formalizaci&#243;n de la investigaci&#243;n,
+el tribunal dejar&#225; sin efecto la sentencia y, en su
+reemplazo, decretar&#225; el sobreseimiento definitivo de la
+causa.
+     Esta suspensi&#243;n no afectar&#225; la responsabilidad civil
+derivada del delito.
+     Lo dispuesto en este art&#237;culo es sin perjuicio de la
+posibilidad de decretar la suspensi&#243;n condicional del
+procedimiento por un plazo no inferior a 6 ni superior a los
+12 meses.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">41 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398146">
+              <Texto>
+     Art&#237;culo 41 bis.- Ejecuci&#243;n y cumplimiento de
+condena. El cumplimiento de las condenas de internamiento en
+r&#233;gimen cerrado con programa de reinserci&#243;n social, se
+iniciar&#225; el d&#237;a en que quede ejecutoriada la sentencia que
+las impone.
+     En las dem&#225;s condenas la ejecuci&#243;n se iniciar&#225; el
+d&#237;a de ingreso efectivo del condenado al respectivo
+programa.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">41 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+      </EstructurasFuncionales>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="T&#237;tulo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282726">
+      <Texto>              TITULO III
+
+De la ejecuci&#243;n de las sanciones y medidas</Texto>
+      <Metadatos>
+        <NombreParte presente="no">&#160;</NombreParte>
+        <TituloParte presente="si">TITULO III  De la ejecuci&#243;n de las sanciones y medidas</TituloParte>
+        <Materias>
+          <Materia>Responsabilidad Penal Juvenil </Materia>
+          <Materia>Ley no. 20.084</Materia>
+        </Materias>
+      </Metadatos>
+      <EstructurasFuncionales>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282727">
+          <Texto>              P&#225;rrafo 1&#186;
+
+             Administraci&#243;n</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 1&#186;              Administraci&#243;n</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189375">
+              <Texto>     Art&#237;culo 42.- Administraci&#243;n de las medidas no
+privativas de libertad. El Servicio Nacional de Reinserci&#243;n
+Social Juvenil asegurar&#225; la existencia en las distintas
+regiones del pa&#237;s de los programas necesarios para la
+ejecuci&#243;n y control de las medidas a que se refiere esta
+ley, las que ser&#225;n ejecutadas por los colaboradores
+acreditados que hayan celebrado los convenios respectivos
+con dicha instituci&#243;n.
+     Para tal efecto, llevar&#225; un registro actualizado de
+los programas existentes en cada comuna del pa&#237;s, el que
+estar&#225; a disposici&#243;n de los tribunales competentes.
+     El Servicio revisar&#225; peri&#243;dicamente la pertinencia e
+idoneidad de los distintos programas, aprobando su
+ejecuci&#243;n por parte de los colaboradores acreditados y
+fiscalizando el cumplimiento de sus objetivos.
+     En la modalidad de libertad asistida especial se
+asegurar&#225; la intervenci&#243;n de la red institucional y de
+protecci&#243;n del Estado, seg&#250;n se requiera. Ser&#225;
+responsabilidad del Servicio Nacional de Reinserci&#243;n Social
+Juvenil la coordinaci&#243;n con los respectivos servicios
+p&#250;blicos.
+     El reglamento a que alude el inciso final del art&#237;culo
+siguiente contendr&#225; las normas necesarias para dar
+cumplimiento a lo establecido en este art&#237;culo.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">42 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189376">
+              <Texto>
+     Art&#237;culo 43.- Centros de privaci&#243;n de libertad. La
+administraci&#243;n de los Centros Cerrados de Privaci&#243;n de
+Libertad y de los recintos donde se cumpla la medida de
+internaci&#243;n provisoria, corresponder&#225; siempre y en forma
+directa al Servicio Nacional de Reinserci&#243;n Social Juvenil,
+con excepci&#243;n de los se&#241;alados en la letra a) siguiente,
+cuya administraci&#243;n podr&#225; corresponder en forma directa al
+Servicio Nacional de Reinserci&#243;n Social Juvenil o a los
+colaboradores acreditados que hayan celebrado los convenios
+respectivos con dicha instituci&#243;n.
+     Para dar cumplimiento a las sanciones privativas de
+libertad y a la medida de internaci&#243;n provisoria contenidas
+en esta ley, existir&#225;n tres tipos de centros:
+
+a)   Los Centros para el cumplimiento de la libertad
+asistida especial con internaci&#243;n parcial.
+b)   Los Centros Cerrados de Privaci&#243;n de Libertad.
+c)   Los Centros de Internaci&#243;n Provisoria.
+
+     Para garantizar la seguridad y la permanencia de los
+infractores en los centros a que se refieren las letras b) y
+c) precedentes, se establecer&#225; en ellos una guardia armada
+de car&#225;cter externo, a cargo de Gendarmer&#237;a de Chile.
+&#201;sta permanecer&#225; fuera del recinto, pero estar&#225;
+autorizada para ingresar en caso de mot&#237;n o en otras
+situaciones de grave riesgo para los adolescentes y revisar
+sus dependencias con el solo objeto de evitarlas.
+     La organizaci&#243;n y funcionamiento de los recintos
+aludidos en el presente art&#237;culo se regular&#225; en un
+reglamento dictado por decreto supremo, expedido por medio
+del Ministerio de Justicia, conforme a las normas contenidas
+en el presente T&#237;tulo.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">43 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189377">
+              <Texto>     Art&#237;culo 44.- Condiciones b&#225;sicas de los centros de
+privaci&#243;n de libertad. La ejecuci&#243;n de las sanciones
+privativas de libertad estar&#225; dirigida a la reintegraci&#243;n
+del adolescente al medio libre.
+     En virtud de ello, deber&#225;n desarrollarse acciones
+tendientes al fortalecimiento del respeto por los derechos
+de las dem&#225;s personas y al cumplimiento del proceso de
+educaci&#243;n formal y considerarse la participaci&#243;n en
+actividades socioeducativas, de formaci&#243;n y de desarrollo
+personal.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">44 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398147">
+              <Texto>
+     Art&#237;culo 44 bis.- R&#233;gimen en internaci&#243;n provisoria.
+La internaci&#243;n provisoria se ejecutar&#225; en t&#233;rminos
+compatibles con la presunci&#243;n de inocencia de la que goza
+el adolescente imputado.
+     Lo dispuesto en el inciso precedente considerar&#225;
+actividades que favorezcan el desarrollo de h&#225;bitos que
+posibiliten una convivencia respetuosa de los derechos de
+los dem&#225;s; la atenci&#243;n en problemas de salud; la
+participaci&#243;n en actividades educativas, de nivelaci&#243;n o
+reforzamiento escolar, deportivas o de apresto laboral, y el
+contacto permanente con la familia.
+     Se deber&#225;n considerar, adem&#225;s, acciones que orienten
+o preparen al adolescente para el cumplimiento de las
+obligaciones que les impone el proceso y su preparaci&#243;n
+para el egreso, cuando corresponda.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">44 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189378">
+              <Texto>     Art&#237;culo 45.- Normas de orden interno y seguridad en
+recintos de privaci&#243;n de libertad. Los adolescentes
+estar&#225;n sometidos a las normas disciplinarias que dicte la
+autoridad para mantener la seguridad y el orden. Estas
+normas deben ser compatibles con los derechos reconocidos en
+la Constituci&#243;n, en la Convenci&#243;n Internacional sobre los
+Derechos del Ni&#241;o, en los dem&#225;s tratados internacionales
+ratificados por Chile que se encuentren vigentes y en las
+leyes.
+     Dichas normas regular&#225;n el uso de la fuerza respecto
+de los adolescentes y contendr&#225;n, a lo menos, los
+siguientes aspectos:
+
+     a) El car&#225;cter excepcional y restrictivo del uso de la
+fuerza, lo que implica que deber&#225; ser utilizada s&#243;lo
+cuando se hayan agotado todos los dem&#225;s medios de control y
+por el menor tiempo posible, y
+     b) La prohibici&#243;n de aplicar medidas disciplinarias
+que constituyan castigos corporales, encierro en celda
+obscura y penas de aislamiento o de celda solitaria, as&#237;
+como cualquier otra sanci&#243;n que pueda poner en peligro la
+salud f&#237;sica o mental del adolescente o sea degradante,
+cruel o humillante.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">45 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189379">
+              <Texto>      Art&#237;culo 46.- Normas disciplinarias en recintos de
+privaci&#243;n de libertad. Las medidas y procedimientos
+disciplinarios que se dispongan deber&#225;n encontrarse
+contemplados en la normativa del establecimiento y tendr&#225;n
+como fundamento principal contribuir a la seguridad y a la
+mantenci&#243;n de una vida comunitaria ordenada, debiendo, en
+todo caso, ser compatibles con el respeto de la dignidad del
+adolescente.
+Para estos efectos, la normativa relativa a dichos
+procedimientos precisar&#225;, a lo menos, los siguientes
+aspectos:
+
+     a) Las conductas que constituyen una infracci&#243;n a la
+disciplina;
+     b) El car&#225;cter y la duraci&#243;n de las sanciones
+disciplinarias que se pueden imponer, y
+     c) La autoridad competente para imponer esas sanciones
+y aquella que deber&#225; resolver los recursos que se deduzcan
+en su contra.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">46 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189380">
+              <Texto>     Art&#237;culo 47.- Excepcionalidad de la privaci&#243;n de
+libertad. Las sanciones privativas de libertad que contempla
+esta ley son de car&#225;cter excepcional. S&#243;lo podr&#225;n
+aplicarse en los casos expresamente previstos en ella y
+siempre como &#250;ltimo recurso.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">47 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189381">
+              <Texto>     Art&#237;culo 48.- Principio de separaci&#243;n. Las personas
+que se encontraren privadas de libertad por la aplicaci&#243;n
+de alguna de las sanciones o medidas previstas en esta ley,
+sea en forma transitoria o permanente, en un lugar
+determinado o en tr&#225;nsito, deber&#225;n permanecer siempre
+separadas de los adultos privados de libertad.
+     Las instituciones encargadas de practicar detenciones,
+de administrar los recintos en que se deban cumplir
+sanciones o medidas que implican la privaci&#243;n de libertad,
+los administradores de los tribunales y, en general, todos
+los organismos que intervengan en el proceso para determinar
+la responsabilidad que establece esta ley, adoptar&#225;n las
+medidas necesarias para dar estricto cumplimiento a lo
+dispuesto en el inciso anterior.
+     El incumplimiento de esta obligaci&#243;n constituir&#225; una
+infracci&#243;n grave a los deberes funcionarios. </Texto>
+              <Metadatos>
+                <NombreParte presente="si">48 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398148">
+              <Texto>
+     Art&#237;culo 48 bis.- Toda persona que se encontrare
+cumpliendo una condena en aplicaci&#243;n de la presente ley o
+que estuviere sujeta a internaci&#243;n provisoria tiene derecho
+a la atenci&#243;n efectiva en materias de salud, incluyendo
+salud mental y programas asociados al tratamiento de
+adicciones y al acceso a un r&#233;gimen de educaci&#243;n formal,
+de conformidad a lo dispuesto en el art&#237;culo 4&#176; del
+decreto con fuerza de ley N&#176; 2, de 2009, del Ministerio de
+Educaci&#243;n, que fija el texto refundido, coordinado y
+sistematizado de la ley N&#186; 20.370 con las normas no
+derogadas del decreto con fuerza de ley N&#176; 1, de 2005.
+     Este &#250;ltimo, en el caso de las condenas de
+internamiento en r&#233;gimen cerrado con programa de
+reinserci&#243;n social, deber&#225; fundarse en un programa que
+tenga en cuenta las especiales condiciones bajo las que se
+desarrolla el proceso de educaci&#243;n formal, teniendo en
+especial consideraci&#243;n la recuperaci&#243;n de las trayectorias
+educativas interrumpidas.
+     Corresponde al Servicio Nacional de Reinserci&#243;n Social
+Juvenil adoptar las medidas necesarias para coordinar una
+adecuada, completa y oportuna cobertura de dichas
+prestaciones por parte de los &#243;rganos sectoriales
+competentes. Corresponde asimismo a los &#243;rganos competentes
+la provisi&#243;n y pertinencia de dichas prestaciones.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">48 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282728">
+          <Texto>              P&#225;rrafo 2&#186;
+
+Derechos y garant&#237;as de la ejecuci&#243;n</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 2&#186;  Derechos y garant&#237;as de la ejecuci&#243;n</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189382">
+              <Texto>     Art&#237;culo 49.- Derechos en la ejecuci&#243;n de sanciones.
+Durante la ejecuci&#243;n de las sanciones que regula esta ley,
+el adolescente tendr&#225; derecho a:
+
+     a) Ser tratado de una manera que fortalezca su respeto
+por los derechos y libertades de las dem&#225;s personas,
+resguardando su desarrollo, dignidad e integraci&#243;n social;
+     b) Ser informado de sus derechos y deberes con
+relaci&#243;n a las personas e instituciones que lo tuvieren
+bajo su responsabilidad;
+     c) Conocer las normas que regulan el r&#233;gimen interno
+de las instituciones y los programas a que se encuentre
+sometido, especialmente en lo relativo a las causales que
+puedan dar origen a sanciones disciplinarias en su contra o
+a que se declare el incumplimiento de la sanci&#243;n;
+     d) Presentar peticiones ante cualquier autoridad
+competente de acuerdo a la naturaleza de la petici&#243;n,
+obtener una respuesta pronta, solicitar la revisi&#243;n de su
+sanci&#243;n en conformidad a la ley y denunciar la amenaza o
+violaci&#243;n de alguno de sus derechos ante el juez, y
+     e) Contar con asesor&#237;a permanente de un abogado.
+Trat&#225;ndose de adolescentes sometidos a una medida privativa
+de libertad, &#233;stos tendr&#225;n derecho a:
+     i) Recibir visitas peri&#243;dicas, en forma directa y
+personal, al menos una vez a la semana;
+     ii) La integridad e intimidad personal;
+     iii) Acceder a servicios educativos, y
+     iv) La privacidad y regularidad de las comunicaciones,
+en especial con sus abogados.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">49 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="P&#225;rrafo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282729">
+          <Texto>           P&#225;rrafo 3&#186;
+
+Del control de ejecuci&#243;n de las sanciones</Texto>
+          <Metadatos>
+            <NombreParte presente="no">&#160;</NombreParte>
+            <TituloParte presente="si">P&#225;rrafo 3&#186;  Del control de ejecuci&#243;n de las sanciones</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+          <EstructurasFuncionales>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189383">
+              <Texto>
+     Art&#237;culo 50.- Competencia en el control de la
+ejecuci&#243;n. Los conflictos de derecho que se susciten
+durante la ejecuci&#243;n de alguna de las sanciones que
+contempla la presente ley ser&#225;n resueltos por el juez de
+garant&#237;a del lugar de domicilio del condenado.
+     En virtud de ello y previa audiencia, el juez de
+garant&#237;a adoptar&#225; las medidas tendientes al respeto y
+cumplimiento de la legalidad de la ejecuci&#243;n y resolver&#225;,
+en su caso, lo que corresponda en caso de quebrantamiento.
+
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">50 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189384">
+              <Texto>     Art&#237;culo 51.- Certificaci&#243;n de cumplimiento. La
+instituci&#243;n que ejecute la sanci&#243;n, informar&#225; sobre el
+total cumplimiento de la misma a su t&#233;rmino, por cualquier
+medio fidedigno, al juez de que trata el art&#237;culo anterior,
+el que deber&#225; certificar dicho cumplimiento.
+     Asimismo, deber&#225; informar de cualquier incumplimiento
+cuando &#233;ste se produzca.
+     En dicho informe deber&#225; incluir las medidas adoptadas
+para asegurar la derivaci&#243;n de las intervenciones que hayan
+formado parte de la ejecuci&#243;n de la sanci&#243;n y del
+correspondiente plan de intervenci&#243;n y que requieran
+continuidad.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">51 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189385">
+              <Texto>     Art&#237;culo 52.- Quebrantamiento de condena. Si el
+adolescente no diere cumplimiento en forma grave o reiterada
+a alguna de las sanciones impuestas en virtud de la presente
+ley, el tribunal encargado del control de la ejecuci&#243;n
+proceder&#225;, previa audiencia y seg&#250;n la gravedad del
+incumplimiento, conforme a las reglas siguientes:
+      
+     1.- Trat&#225;ndose de las penas accesorias previstas en
+las letras a), c) o d) del art&#237;culo 6&#176;, se aplicar&#225; en
+forma sustitutiva la sanci&#243;n de prestaci&#243;n de servicios en
+beneficio de la comunidad por el tiempo m&#237;nimo previsto en
+la ley. Si el adolescente no aceptare la medida, se
+aplicar&#225; la libertad asistida en cualquiera de sus formas
+por el tiempo m&#237;nimo previsto en la ley. Todo lo dicho, sin
+perjuicio de la mantenci&#243;n de las prohibiciones o
+restricciones que ellas importen, por el tiempo restante.
+     2.- Trat&#225;ndose del quebrantamiento de las medidas de
+reparaci&#243;n del da&#241;o y prestaci&#243;n de servicios en
+beneficio de la comunidad, se aplicar&#225; en forma sustitutiva
+la libertad asistida en cualquiera de sus formas por el
+per&#237;odo m&#237;nimo previsto en la ley.
+     3.- El quebrantamiento de la libertad asistida simple o
+de la libertad asistida especial dar&#225; lugar a una
+ampliaci&#243;n del plazo por el que hubiesen sido impuestas
+dichas sanciones o, alternativamente, a su sustituci&#243;n por
+la sanci&#243;n inmediatamente superior, extensiva al tiempo
+m&#237;nimo previsto en la ley, seg&#250;n cu&#225;l hubiese sido la
+naturaleza del incumplimiento y su persistencia.
+     4.- El quebrantamiento de la libertad asistida especial
+con internaci&#243;n parcial podr&#225; sancionarse con una
+ampliaci&#243;n del plazo por el que hubiese sido impuesta dicha
+sanci&#243;n o, alternativamente, por su sustituci&#243;n por una
+pena de internaci&#243;n en un centro cerrado por el tiempo
+m&#237;nimo previsto en la ley, seg&#250;n cu&#225;l hubiese sido la
+naturaleza del incumplimiento y su persistencia. En su caso,
+se proceder&#225; al abono del tiempo que se hubiere satisfecho
+la condena original.
+     5.- El quebrantamiento del r&#233;gimen de libertad
+asistida simple o especial al que fuere sometido el
+adolescente en virtud de lo dispuesto en el art&#237;culo 19,
+facultar&#225; al juez para ordenar que se sustituya su
+cumplimiento por la internaci&#243;n en r&#233;gimen cerrado con
+programa de reinserci&#243;n social por el tiempo que resta.
+      
+     El quebrantamiento que no fuese grave o reiterado
+podr&#225; dar lugar a una intensificaci&#243;n del correspondiente
+plan de intervenci&#243;n.
+     En las audiencias de que trata este art&#237;culo ser&#225;
+obligatoria la presencia del condenado.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">52 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398149">
+              <Texto>
+     Art&#237;culo 52 bis.- Incumplimiento. Si el condenado no
+se presentare a la ejecuci&#243;n de la condena o no concurriere
+a las citaciones que se le comuniquen para la determinaci&#243;n
+del plan de intervenci&#243;n se despachar&#225; orden de arresto,
+suspendi&#233;ndose el plazo se&#241;alado en el inciso primero del
+art&#237;culo 40 bis. La renuencia reiterada ser&#225; tratada como
+quebrantamiento de condena.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">52 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189386">
+              <Texto>     Art&#237;culo 53.- Sustituci&#243;n de condena. El tribunal
+encargado del control de la ejecuci&#243;n de las sanciones
+previstas en esta ley, de oficio o a petici&#243;n del
+adolescente o su defensor, podr&#225; sustituirla por una menos
+gravosa, en tanto ello parezca m&#225;s favorable para la
+integraci&#243;n social del infractor y se hubiere iniciado su
+cumplimiento.
+     La sanci&#243;n sustitutiva no se podr&#225; imponer en una
+extensi&#243;n inferior o superior al m&#237;nimo y m&#225;ximo previsto
+en la ley.
+     Para estos efectos, el juez, en presencia del
+condenado, su abogado, el Ministerio P&#250;blico y un
+representante de la instituci&#243;n encargada de la ejecuci&#243;n
+de la sanci&#243;n, examinar&#225; los antecedentes, el desarrollo
+del plan de intervenci&#243;n, oir&#225; a los presentes y
+resolver&#225;. A esta audiencia podr&#225;n asistir los padres del
+adolescente o las personas que legalmente hubieren ejercido
+la tuici&#243;n antes de su privaci&#243;n de libertad, y la
+v&#237;ctima o su representante. La inasistencia de estos
+&#250;ltimos no ser&#225; nunca obst&#225;culo para el desarrollo de la
+audiencia.
+     La resoluci&#243;n que se pronuncie sobre una solicitud de
+sustituci&#243;n ser&#225; apelable para ante la Corte de
+Apelaciones respectiva.
+     En caso alguno la internaci&#243;n en un r&#233;gimen cerrado
+podr&#225; sustituirse por una de las sanciones previstas en las
+letras e) o f) del art&#237;culo 6&#186;.
+     Trat&#225;ndose de sanciones impuestas en virtud de la
+comisi&#243;n de un crimen respecto de quienes hubiesen sido
+previamente condenados por delito sancionado con pena
+aflictiva, la sustituci&#243;n s&#243;lo proceder&#225; una vez que se
+haya cumplido m&#225;s de la mitad del tiempo de duraci&#243;n de la
+sanci&#243;n originalmente impuesta. 
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">53 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189387">
+              <Texto>     Art&#237;culo 54.- Sustituci&#243;n condicional de las medidas
+privativas de libertad. La sustituci&#243;n de una sanci&#243;n
+privativa de libertad podr&#225; disponerse de manera
+condicionada. De esta forma, si se incumpliere la sanci&#243;n
+sustitutiva, podr&#225; revocarse su cumplimiento orden&#225;ndose
+la continuaci&#243;n de la sanci&#243;n originalmente impuesta por
+el tiempo que faltare.
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">54 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189388">
+              <Texto>     Art&#237;culo 55.- Remisi&#243;n de condena. El tribunal podr&#225;
+remitir el cumplimiento del saldo de condena cuando, en base
+a antecedentes calificados, considere que se ha dado
+cumplimiento a los objetivos pretendidos con su imposici&#243;n.
+Para ello ser&#225; aplicable lo dispuesto en los incisos
+tercero y cuarto del art&#237;culo 53.
+     Para los efectos de resolver acerca de la remisi&#243;n, el
+tribunal deber&#225; contar con un informe favorable del
+Servicio Nacional de Reinserci&#243;n Social Juvenil.
+     Trat&#225;ndose de una sanci&#243;n privativa de libertad, la
+facultad de remisi&#243;n s&#243;lo podr&#225; ser ejercida si se ha
+cumplido m&#225;s de la mitad del tiempo de duraci&#243;n de la
+sanci&#243;n originalmente impuesta o de dos tercios de la
+misma, si se trata de delitos que en el r&#233;gimen de adultos
+pueden recibir una pena igual o superior al presidio o
+reclusi&#243;n mayor en su grado m&#225;ximo.
+
+</Texto>
+              <Metadatos>
+                <NombreParte presente="si">55 </NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                
+              </Metadatos>
+            </EstructuraFuncional>
+            <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398150">
+              <Texto>
+     Art&#237;culo 55 bis.- A efectos de lo dispuesto en los
+tres art&#237;culos precedentes la v&#237;ctima deber&#225; informar su
+domicilio para fines de notificaci&#243;n en la primera
+actuaci&#243;n en que intervenga ante un tribunal o fiscal del
+Ministerio P&#250;blico, pudiendo en dicha oportunidad indicar
+una forma alternativa para recibir dicha comunicaci&#243;n. El
+tribunal o fiscal que hubiere recibido dicha informaci&#243;n
+deber&#225; registrarla y comunicarla oportunamente a quien debe
+resolver.
+     Lo dispuesto tambi&#233;n tendr&#225; lugar en caso que se
+hubiere decretado cualquier tipo de medida que obligue a
+guardar reserva para fines de protecci&#243;n de la v&#237;ctima,
+debiendo el &#243;rgano correspondiente adoptar las medidas de
+resguardo que sean pertinentes.</Texto>
+              <Metadatos>
+                <NombreParte presente="si">55 bis</NombreParte>
+                <TituloParte presente="no">&#160;</TituloParte>
+                <Materias>
+                  <Materia>Responsabilidad Penal Juvenil </Materia>
+                  <Materia>Ley no. 20.084</Materia>
+                </Materias>
+              </Metadatos>
+            </EstructuraFuncional>
+          </EstructurasFuncionales>
+        </EstructuraFuncional>
+      </EstructurasFuncionales>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="T&#237;tulo" fechaVersion="2005-12-07" derogado="no derogado" idParte="9282730">
+      <Texto>              TITULO FINAL</Texto>
+      <Metadatos>
+        <NombreParte presente="no">&#160;</NombreParte>
+        <TituloParte presente="si">TITULO FINAL</TituloParte>
+        <Materias>
+          <Materia>Responsabilidad Penal Juvenil </Materia>
+          <Materia>Ley no. 20.084</Materia>
+        </Materias>
+      </Metadatos>
+      <EstructurasFuncionales>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189389">
+          <Texto>     Art&#237;culo 56.- Cumplimiento de la mayor&#237;a de edad. En
+caso que el imputado o condenado por una infracci&#243;n a la
+ley penal fuere mayor de dieciocho a&#241;os o los cumpliere
+durante la ejecuci&#243;n de cualquiera de las sanciones
+contempladas en esta ley o durante la tramitaci&#243;n del
+procedimiento, continuar&#225; sometido a las normas de esta ley
+hasta el t&#233;rmino de &#233;ste.
+     Si al momento de alcanzar los dieciocho a&#241;os restan
+por cumplir menos de seis meses de la condena de
+internaci&#243;n en r&#233;gimen cerrado, permanecer&#225; en el centro
+de privaci&#243;n de libertad del Servicio Nacional de
+Reinserci&#243;n Social Juvenil.
+     Si al momento de alcanzar los dieciocho a&#241;os le restan
+por cumplir m&#225;s de seis meses de la condena de internaci&#243;n
+en r&#233;gimen cerrado, el Servicio Nacional de Reinserci&#243;n
+Social Juvenil evacuar&#225; un informe fundado al juez de
+control de ejecuci&#243;n en que solicite la permanencia en el
+centro cerrado de privaci&#243;n de libertad o sugiera su
+traslado a un recinto penitenciario administrado por
+Gendarmer&#237;a de Chile.
+     Dicho informe se enviar&#225; al tribunal con a lo menos
+tres meses de anterioridad a la fecha de cumplimiento de la
+mayor&#237;a de edad y se referir&#225; al proceso de reinserci&#243;n
+del adolescente y a la conveniencia, para tal fin, de su
+permanencia en el centro cerrado de privaci&#243;n de libertad.
+El informe deber&#225; comunicarse a todas las partes
+involucradas en el proceso.
+     En caso de ordenar el tribunal su permanencia, se
+revisar&#225; su situaci&#243;n seg&#250;n se desarrolle el proceso de
+reinserci&#243;n en apreciaci&#243;n de la administraci&#243;n del
+centro.
+     En caso de ordenar el tribunal su traslado a un recinto
+penitenciario, las modalidades de ejecuci&#243;n de dicha
+condena deber&#225;n seguir siendo ejecutadas conforme a las
+prescripciones de esta ley.
+     Excepcionalmente, el Servicio Nacional de Reinserci&#243;n
+Social Juvenil podr&#225; solicitar al tribunal de control
+competente que autorice el cumplimiento de la internaci&#243;n
+en r&#233;gimen cerrado en un recinto administrado por
+Gendarmer&#237;a de Chile, cuando el condenado hubiere cumplido
+la mayor&#237;a de edad y sea declarado responsable de la
+comisi&#243;n de un delito o incumpla de manera grave el
+reglamento del centro poniendo en riesgo la vida e
+integridad f&#237;sica de otras personas.
+     En todos los casos previstos en este art&#237;culo, el
+Servicio Nacional de Reinserci&#243;n Social Juvenil,
+Gendarmer&#237;a de Chile y las autoridades que correspondan
+adoptar&#225;n las medidas necesarias para asegurar la
+separaci&#243;n de las personas sujetas a esta ley menores de
+dieciocho a&#241;os con los mayores de edad y de los adultos
+sujetos a esta ley respecto de los condenados conforme a la
+ley penal de adultos.
+
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">56 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="10398151">
+          <Texto>
+     Art&#237;culo 56 bis.- Son apelables las resoluciones
+adoptadas en virtud de lo dispuesto en las reglas que se
+incluyen en el presente P&#225;rrafo 3&#176;.</Texto>
+          <Metadatos>
+            <NombreParte presente="si">56 bis</NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            <Materias>
+              <Materia>Responsabilidad Penal Juvenil </Materia>
+              <Materia>Ley no. 20.084</Materia>
+            </Materias>
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2023-01-12" derogado="no derogado" idParte="8189390">
+          <Texto>      Art&#237;culo 57.- Derogado.
+
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">57 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189391">
+          <Texto>     Art&#237;culo 58.- Restricci&#243;n de libertad de menores de
+catorce a&#241;os. Si se sorprendiere a un menor de catorce
+a&#241;os en la ejecuci&#243;n flagrante de una conducta que,
+cometida por un adolescente constituir&#237;a delito, los
+agentes policiales ejercer&#225;n todas las facultades legales
+para restablecer el orden y la tranquilidad p&#250;blicas y dar
+la debida protecci&#243;n a la v&#237;ctima en amparo de sus
+derechos.
+     Una vez cumplidos dichos prop&#243;sitos, la autoridad
+respectiva deber&#225; poner al ni&#241;o a disposici&#243;n del
+tribunal de familia a fin de que &#233;ste procure su adecuada
+protecci&#243;n. En todo caso, trat&#225;ndose de infracciones de
+menor entidad podr&#225; entregar al ni&#241;o inmediata y
+directamente a sus padres y personas que lo tengan a su
+cuidado y, de no ser ello posible, lo entregar&#225; a un adulto
+que se haga responsable de &#233;l, prefiriendo a aquellos con
+quienes tuviere una relaci&#243;n de parentesco, informando en
+todo caso al tribunal de familia competente.
+     Para los efectos de que el fiscal pueda interrogar al
+menor en calidad de testigo, se estar&#225; a las normas
+generales que regulan la materia.
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">58 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189392">
+          <Texto>     Art&#237;culo 59.- Modificaciones al decreto ley N&#186; 645,
+de 1925. Agr&#233;gase el siguiente inciso final en el art&#237;culo
+2&#186; del decreto ley N&#186; 645, de 1925, que crea el Registro
+Nacional de Condenas:
+     "Los antecedentes relativos a los procesos o condenas
+de menores de edad s&#243;lo podr&#225;n ser consignados en los
+certificados que se emitan para ingresar a las Fuerzas
+Armadas, Carabineros de Chile, Gendarmer&#237;a de Chile y a la
+Polic&#237;a de Investigaciones o para los fines establecidos en
+el inciso primero del presente art&#237;culo.".
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">59 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189393">
+          <Texto>     Art&#237;culo 60.- Modificaciones al C&#243;digo Penal.
+Introd&#250;cense las siguientes modificaciones:
+
+     a) Sustit&#250;yese el n&#250;mero 2&#186; del art&#237;culo 10 por el
+siguiente:
+
+     "2&#186; El menor de dieciocho a&#241;os. La responsabilidad de
+los menores de dieciocho a&#241;os y mayores de catorce se
+regular&#225; por lo dispuesto en la ley de responsabilidad
+penal juvenil.".
+
+     b) Der&#243;gase el n&#250;mero 3&#186; del art&#237;culo 10.
+     c) Supr&#237;mese el inciso primero del art&#237;culo 72.
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">60 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189394">
+          <Texto>      Art&#237;culo 61.- Modificaciones a la ley N&#186; 18.287.
+Der&#243;gase el art&#237;culo 26 de la ley N&#186; 18.287, que
+establece el procedimiento ante los Juzgados de Polic&#237;a
+Local.
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">61 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189395">
+          <Texto>     Art&#237;culo 62.- Modificaciones al C&#243;digo de Justicia
+Militar. Sustit&#250;yense los incisos segundo y tercero del
+art&#237;culo 135, por el siguiente:
+
+     "Los menores de edad exentos de responsabilidad penal
+ser&#225;n puestos a disposici&#243;n del tribunal competente en
+asuntos de familia.".
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">62 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189396">
+          <Texto>     Art&#237;culo 63.- Modificaciones a la Ley de Menores.
+Introd&#250;cense las siguientes modificaciones en la ley N&#186;
+16.618, cuyo texto refundido, coordinado y sistematizado,
+fue fijado por el decreto con fuerza de ley N&#186; 1, de 2000,
+del Ministerio de Justicia:
+
+     a) Der&#243;gase el art&#237;culo 16;
+     b) En el inciso segundo del art&#237;culo 16 bis,
+supr&#237;mese la siguiente oraci&#243;n: "De la misma forma
+proceder&#225; respecto de un menor de diecis&#233;is a&#241;os imputado
+de haber cometido una falta.".
+     c) Supr&#237;mese el inciso cuarto del art&#237;culo 16 bis.
+     d) Der&#243;ganse los art&#237;culos 28 y 29.
+     e) Supr&#237;mese el inciso segundo del art&#237;culo 31.
+     f) Der&#243;ganse los art&#237;culos 41, 51, 52, 53, 58 y 65.
+     g) Sustit&#250;yese el art&#237;culo 71, por el siguiente:
+
+     "Art&#237;culo 71. El Presidente de la Rep&#250;blica, mediante
+decreto supremo expedido mediante el Ministerio de Justicia,
+determinar&#225; los Centros de Diagn&#243;sticos existentes y su
+localizaci&#243;n.".
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">63 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189397">
+          <Texto>     Art&#237;culo 64.- Modificaciones a la ley N&#186; 19.640. En
+el inciso primero del art&#237;culo 72, sustit&#250;yese el guarismo
+"625" por "647", referido a la categor&#237;a "Fiscal Adjunto";
+el guarismo "69" por "70", referido a la categor&#237;a "Jefe de
+Unidad", y el guarismo "860" por "866" referido a la
+categor&#237;a "Profesionales". </Texto>
+          <Metadatos>
+            <NombreParte presente="si">64 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189398">
+          <Texto>     Art&#237;culo 65.- Modificaciones al C&#243;digo Org&#225;nico de
+Tribunales. Introd&#250;cense las siguientes modificaciones:
+1. Al art&#237;culo 14:
+
+     a) En la letra f), a continuaci&#243;n de la palabra
+"penal", sustit&#250;yense la coma (,) y la letra "y" por un
+punto y coma (;).
+     b) Incorp&#243;rase la siguiente letra g), nueva, pasando
+la actual letra g) a ser letra h):
+     "g) Conocer y resolver todas las cuestiones y asuntos
+que la ley de responsabilidad penal juvenil les encomienden,
+y".
+
+     2. Al art&#237;culo 16, en el ac&#225;pite que en cada caso se
+se&#241;ala:
+     a.- Quinta Regi&#243;n de Valpara&#237;so:
+     En el p&#225;rrafo s&#233;ptimo, reempl&#225;zase la expresi&#243;n
+"Vi&#241;a del Mar, con seis jueces," por la siguiente: "Vi&#241;a
+del Mar, con siete jueces,".
+
+      b.- Octava Regi&#243;n del B&#237;o B&#237;o:
+     En el p&#225;rrafo noveno, reempl&#225;zase la expresi&#243;n
+"Coronel, con un juez," por la siguiente: "Coronel, con dos
+jueces,".
+
+     c.- D&#233;cima Regi&#243;n de Los Lagos:
+     En el p&#225;rrafo final, reempl&#225;zase la expresi&#243;n
+"Castro, con un juez," por la siguiente: "Castro, con dos
+jueces,".
+     d.- Regi&#243;n Metropolitana de Santiago:
+     En el p&#225;rrafo segundo, reempl&#225;zase la expresi&#243;n
+"Puente Alto, con siete jueces", por la siguiente:
+"Puente Alto, con ocho jueces".
+     En el p&#225;rrafo s&#233;ptimo, reempl&#225;zanse la expresi&#243;n
+"Cuarto Juzgado de Garant&#237;a de Santiago, con diecisiete
+jueces,", por "Cuarto Juzgado de Garant&#237;a de Santiago, con
+dieciocho jueces,"; la expresi&#243;n "S&#233;ptimo Juzgado de
+Garant&#237;a de Santiago, con ocho jueces,", por "S&#233;ptimo
+Juzgado de Garant&#237;a de Santiago, con diez jueces,"; la
+expresi&#243;n "Octavo Juzgado de Garant&#237;a de Santiago, con
+nueve jueces," por "Octavo Juzgado de Garant&#237;a de Santiago,
+con diez jueces,", y la expresi&#243;n "Noveno Juzgado de
+Garant&#237;a de Santiago, con diecisiete jueces," por "Noveno
+Juzgado de Garant&#237;a de Santiago, con dieciocho jueces,".
+
+     3. Al art&#237;culo 18:
+     a) En la letra c), a continuaci&#243;n de la expresi&#243;n
+"juicio oral", elim&#237;nanse la coma (,) y la letra "y", y en
+su reemplazo, introd&#250;cese un punto coma (;).
+
+     b) Interc&#225;lase la siguiente la letra d), nueva,
+pasando la actual letra d) a ser letra e):
+    "d) Conocer y resolver todas las cuestiones y asuntos
+que la ley de responsabilidad penal juvenil les encomienden,
+y".
+
+     4. En el art&#237;culo 21, reempl&#225;zase, en el ac&#225;pite
+referido a la Regi&#243;n Metropolitana de Santiago, la
+expresi&#243;n "Cuarto Tribunal de Juicio Oral en lo Penal de
+Santiago, con quince jueces,", por "Cuarto Tribunal de
+Juicio Oral en lo Penal de Santiago, con dieciocho jueces,".
+
+     5. Incorp&#243;rase un art&#237;culo 47 C, nuevo, del tenor
+siguiente:
+      "Art&#237;culo 47 C.- Trat&#225;ndose de los tribunales de
+juicio oral en lo penal, las Cortes de Apelaciones podr&#225;n
+ejercer las potestades se&#241;aladas en el art&#237;culo 47,
+ordenando que uno o m&#225;s de los jueces del tribunal se
+aboquen en forma exclusiva al conocimiento de las
+infracciones de los adolescentes a la ley penal, en calidad
+de jueces de garant&#237;a, cuando el mejor servicio judicial
+as&#237; lo exigiere.".
+
+     6. Sustit&#250;yese el art&#237;culo 585 bis, por el siguiente:
+     "Art&#237;culo 585 bis. Lo dispuesto en los art&#237;culos 567,
+578, 580 y 581 ser&#225; aplicable a los recintos en que se
+ejecuten las medidas de internaci&#243;n provisoria y de
+internaci&#243;n en r&#233;gimen cerrado establecidas en la ley que
+regula la responsabilidad penal de los adolescentes. </Texto>
+          <Metadatos>
+            <NombreParte presente="si">65 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189399">
+          <Texto>     Art&#237;culo 66.- Modificaciones a la ley N&#186; 19.665.
+Agr&#233;gase en el inciso primero del art&#237;culo 6&#186; de la ley
+N&#186; 19.665, un p&#225;rrafo final del siguiente tenor:
+      "Juzgados con dieciocho jueces: dieciocho jueces,
+cinco funcionarios de la tercera serie del Escalaf&#243;n
+Secundario y cuarenta y tres funcionarios del Escalaf&#243;n del
+Personal de Empleados del Poder Judicial.". </Texto>
+          <Metadatos>
+            <NombreParte presente="si">66 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189400">
+          <Texto>     Art&#237;culo 67.- Modificaciones a la ley N&#186; 19.718.
+Introd&#250;cense las siguientes modificaciones en el art&#237;culo
+28 de la ley N&#186; 19.718, que fija la planta de personal de
+la Defensor&#237;a Penal P&#250;blica:
+
+     a) Reempl&#225;zase, para los profesionales grado 7&#186;, el
+guarismo "16" por "18".
+     b) Reempl&#225;zase, para los administrativos grado 17&#186;,
+el guarismo "20" por "21".
+     c) Reempl&#225;zase, para el Total Planta, el guarismo
+"454" por "457".
+
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">67 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2007-06-02" derogado="no derogado" idParte="8189401">
+          <Texto>     Art&#237;culo 68.- Modificaciones a la ley N&#186; 19.968, de
+Tribunales de Familia. Introd&#250;cense las siguientes
+modificaciones en la ley N&#186; 19.968:
+
+     a) En el n&#250;mero 10 del art&#237;culo 8&#186;, sustit&#250;yese la
+expresi&#243;n "29" por "30" y agr&#233;gase el siguiente p&#225;rrafo
+nuevo despu&#233;s del punto y coma (;) que pasa a ser punto
+seguido (.): "El procedimiento se sujetar&#225; a las reglas
+establecidas en el P&#225;rrafo 4&#186; del T&#237;tulo IV de la
+presente ley;".
+     b) Incorp&#243;rase al art&#237;culo 8&#186; el siguiente numeral
+10 bis, nuevo:
+      "10 bis) Las infracciones que en caso de ser
+ejecutadas por mayores de edad constituir&#237;an faltas y que
+no dan lugar a responsabilidad penal, conforme al art&#237;culo
+102 A. El juzgamiento de las mismas se someter&#225; a las
+reglas establecidas en el P&#225;rrafo 4&#186; del T&#237;tulo IV de la
+presente ley.".
+     c) Incorp&#243;rase, a continuaci&#243;n del art&#237;culo 102, el
+siguiente P&#225;rrafo 4&#186;, nuevo:
+
+              "P&#225;rrafo 4&#186;
+Procedimiento Contravencional ante los Tribunales de Familia
+
+     Art&#237;culo 102 A.- Las faltas contenidas en la
+legislaci&#243;n vigente que sean cometidas por adolescentes,
+constituir&#225;n contravenciones de car&#225;cter administrativo
+para todos los efectos legales y su juzgamiento se sujetar&#225;
+al procedimiento regulado en este P&#225;rrafo.
+     Se except&#250;an de lo dispuesto en el inciso anterior
+&#250;nicamente las faltas tipificadas en los art&#237;culos 494,
+N&#186;s. 1, 4, 5, y 19, este &#250;ltimo en lo que dice relaci&#243;n
+con el art&#237;culo 477; en el art&#237;culo 494 bis, en el
+art&#237;culo 495, N&#176; 21 y en el art&#237;culo 496, N&#186;s. 5 y 26,
+todos del C&#243;digo Penal, y aquellas contempladas en la ley
+N&#186; 20.000 o en los cuerpos normativos que la sustituyan,
+cometidas por adolescentes mayores de 16 a&#241;os, cuyo
+conocimiento estar&#225; sujeto a lo preceptuado por la ley que
+regula la responsabilidad penal de los adolescentes.
+
+     Art&#237;culo 102 B.- Ser&#225; aplicable al proceso
+contravencional lo dispuesto en los P&#225;rrafos 1&#186;, 2&#186; y 3&#186;
+del T&#237;tulo III de esta ley, en lo que no sea incompatible
+con lo dispuesto en el presente T&#237;tulo y con la naturaleza
+infraccional de las faltas a juzgar.
+
+     Art&#237;culo 102 C.- Ser&#225; competente para el conocimiento
+de los asuntos a que se refiere el inciso primero del
+art&#237;culo 102 A el tribunal del lugar en que se hubiere
+ejecutado el hecho. Trat&#225;ndose de los asuntos a que se
+refiere el numeral 10 del art&#237;culo 8&#186;, ser&#225; competente el
+tribunal del domicilio del menor, sin perjuicio de la
+potestad cautelar que pudiere corresponder al tribunal que
+inicialmente conozca del asunto en raz&#243;n del lugar donde se
+cometi&#243; el hecho.
+
+     Art&#237;culo 102 D.- El procedimiento podr&#225; iniciarse con
+el solo m&#233;rito del parte policial que d&#233; cuenta de la
+denuncia interpuesta por un particular o de la falta
+flagrante en que se haya sorprendido a un adolescente. En
+ambos casos la polic&#237;a proceder&#225; a citar al adolescente
+para que concurra a primera audiencia ante el tribunal, lo
+que deber&#225; quedar consignado en el parte respectivo.
+     Los particulares tambi&#233;n podr&#225;n formular la denuncia
+directamente al tribunal.
+
+     Art&#237;culo 102 E.- De la realizaci&#243;n de la primera
+audiencia a que deba comparecer el imputado deber&#225;
+notificarse tambi&#233;n a sus padres o a la persona que lo
+tenga bajo su cuidado, y al denunciante o al afectado,
+seg&#250;n corresponda.
+     Todos quienes sean citados deber&#225;n concurrir a la
+audiencia con sus medios de prueba.
+
+     Art&#237;culo 102 F.- Si el adolescente no concurriere a la
+primera citaci&#243;n, el tribunal podr&#225; ordenar que sea
+conducido a su presencia por medio de la fuerza p&#250;blica. En
+este caso se procurar&#225; que la detenci&#243;n se practique en el
+tiempo m&#225;s pr&#243;ximo posible al horario de audiencias del
+tribunal.
+
+     Art&#237;culo 102 G.- El adolescente tendr&#225; derecho a
+guardar silencio.
+
+     Art&#237;culo 102 H.- Al inicio de la audiencia, el juez
+explicar&#225; al adolescente sus derechos y, sin perjuicio de
+lo dispuesto en el art&#237;culo anterior, lo interrogar&#225; sobre
+la veracidad de los hechos imputados por el requerimiento.
+En caso de que el adolescente reconozca los hechos, el juez
+dictar&#225; sentencia de inmediato, la que no ser&#225; susceptible
+de recurso alguno.
+     En la sentencia se podr&#225; imponer la sanci&#243;n de
+amonestaci&#243;n si &#233;sta resulta proporcionada a la gravedad
+de los hechos y a la edad del adolescente para
+responsabilizarlo por la contravenci&#243;n, a menos que mediare
+reiteraci&#243;n, en cuyo caso deber&#225; imponerse alguna de las
+restantes sanciones previstas en el art&#237;culo 102 J.
+
+     Art&#237;culo 102 I.- Si el adolescente negare los hechos o
+guardare silencio, se realizar&#225; el juzgamiento de
+inmediato, procedi&#233;ndose a o&#237;r a los comparecientes y a
+recibir la prueba, tras lo cual se preguntar&#225; al
+adolescente si tiene algo que agregar. Con su declaraci&#243;n o
+sin ella, el juez pronunciar&#225; sentencia de absoluci&#243;n o
+condena.
+
+     Art&#237;culo 102 J.- El juez podr&#225; imponer al adolescente
+&#250;nicamente alguna de las siguientes sanciones
+contravencionales:
+
+     a) Amonestaci&#243;n;
+     b) Reparaci&#243;n material del da&#241;o;
+     c) Petici&#243;n de disculpas al ofendido o afectado;
+     d) Multa de hasta 2 Unidades Tributarias Mensuales;
+     e) Servicios en beneficio de la comunidad, de
+ejecuci&#243;n instant&#225;nea o por un m&#225;ximo de tres horas, y f)
+Prohibici&#243;n temporal de asistir a determinados
+espect&#225;culos, hasta por tres meses.
+
+     El tribunal podr&#225; aplicar conjuntamente m&#225;s de una de
+las sanciones contempladas en este art&#237;culo, lo que deber&#225;
+fundamentarse en la sentencia.
+
+     Art&#237;culo 102 K.- Las sentencias definitivas dictadas
+en procesos por infracciones cometidas por adolescentes
+ser&#225;n inapelables.
+
+      Art&#237;culo 102 L.- A solicitud de parte, el juez podr&#225;
+sustituir una sanci&#243;n por otra durante el cumplimiento de
+la misma.
+
+      Art&#237;culo 102 M.- En caso de incumplimiento de la
+sanci&#243;n impuesta, el tribunal remitir&#225; los antecedentes al
+Ministerio P&#250;blico para los efectos previstos en el inciso
+segundo del art&#237;culo 240 del C&#243;digo de Procedimiento
+Civil.".
+
+
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">68 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189402">
+          <Texto>     Art&#237;culo 69.- Preferencia para integrar ternas. Sin
+perjuicio de lo dispuesto en el art&#237;culo 281 del C&#243;digo
+Org&#225;nico de Tribunales, tendr&#225;n preferencia para ser
+incluidos en las ternas elaboradas para proveer cargos de
+juez de garant&#237;a unipersonales y juez de letras con
+competencia de garant&#237;a los postulantes que hubieren
+cumplido el curso de especializaci&#243;n a que se refieren los
+art&#237;culos 29 y 56 de la presente ley.
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">69 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+        <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189403">
+          <Texto>     Art&#237;culo 70.- Modificaciones a la Ley Org&#225;nica de
+Gendarmer&#237;a de Chile. Modif&#237;case el decreto ley N&#186; 2.859,
+que contiene la Ley Org&#225;nica de Gendarmer&#237;a de Chile, en
+la forma que sigue:
+
+     1) En el art&#237;culo 3&#186;, letra a), agr&#233;gase a
+continuaci&#243;n del punto final la siguiente oraci&#243;n:
+"Adem&#225;s, deber&#225; estar a cargo de la seguridad perimetral
+de los centros del Servicio Nacional de Menores para la
+internaci&#243;n provisoria y el cumplimiento de las sanciones
+privativas de libertad de los adolescentes por infracci&#243;n
+de ley penal.".
+     2) En el art&#237;culo 3&#186;, agr&#233;gase a continuaci&#243;n de la
+letra c), la siguiente letra d):
+
+     "d) Colaborar en la vigilancia de los Centros del
+Servicio Nacional de Menores para adolescentes que se
+encuentran en internaci&#243;n provisoria o con sanci&#243;n
+privativa de libertad, realizando las siguientes funciones:
+
+     1. Ejercer la vigilancia y custodia perimetral
+permanente de los centros privativos de libertad.
+     2. Controlar el ingreso al centro.
+     3. Colaborar en el manejo de conflictos al interior de
+los centros, tales como fugas, motines y ri&#241;as.
+     4. Asesorar a los funcionarios del Servicio Nacional de
+Menores en el manejo de conflictos internos y de la
+seguridad en general.
+     5. Realizar los traslados de los adolescentes a
+tribunales y a otras instancias externas de acuerdo a
+solicitudes de la autoridad competente.".
+</Texto>
+          <Metadatos>
+            <NombreParte presente="si">70 </NombreParte>
+            <TituloParte presente="no">&#160;</TituloParte>
+            
+          </Metadatos>
+        </EstructuraFuncional>
+      </EstructurasFuncionales>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="transitorio" tipoParte="Art&#237;culo" fechaVersion="2006-06-01" derogado="no derogado" idParte="8189408">
+      <Texto>              ARTICULOS TRANSITORIOS
+
+     Art&#237;culo 1&#186;.- Vigencia. La presente ley entrar&#225; en
+vigencia dieciocho meses despu&#233;s de su publicaci&#243;n, con
+excepci&#243;n de lo dispuesto en las letras a) y c) del
+art&#237;culo 68.
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">1 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189404">
+      <Texto>      Art&#237;culo 2&#186;.- Nombramientos. La provisi&#243;n de los
+cargos de Jueces de Garant&#237;a, Jueces de Tribunal Oral en lo
+Penal y Fiscales del Ministerio P&#250;blico que establece la
+presente ley se realizar&#225; de acuerdo a las reglas generales
+aplicables en cada caso, considerando solamente las
+siguientes excepciones:
+
+     a) Los nuevos cargos deber&#225;n encontrarse provistos con
+a lo menos 45 d&#237;as de antelaci&#243;n a la fecha en que
+empezar&#225; a regir el sistema, de acuerdo con lo dispuesto en
+el art&#237;culo precedente;
+     b) Para los efectos de dar cumplimiento a lo previsto
+en la letra a) en el caso de los Jueces de Garant&#237;a e
+integrantes del Tribunal Oral en lo Penal, las Cortes de
+Apelaciones respectivas deber&#225;n elaborar y remitir al
+Ministerio de Justicia la n&#243;mina con las ternas respectivas
+para cada cargo dentro del plazo de sesenta d&#237;as contado
+desde la publicaci&#243;n de esta ley. </Texto>
+      <Metadatos>
+        <NombreParte presente="si">2 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="transitorio" tipoParte="Art&#237;culo" fechaVersion="2005-12-07" derogado="no derogado" idParte="8189405">
+      <Texto>      Art&#237;culo 3&#186;.- Cursos de especializaci&#243;n. La
+exigencia de especializaci&#243;n y las modalidades de
+integraci&#243;n de la sala del tribunal de juicio oral en lo
+penal y de distribuci&#243;n de asuntos en los tribunales con
+competencia en materias criminales se aplicar&#225;n seis meses
+despu&#233;s de la fecha de entrada en vigencia de la presente
+ley.
+     En todo caso, las Cortes de Apelaciones podr&#225;n
+prorrogar dicho t&#233;rmino por otros seis meses, por motivos
+fundados.".</Texto>
+      <Metadatos>
+        <NombreParte presente="si">3 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="transitorio" tipoParte="Art&#237;culo" fechaVersion="2006-06-01" derogado="no derogado" idParte="8189409">
+      <Texto>
+     Art&#237;culo 4&#186;. Establ&#233;cese una comisi&#243;n formada por
+expertos, la que se encargar&#225; de evaluar la implementaci&#243;n
+de la presente ley e informar trimestralmente acerca del
+estado de avance de la misma a la Comisi&#243;n de
+Constituci&#243;n, Legislaci&#243;n, Justicia y Reglamento del
+Senado y a la Comisi&#243;n de Constituci&#243;n, Legislaci&#243;n y
+Justicia de la C&#225;mara de Diputados. Esta comisi&#243;n ser&#225;
+coordinada por el Ministerio de Justicia.
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">4 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+  </EstructurasFuncionales>
+  <Promulgacion fechaVersion="2005-12-07" derogado="no derogado">
+    <Texto>      Habi&#233;ndose cumplido con lo establecido en el N&#186; 1&#186;
+del Art&#237;culo 93 de la Constituci&#243;n Pol&#237;tica de la
+Rep&#250;blica y por cuanto he tenido a bien aprobarlo y
+sancionarlo; por tanto prom&#250;lguese y ll&#233;vese a efecto como
+Ley de la Rep&#250;blica.
+     Santiago, 28 de noviembre de 2005.- RICARDO LAGOS
+ESCOBAR, Presidente de la Rep&#250;blica.- Luis Bates Hidalgo,
+Ministro de Justicia.
+      Lo que transcribo a Ud. para su conocimiento.- Saluda
+atentamente a Ud., Jaime Arellano Quintana, Subsecretario de
+Justicia.</Texto>
+  </Promulgacion>
+  <Anexos>
+    <Anexo fechaVersion="2005-12-07" derogado="no derogado" idParte="8189407" transitorio="no transitorio">
+      <Metadatos>
+        <Titulo>TRIBUNAL CONSTITUCIONAL - PROYECTO DE LEY QUE ESTABLECE UN SISTEMA DE
+RESPONSABILIDAD DE LOS ADOLESCENTES POR INFRACCIONES A
+LA LEY PENAL</Titulo>
+        
+      </Metadatos>
+      <Texto>              Tribunal Constitucional
+
+Proyecto de ley que establece un sistema de responsabilidad
+de los adolescentes por infracciones a la ley penal
+
+      El Secretario del Tribunal Constitucional, quien
+suscribe, certifica que la Honorable C&#225;mara de Diputados
+envi&#243; el proyecto de ley enunciado en el rubro, aprobado
+por el Congreso Nacional, a fin de que este Tribunal
+ejerciera el control de constitucionalidad respecto de los
+art&#237;culos 29; 50; 53; 61; 62; 63, en lo referente a la
+derogaci&#243;n de los art&#237;culos 28, 29, 31, inciso segundo, 41
+y 65 de la ley N&#186; 16.618; 64; 65; 66; 68, en lo
+concerniente al art&#237;culo 102 C) que se incorpora a la ley
+N&#186; 19.968, y 69, permanentes, y los art&#237;culos 2&#186; y 3&#186;
+transitorios del mismo, y por sentencia de 11 de octubre de
+2005, dictada en los autos Rol N&#186; 459, declar&#243;:
+
+1.   Que los art&#237;culos 29; 50; 53; 61; 62; 63, letra d) y
+letra f), en cuanto se refiere a la derogaci&#243;n del
+art&#237;culo 65 de la ley N&#186; 16.618; 65, N&#186;s. 1), 2), 3), 4)
+y 5); 66, que agrega un p&#225;rrafo final al inciso primero del
+art&#237;culo 6&#186; de la ley N&#186; 19.665 en la medida que se
+refiere a jueces de tribunales de garant&#237;a; 68, en lo
+concerniente al art&#237;culo 102 C) que se incorpora a la ley
+N&#186; 19.968, y 69 permanentes y 2&#186; transitorio del proyecto
+remitido son constitucionales.
+2.   Que no corresponde al Tribunal pronunciarse sobre los
+art&#237;culos permanentes 63, letra e) y letra f), en lo que
+dice relaci&#243;n con la derogaci&#243;n del art&#237;culo 41 de la ley
+N&#186; 16.618; 64; 65, N&#186; 6 y 66, que introduce un p&#225;rrafo
+final al art&#237;culo 6&#186;, inciso primero, de la ley N&#186;
+19.665, en cuanto no se refiere a jueces de tribunales de
+garant&#237;a, y 3&#186; transitorio del proyecto remitido, por
+versar sobre materias que no son propias de ley org&#225;nica
+constitucional.
+
+     Santiago, 11 de noviembre de 2005.- Rafael Larra&#237;n
+Cruz, Secretario.
+</Texto>
+    </Anexo>
+  </Anexos>
+</Norma>

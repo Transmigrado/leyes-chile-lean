@@ -220,11 +220,11 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-12-18
 - **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 3 de 608 (0.5%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 6 de 608 (1.0%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 3 `░░░░░░░░░░` |
+| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 6 `█░░░░░░░░░` |
 | Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 
@@ -233,6 +233,9 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **25**: LeyesChile/Penal/Penas.lean
 - **56**: LeyesChile/Penal/Penas.lean
 - **59**: LeyesChile/Penal/Penas.lean
+- **67**: LeyesChile/Penal/Determinacion.lean
+- **68**: LeyesChile/Penal/Determinacion.lean
+- **68-bis**: LeyesChile/Penal/Determinacion.lean
 
 </details>
 
@@ -268,4 +271,15 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 ## Ley 20.084 de responsabilidad penal adolescente
 
-Texto aún no importado. Artículos anotados: 0.
+- **Versión más reciente de un artículo en el texto importado:** 2023-01-12
+- **Nivel 1, lectura estructural:** 0 de 94 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 0 de 94 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+
+| Parte | Total | Nivel 1 | Nivel 2 |
+|---|---:|---|---|
+| Título: TITULO PRELIMINAR | 5 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO I | 21 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO II | 32 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO III | 18 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO FINAL | 15 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Artículos transitorios | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
