@@ -285,25 +285,30 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 ## Ley 18.216 sobre penas sustitutivas
 
 - **Versión más reciente de un artículo en el texto importado:** 2025-02-12
-- **Nivel 1, lectura estructural:** 0 de 55 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 5 de 55 (9.1%) `██░░░░░░░░░░░░░░░░░░`
+- **Nivel 1, lectura estructural:** 55 de 55 (100.0%) `████████████████████`
+- **Nivel 2, semántica con teoremas:** 10 de 55 (18.2%) `████░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Título: TITULO PRELIMINAR | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TITULO I | 13 | 0 `░░░░░░░░░░` | 3 `██░░░░░░░░` |
-| Título: TITULO II | 14 | 0 `░░░░░░░░░░` | 2 `█░░░░░░░░░` |
-| Título: TÍTULO III | 8 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TÍTULO IV | 8 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TÍTULO V | 3 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Título: TITULO VI | 6 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Título: TITULO PRELIMINAR | 3 | 3 `██████████` | 0 `░░░░░░░░░░` |
+| Título: TITULO I | 13 | 13 `██████████` | 6 `█████░░░░░` |
+| Título: TITULO II | 14 | 14 `██████████` | 2 `█░░░░░░░░░` |
+| Título: TÍTULO III | 8 | 8 `██████████` | 0 `░░░░░░░░░░` |
+| Título: TÍTULO IV | 8 | 8 `██████████` | 2 `██░░░░░░░░` |
+| Título: TÍTULO V | 3 | 3 `██████████` | 0 `░░░░░░░░░░` |
+| Título: TITULO VI | 6 | 6 `██████████` | 0 `░░░░░░░░░░` |
 
 <details><summary>Artículos cubiertos</summary>
 
 - **4**: LeyesChile/Penal/Sustitutivas.lean
+- **7**: LeyesChile/Penal/Revocacion.lean
 - **8**: LeyesChile/Penal/Sustitutivas.lean
+- **9**: LeyesChile/Penal/Revocacion.lean
 - **11**: LeyesChile/Penal/Sustitutivas.lean
+- **12**: LeyesChile/Penal/Revocacion.lean
 - **15**: LeyesChile/Penal/Sustitutivas.lean
+- **26**: LeyesChile/Penal/Revocacion.lean
+- **31**: LeyesChile/Penal/Revocacion.lean
 - **15-bis**: LeyesChile/Penal/Sustitutivas.lean
 
 </details>
