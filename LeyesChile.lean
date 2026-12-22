@@ -42,3 +42,4 @@ import LeyesChile.Penal.Penas
 import LeyesChile.Penal.Determinacion
 import LeyesChile.Penal.Prescripcion
 import LeyesChile.Penal.Concursos
+import LeyesChile.Penal.Participacion

@@ -699,3 +699,14 @@ del tribunal y queda fuera del modelo.
   para delitos con presidio menor en su grado mínimo, sumar penas conviene hasta 8
   delitos y aumentar un grado desde 9. La cláusula de favorabilidad del art. 351
   asegura que el resultado nunca es peor que ninguno de los dos.
+
+## Derecho penal: etapas y participación (`Penal/Participacion.lean`)
+
+- **Los arts. 51 a 54 del Código Penal siguen una regla aditiva exacta:** los grados
+  que se bajan son la suma de los de la etapa (frustrado 1, tentativa 2) y los de la
+  participación (cómplice 1, encubridor 2). Las nueve combinaciones coinciden.
+- **Al bajar grados, un marco amplio se reduce a un solo grado** (art. 61, se baja
+  desde el mínimo): presidio menor en cualquiera de sus grados (hasta 5 años) queda
+  en prisión en su grado máximo (hasta 60 días) para el autor de delito frustrado.
+- **La rebaja puede salir de la escala y terminar en multa** (art. 60): con presidio
+  menor en su grado mínimo, al encubridor de tentativa le corresponde multa.
