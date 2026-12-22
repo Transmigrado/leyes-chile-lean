@@ -128,6 +128,8 @@ repositorio exige revisión por un penalista.
 - [x] Prisión preventiva y medidas cautelares (CPP arts. 139 a 155)
 - [x] Lectura estructural del Código Penal (Libro I)
 - [x] Validador de sentencias penales: la pena aplicada corresponde a los hechos declarados
+- [x] Lectura estructural completa del Código Procesal Penal (560 artículos) y de la Ley 18.216
+- [x] Revocación de penas sustitutivas (Ley 18.216, arts. 26 y 31)
 - [ ] Revisión por un penalista
 
 ## Fase 6 — Validación y difusión
@@ -135,4 +137,5 @@ repositorio exige revisión por un penalista.
 - [ ] Revisión de las formalizaciones por un abogado laboralista
 - [x] Contrastar hallazgos con dictámenes de la Dirección del Trabajo (`docs/contraste-dt.md`; quedan fuentes secundarias por confirmar)
 - [x] Informe de hallazgos (https://claude.ai/artifact/FFzSqCVFqEQHodAohN6Zx7)
+- [x] Validadores de documentos: finiquito, sentencia penal y liquidación de remuneraciones
 - [x] Calculadoras verificadas (`web/`; CI comprueba que coinciden con los valores de Lean)
