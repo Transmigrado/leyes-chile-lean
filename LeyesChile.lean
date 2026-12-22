@@ -45,3 +45,4 @@ import LeyesChile.Penal.Concursos
 import LeyesChile.Penal.Participacion
 import LeyesChile.Penal.Sustitutivas
 import LeyesChile.Penal.Adolescentes
+import LeyesChile.Penal.PlazosProcesales

@@ -738,3 +738,12 @@ Requisitos objetivos de la Ley 18.216 (duración de la pena y condenas anteriore
 - **La sanción puede durar más que la pena calculada:** en el tramo de 61 a 540 días
   procede la internación parcial, cuyo mínimo legal es 6 meses. Para penas
   calculadas de 61 a 179 días, esa sanción excede la pena.
+
+## Derecho penal: plazos del procedimiento (`Penal/PlazosProcesales.lean`)
+
+- **Recurso de nulidad (art. 372 CPP):** un juicio de 6 días da los mismos 15 días
+  que uno de 5, y desde los 35 días de juicio el plazo queda fijo en 30.
+- **El plazo penal puede vencer en sábado:** el art. 14 sólo corre el vencimiento
+  si cae en feriado. Una sentencia notificada el jueves 10-12-2026 tiene plazo de
+  nulidad hasta el sábado 26 (el 25 es feriado); en el calendario administrativo
+  pasaría al lunes 28.
