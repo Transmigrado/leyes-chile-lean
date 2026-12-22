@@ -775,3 +775,18 @@ Requisitos objetivos de la Ley 18.216 (duración de la pena y condenas anteriore
   UTM, los servicios en beneficio de la comunidad (sin tope) exceden en jornadas a
   la reclusión (con tope de 180 días). 100 UTM: 180 días de reclusión o 300 jornadas
   de servicios.
+
+## Validador de sentencias penales (`Documentos/SentenciaPenal.lean`)
+
+Segundo validador de documentos, después del finiquito. A partir de los hechos de
+una sentencia condenatoria (marco penal, etapa, participación, circunstancias,
+antecedentes, horas de privación cautelar) y de lo que resuelve (pena, pena
+sustitutiva, abono), detecta:
+
+- pena fuera del rango legal, o admisible sólo en una de las lecturas del art. 68;
+- privación de libertad cuando la rebaja por etapa y participación lleva a multa;
+- pena sustitutiva que no procede por la duración de la pena o los antecedentes;
+- abono menor que el del art. 348 CPP.
+
+Si concurren atenuantes y agravantes a la vez, el validador lo informa como
+"marco no formalizado" en lugar de pronunciarse.

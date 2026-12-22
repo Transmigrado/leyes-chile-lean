@@ -49,3 +49,4 @@ import LeyesChile.Penal.Adolescentes
 import LeyesChile.Penal.PlazosProcesales
 import LeyesChile.Penal.Cautelares
 import LeyesChile.Penal.Conversiones
+import LeyesChile.Documentos.SentenciaPenal
