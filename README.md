@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/img/logo.png" alt="Leyes de Chile · Lean 4" width="260"></p>
+
 # Leyes de Chile en Lean 4
 
 Formalización de la legislación chilena en [Lean 4](https://lean-lang.org) para
