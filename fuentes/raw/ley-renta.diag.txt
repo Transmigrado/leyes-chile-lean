@@ -1,8 +1,11 @@
 norma ley-renta (idNorma 6368, idLey None)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=6368 -> 807238 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
-raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '6368', 'esTratado': 'no tratado', 'fechaVersion': '2026-10-17', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
-hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion']
-tipos de parte: {'Artículo': 179, 'Doble Articulado': 1, 'Título': 7, 'Párrafo': 18, 'Otros': 2}
-articulos extraidos: 178
-ids repetidos: ['1', '10', '11', '12', '13', '14', '15', '16', '17', '18', '2', '3', '4', '41', '5', '6', '7', '8', '9']
-primeros ids: ['1', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '14-bis', '14-ter', '14-quater', '15', '16', '17', '18', '18-bis', '18-ter', '18-quater', '19', '20', '20-bis', '21', '22', '23', '24', '25', '26', '26-bis', '27', '28', '29', '30', '31']
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=6368 -> error <HTTPError 429: 'Too Many Requests'>
+NO SE PUDO DESCARGAR
