@@ -747,3 +747,14 @@ Requisitos objetivos de la Ley 18.216 (duración de la pena y condenas anteriore
   si cae en feriado. Una sentencia notificada el jueves 10-12-2026 tiene plazo de
   nulidad hasta el sábado 26 (el 25 es feriado); en el calendario administrativo
   pasaría al lunes 28.
+
+## Derecho penal: prisión preventiva y abono (`Penal/Cautelares.lean`)
+
+- **El abono del art. 348 CPP redondea a favor del condenado:** 36 horas de
+  detención valen 2 días de pena; 35 horas, 1 día.
+- **La prisión preventiva no tiene relación legal con la pena sustitutiva
+  esperable:** quien no tiene antecedentes y arriesga 3 años (lo que da acceso a
+  remisión condicional) puede pasar 547 días en prisión preventiva antes de la
+  primera revisión obligatoria del art. 152.
+- **El art. 152 es una revisión, no un tope:** nada en el Código impide que la
+  prisión preventiva supere la pena esperable; sólo el abono la compensa después.
