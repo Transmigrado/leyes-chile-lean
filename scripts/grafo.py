@@ -17,7 +17,7 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 import estructura  # noqa: E402
 
 LEAN = RAIZ / "LeyesChile"
-GENERADOS = ("Estructura/CodigoTrabajo/", "Estructura/CodigoPenal/")  # partes generadas, se muestran agrupadas
+GENERADOS = ("Estructura/CodigoTrabajo/", "Estructura/CodigoPenal/", "Estructura/Ley18216/", "Estructura/CodigoProcesalPenal/")  # partes generadas, se muestran agrupadas
 
 
 def modulos():
@@ -39,7 +39,7 @@ def modulos():
             "teoremas": teoremas, "fuentes": fuentes,
         })
         for imp in re.findall(r"^import (LeyesChile\.[\w.]+)", texto, re.M):
-            if not imp.startswith(("LeyesChile.Estructura.CodigoTrabajo.", "LeyesChile.Estructura.CodigoPenal.")):
+            if not imp.startswith(("LeyesChile.Estructura.CodigoTrabajo.", "LeyesChile.Estructura.CodigoPenal.", "LeyesChile.Estructura.Ley18216.", "LeyesChile.Estructura.CodigoProcesalPenal.")):
                 aristas.append({"de": nombre, "a": imp})
     ids = {n["id"] for n in nodos}
     return nodos, [a for a in aristas if a["a"] in ids and a["de"] != "LeyesChile"]

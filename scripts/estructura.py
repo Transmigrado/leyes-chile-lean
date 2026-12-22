@@ -34,6 +34,23 @@ CONFIG = {
             "transitorios": ("Artículos transitorios", "Transitorios"),
         },
     },
+    "ley-18216": {
+        "modulo": "Ley18216", "titulo": "Ley 18.216", "informe": "estructura-ley-18216-informe.md",
+        "partes": {
+            "ley": (["Título: TITULO PRELIMINAR", "Título: TITULO I", "Título: TITULO II", "Título: TÍTULO III",
+                     "Título: TÍTULO IV", "Título: TÍTULO V", "Título: TITULO VI"], "Ley"),
+        },
+    },
+    "codigo-procesal-penal": {
+        "modulo": "CodigoProcesalPenal", "titulo": "Código Procesal Penal", "informe": "estructura-cpp-informe.md",
+        "partes": {
+            "libro-1": ("Libro: Libro Primero", "Libro1"),
+            "libro-2": ("Libro: Libro Segundo", "Libro2"),
+            "libro-3": ("Libro: Libro Tercero", "Libro3"),
+            "libro-4": ("Libro: Libro Cuarto", "Libro4"),
+            "transitorios": ("Artículos transitorios", "Transitorios"),
+        },
+    },
     "codigo-penal": {
         "modulo": "CodigoPenal", "titulo": "Código Penal", "informe": "estructura-penal-informe.md",
         "partes": {
@@ -64,7 +81,7 @@ SUJETOS = {"empleador", "trabajador", "trabajadora", "partes", "sindicato", "org
            "inspeccion_del_trabajo", "juez", "tribunal", "ministerio", "estado",
            # derecho penal
            "imputado", "condenado", "autor", "complice", "encubridor", "victima",
-           "ministerio_publico", "gendarmeria", "presidente_de_la_republica"}
+           "ministerio_publico", "gendarmeria", "presidente_de_la_republica", "defensor"}
 UNIDADES = {"dias_habiles", "dias_corridos", "dias", "meses", "anios", "horas", "porcentaje",
             "uf", "utm", "ingresos_minimos", "remuneraciones", "grados"}
 RE_SNAKE = re.compile(r"^[a-z0-9ñ_]+$")
@@ -85,7 +102,7 @@ def vigentes() -> list[dict]:
 def parte_de(a: dict) -> str | None:
     u = a["ubicacion"][0] if a["ubicacion"] else None
     for clave, (titulo, _) in PARTES.items():
-        if u == titulo:
+        if u == titulo or (isinstance(titulo, list) and u in titulo):
             return clave
     return None
 

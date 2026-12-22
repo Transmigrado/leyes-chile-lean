@@ -790,3 +790,16 @@ sustitutiva, abono), detecta:
 
 Si concurren atenuantes y agravantes a la vez, el validador lo informa como
 "marco no formalizado" en lugar de pronunciarse.
+
+## Ley 18.216: lectura estructural, conversión y revocación
+
+- **Lectura estructural completa** (`fuentes/ley-18216/estructura/ley.json`, informe en
+  `docs/estructura-ley-18216-informe.md`): 55 artículos, 59 normas. Los tres
+  conflictos candidatos son el patrón regla y excepción de los arts. 1, 4 y 8.
+- **Los servicios en beneficio de la comunidad se imponen a 40 horas por 30 días
+  (art. 12) pero se abonan a 8 horas por día al revocarse (art. 31).** Una pena de
+  300 días son 400 horas; revocada con 399 horas cumplidas, el abono es de 49 días
+  y quedan 251. La regla proporcional general del art. 26 daría 299 días de abono.
+  Mientras no se completen las horas, el saldo nunca baja de cinco sextos de la pena.
+- **La reclusión parcial dura lo mismo que la pena** (8 horas por día a 56 horas
+  semanales).

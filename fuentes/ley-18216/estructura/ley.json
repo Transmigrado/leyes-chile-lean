@@ -1,0 +1,1014 @@
+[
+ {
+  "articulo": "1",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "sustituir_pena_privativa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal puede sustituir la pena privativa o restrictiva por una de seis penas sustitutivas."
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "sustituir_pena_privativa",
+    "condiciones": [
+     "delito_excluido_art_1"
+    ],
+    "excepciones": [
+     "atenuante_11_1"
+    ],
+    "remite_a": [
+     "codigo-penal:141",
+     "codigo-penal:142",
+     "codigo-penal:361",
+     "codigo-penal:390",
+     "codigo-penal:391",
+     "ley-17798"
+    ],
+    "resumen": "No procede para autores de ciertos delitos consumados graves ni con armas, salvo eximente incompleta."
+   }
+  ]
+ },
+ {
+  "articulo": "2",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "sustituir_pena_en_faltas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-procesal-penal:398",
+     "ley-18287"
+    ],
+    "resumen": "En faltas rige el art. 398 del CPP o la Ley 18.287."
+   }
+  ]
+ },
+ {
+  "articulo": "2-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "exigir_huella_genetica",
+    "condiciones": [
+     "delito_contra_la_propiedad_art_2_bis"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19970"
+    ],
+    "resumen": "En robos y receptación, las sustitutivas exigen tomar la muestra para la huella genética."
+   }
+  ]
+ },
+ {
+  "articulo": "3",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:remision_condicional",
+    "conducta": "remision_condicional",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sustituye la pena por observación y asistencia ante la autoridad administrativa."
+   }
+  ]
+ },
+ {
+  "articulo": "4",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "conceder_remision_condicional",
+    "condiciones": [
+     "pena_hasta_tres_anios",
+     "sin_condenas_anteriores",
+     "pronostico_favorable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pena de hasta 3 años, sin condenas anteriores y con pronóstico favorable.",
+    "cantidad": "3 anios"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "conceder_remision_condicional",
+    "condiciones": [
+     "delito_art_15_b"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "15",
+     "15-bis"
+    ],
+    "resumen": "No procede en los delitos de los arts. 15 b) y 15 bis b)."
+   }
+  ]
+ },
+ {
+  "articulo": "5",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fijar_plazo_de_observacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Observación no inferior a la pena, entre uno y tres años, con condiciones.",
+    "cantidad": "3 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "7",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:reclusion_parcial",
+    "conducta": "reclusion_parcial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Encierro de 56 horas semanales, diurno, nocturno o de fin de semana.",
+    "cantidad": "56 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "8",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "conceder_reclusion_parcial",
+    "condiciones": [
+     "pena_hasta_tres_anios",
+     "condenas_anteriores_hasta_dos_anios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pena de hasta 3 años, sin condenas o con condenas que no sumen más de 2 años.",
+    "cantidad": "3 anios"
+   },
+   {
+    "inciso": 2,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "conceder_reclusion_parcial",
+    "condiciones": [
+     "reclusiones_parciales_previas"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No procede con dos reclusiones parciales previas en el plazo, o una en delitos contra la propiedad."
+   }
+  ]
+ },
+ {
+  "articulo": "9",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:reclusion_parcial",
+    "conducta": "conversion_reclusion_parcial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ocho horas continuas de reclusión parcial por cada día de pena.",
+    "cantidad": "8 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "10",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:servicios",
+    "conducta": "servicios_en_beneficio_de_la_comunidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Actividades no remuneradas coordinadas por un delegado de Gendarmería."
+   }
+  ]
+ },
+ {
+  "articulo": "11",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "conceder_servicios_comunidad",
+    "condiciones": [
+     "pena_hasta_300_dias",
+     "voluntad_del_condenado",
+     "demas_sustitutivas_improcedentes"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pena de hasta 300 días, con antecedentes que lo justifiquen y voluntad del condenado, una sola vez.",
+    "cantidad": "300 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "12",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:servicios",
+    "conducta": "conversion_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cuarenta horas de trabajo por cada treinta días de pena, en proporción.",
+    "cantidad": "40 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "12-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:delegado",
+    "conducta": "informar_plan_de_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El delegado informa lugar, tipo y calendario dentro de 30 días.",
+    "cantidad": "30 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "12-ter",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:delegado",
+    "conducta": "delegado_de_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Delegados de Gendarmería habilitados por el Ministerio de Justicia."
+   }
+  ]
+ },
+ {
+  "articulo": "13",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "ejecutar_sustitutiva_militar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reglas especiales para personal de FF.AA. y Carabineros en servicio."
+   }
+  ]
+ },
+ {
+  "articulo": "13-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "controlar_cumplimiento_de_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede citar a audiencias de seguimiento de los servicios."
+   }
+  ]
+ },
+ {
+  "articulo": "14",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:libertad_vigilada",
+    "conducta": "libertad_vigilada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Libertad a prueba con intervención individualizada bajo un delegado; la intensiva con programa más estricto."
+   }
+  ]
+ },
+ {
+  "articulo": "15",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "conceder_libertad_vigilada",
+    "condiciones": [
+     "pena_entre_dos_y_tres_anios",
+     "sin_condenas_anteriores",
+     "informe_favorable"
+    ],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20000:4"
+    ],
+    "resumen": "Pena de más de 2 hasta 3 años, o más de 540 días en tráfico y conducción en estado de ebriedad.",
+    "cantidad": "3 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "15-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "conceder_libertad_vigilada_intensiva",
+    "condiciones": [
+     "pena_entre_tres_y_cinco_anios",
+     "sin_condenas_anteriores",
+     "informe_favorable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pena de más de 3 hasta 5 años, o más de 540 días en VIF y delitos sexuales.",
+    "cantidad": "5 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "16",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fijar_plazo_de_intervencion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Plazo de intervención igual a la pena que se sustituye; plan del delegado en 45 días.",
+    "cantidad": "45 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "17",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_condiciones_libertad_vigilada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Residencia, sujeción al delegado y ejercicio de profesión u oficio."
+   }
+  ]
+ },
+ {
+  "articulo": "17-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_tratamiento_de_adicciones",
+    "condiciones": [
+     "consumo_problematico"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tratamiento obligatorio si hay consumo problemático de drogas o alcohol."
+   }
+  ]
+ },
+ {
+  "articulo": "17-ter",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_condiciones_intensiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En la intensiva, prohibiciones de lugares y de acercamiento, encierro nocturno u otras."
+   }
+  ]
+ },
+ {
+  "articulo": "17-quater",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:delegado",
+    "conducta": "supervisar_condenado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Encuentros periódicos y programas de intervención; mayor frecuencia en la intensiva."
+   }
+  ]
+ },
+ {
+  "articulo": "18",
+  "clase": "programatico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "estado",
+    "conducta": "promover_insercion_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Estado promueve educación, capacitación y empleo de los condenados en libertad vigilada."
+   }
+  ]
+ },
+ {
+  "articulo": "20",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:delegado",
+    "conducta": "delegado_de_libertad_vigilada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Funcionarios de Gendarmería que conducen la reinserción."
+   }
+  ]
+ },
+ {
+  "articulo": "20-bis",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:delegado",
+    "conducta": "requisitos_de_delegado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Psicólogo o asistente social con un año de experiencia, entre otros requisitos."
+   }
+  ]
+ },
+ {
+  "articulo": "21",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio",
+    "conducta": "celebrar_convenios_de_control",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El Ministerio de Justicia puede convenir el control con terceros."
+   }
+  ]
+ },
+ {
+  "articulo": "22",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio",
+    "conducta": "dictar_normas_tecnicas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Un reglamento organiza los sistemas; el Ministerio evalúa sus resultados."
+   }
+  ]
+ },
+ {
+  "articulo": "23",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:delegado",
+    "conducta": "informar_al_tribunal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El delegado informa al menos semestralmente.",
+    "cantidad": "6 meses"
+   }
+  ]
+ },
+ {
+  "articulo": "23-bis",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:monitoreo",
+    "conducta": "monitoreo_telematico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Supervisión tecnológica de la reclusión parcial y la libertad vigilada intensiva."
+   }
+  ]
+ },
+ {
+  "articulo": "23-bis-a",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "imponer_monitoreo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "33"
+    ],
+    "resumen": "En el régimen de pena mixta el monitoreo es obligatorio."
+   }
+  ]
+ },
+ {
+  "articulo": "23-ter",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "expedir_orden_de_monitoreo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La orden de monitoreo es escrita e identifica proceso, condenado y fechas."
+   }
+  ]
+ },
+ {
+  "articulo": "23-quater",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "gendarmeria",
+    "conducta": "administrar_dispositivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-19886"
+    ],
+    "resumen": "Gendarmería administra el dispositivo y puede contratar servicios externos."
+   }
+  ]
+ },
+ {
+  "articulo": "23-quinquies",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:terceros",
+    "conducta": "usar_informacion_de_monitoreo",
+    "condiciones": [],
+    "excepciones": [
+     "investigacion_del_ministerio_publico"
+    ],
+    "remite_a": [],
+    "resumen": "La información sólo sirve para controlar la pena, salvo investigación del fiscal."
+   }
+  ]
+ },
+ {
+  "articulo": "23-sexies",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "condenado",
+    "conducta": "inutilizar_dispositivo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-penal:484",
+     "25",
+     "27"
+    ],
+    "resumen": "Inutilizar el dispositivo es delito de daños."
+   }
+  ]
+ },
+ {
+  "articulo": "23-septies",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "estado",
+    "conducta": "costear_monitoreo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El monitoreo es gratuito para el condenado."
+   }
+  ]
+ },
+ {
+  "articulo": "23-octies",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "ministerio",
+    "conducta": "dictar_reglamento_de_monitoreo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reglamento suscrito por los Ministros de Justicia y Hacienda."
+   }
+  ]
+ },
+ {
+  "articulo": "24",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "informar_a_gendarmeria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal informa a Gendarmería en 48 horas.",
+    "cantidad": "48 horas"
+   },
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "condenado",
+    "conducta": "presentarse_a_gendarmeria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El condenado se presenta a Gendarmería en 5 días.",
+    "cantidad": "5 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "25",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "revocar_o_reemplazar_sustitutiva",
+    "condiciones": [
+     "incumplimiento_grave_o_reiterado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante incumplimiento grave o reiterado, revocar o reemplazar; si no es grave, intensificar."
+   }
+  ]
+ },
+ {
+  "articulo": "26",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "condenado",
+    "conducta": "cumplir_saldo_de_la_pena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Revocada la sustitutiva, se cumple el saldo con abono proporcional del tiempo cumplido."
+   }
+  ]
+ },
+ {
+  "articulo": "27",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "revocar_o_reemplazar_sustitutiva",
+    "condiciones": [
+     "nuevo_delito_con_condena_firme"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Nuevo crimen o simple delito con condena firme: la sustitutiva se revoca."
+   }
+  ]
+ },
+ {
+  "articulo": "28",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "citar_audiencia_por_incumplimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia dentro de 15 días tras la comunicación del incumplimiento.",
+    "cantidad": "15 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "29",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "citar_audiencia_por_incumplimiento",
+    "condiciones": [
+     "incumplimiento_de_servicios"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Incumplimiento de servicios: audiencia para mantener o revocar."
+   }
+  ]
+ },
+ {
+  "articulo": "30",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "revocar_servicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "27"
+    ],
+    "resumen": "Revoca si el condenado lo pide o si comete nuevo delito; puede revocar por ausencias o mala conducta."
+   }
+  ]
+ },
+ {
+  "articulo": "31",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "condenado",
+    "conducta": "abonar_horas_trabajadas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Revocados los servicios, se abona un día por cada ocho horas trabajadas.",
+    "cantidad": "8 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "32",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "reemplazar_por_sustitutiva_menos_intensa",
+    "condiciones": [
+     "cumplida_mitad_del_periodo",
+     "informe_favorable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cumplida la mitad del período, puede reemplazar por una menos intensa."
+   }
+  ]
+ },
+ {
+  "articulo": "33",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "interrumpir_pena_privativa",
+    "condiciones": [
+     "informe_favorable"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pena mixta: tras un tercio de una pena de hasta 5 años y 1 día, libertad vigilada intensiva."
+   }
+  ]
+ },
+ {
+  "articulo": "34",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "sustituir_por_expulsion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Extranjeros con pena de hasta 5 años pueden ser expulsados; no regresan en 10 años.",
+    "cantidad": "5 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "35",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fundar_decision_sobre_sustitutiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Conceder o negar una sustitutiva exige fundamentación."
+   }
+  ]
+ },
+ {
+  "articulo": "36",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "conocer_ejecucion_de_sustitutiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Competencia según el Código Orgánico de Tribunales y el CPP."
+   }
+  ]
+ },
+ {
+  "articulo": "37",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar_decision_sobre_sustitutiva",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las decisiones sobre sustitutivas son apelables."
+   }
+  ]
+ },
+ {
+  "articulo": "38",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "omitir_anotaciones_de_antecedentes",
+    "condiciones": [
+     "sin_condenas_anteriores"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Primera condena con sustitutiva: se omiten las anotaciones en el certificado."
+   }
+  ]
+ },
+ {
+  "articulo": "39",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:comite_de_jueces",
+    "conducta": "designar_jueces_especializados",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Tribunales con más de tres jueces asignan preferentemente jueces especializados."
+   }
+  ]
+ },
+ {
+  "articulo": "40",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "aplicar_ley_18216_a_adolescentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "ley-20084"
+    ],
+    "resumen": "La ley no se aplica a los adolescentes condenados según la Ley 20.084."
+   }
+  ]
+ }
+]
