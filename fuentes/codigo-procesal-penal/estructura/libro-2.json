@@ -1,0 +1,3378 @@
+[
+ {
+  "articulo": "166",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "investigar_delitos_de_accion_publica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los delitos de acción pública se investigan conforme a este Título."
+   }
+  ]
+ },
+ {
+  "articulo": "167",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "archivar_provisionalmente",
+    "condiciones": [
+     "sin_intervencion_judicial"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Archivo provisional si no hay antecedentes, antes de intervenir el juez."
+   }
+  ]
+ },
+ {
+  "articulo": "168",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "no_iniciar_investigacion",
+    "condiciones": [
+     "sin_intervencion_judicial"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Puede no investigar si los hechos no son delito o la responsabilidad está extinguida."
+   }
+  ]
+ },
+ {
+  "articulo": "169",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "victima",
+    "conducta": "provocar_control_judicial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La víctima puede pedir al juez que controle el archivo o la decisión de no investigar."
+   }
+  ]
+ },
+ {
+  "articulo": "170",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "aplicar_principio_de_oportunidad",
+    "condiciones": [
+     "pena_hasta_presidio_menor_minimo"
+    ],
+    "excepciones": [
+     "delito_funcionario"
+    ],
+    "remite_a": [],
+    "resumen": "No perseguir hechos que no comprometan gravemente el interés público, salvo pena mayor a presidio menor mínimo o delito funcionario."
+   }
+  ]
+ },
+ {
+  "articulo": "171",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "resolver_cuestion_prejudicial_civil",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cuestiones prejudiciales civiles suspenden el procedimiento penal."
+   }
+  ]
+ },
+ {
+  "articulo": "172",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "ministerio_publico",
+    "conducta": "iniciar_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La investigación se inicia de oficio, por denuncia o por querella."
+   }
+  ]
+ },
+ {
+  "articulo": "173",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:cualquier_persona",
+    "conducta": "denunciar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cualquier persona puede denunciar un delito."
+   }
+  ]
+ },
+ {
+  "articulo": "174",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:denunciante",
+    "conducta": "cumplir_requisitos_de_denuncia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La denuncia identifica al denunciante y narra los hechos."
+   }
+  ]
+ },
+ {
+  "articulo": "175",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:funcionarios",
+    "conducta": "denunciar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Deben denunciar policías, fiscales, funcionarios públicos, jefes de transporte, médicos y directores de establecimientos educacionales."
+   }
+  ]
+ },
+ {
+  "articulo": "176",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:funcionarios",
+    "conducta": "denunciar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La denuncia obligatoria se hace dentro de 24 horas.",
+    "cantidad": "24 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "177",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "otro:funcionarios",
+    "conducta": "omitir_denuncia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-penal:494"
+    ],
+    "resumen": "Omitir la denuncia obligatoria se sanciona con la pena del art. 494 del Código Penal."
+   }
+  ]
+ },
+ {
+  "articulo": "178",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:denunciante",
+    "conducta": "responder_por_denuncia_calumniosa",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El denunciante sólo responde por denuncia calumniosa."
+   }
+  ]
+ },
+ {
+  "articulo": "179",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "autodenunciarse",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quien es imputado por otro puede pedir que se investigue la imputación."
+   }
+  ]
+ },
+ {
+  "articulo": "180",
+  "clase": "organico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "ministerio_publico",
+    "conducta": "dirigir_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los fiscales dirigen la investigación y pueden encomendar diligencias a la policía."
+   }
+  ]
+ },
+ {
+  "articulo": "181",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "consignar_antecedentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La investigación consigna y asegura todo lo útil para el esclarecimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "182",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "decretar_secreto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede decretar secreto parcial hasta por 40 días, renovable.",
+    "cantidad": "40 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "183",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "proponer_diligencias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los intervinientes pueden pedir diligencias al fiscal."
+   }
+  ]
+ },
+ {
+  "articulo": "184",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "permitir_asistencia_a_diligencias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede permitir la asistencia de los intervinientes."
+   }
+  ]
+ },
+ {
+  "articulo": "185",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "agrupar_investigaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede agrupar o separar investigaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "186",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:afectado",
+    "conducta": "pedir_control_judicial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quien se considere afectado por una investigación no formalizada puede pedir al juez que fije plazo para formalizar."
+   }
+  ]
+ },
+ {
+  "articulo": "187",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "conservar_objetos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los objetos del delito se recogen, identifican y conservan."
+   }
+  ]
+ },
+ {
+  "articulo": "187-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "enajenar_especies",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede ordenar la enajenación temprana de especies perecibles."
+   }
+  ]
+ },
+ {
+  "articulo": "188",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "conservar_especies",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las especies se conservan bajo custodia del ministerio público."
+   }
+  ]
+ },
+ {
+  "articulo": "189",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "resolver_tercerias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las tercerías sobre especies se tramitan ante el juez de garantía."
+   }
+  ]
+ },
+ {
+  "articulo": "190",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:testigo",
+    "conducta": "comparecer_ante_el_fiscal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los testigos citados por el fiscal deben comparecer."
+   }
+  ]
+ },
+ {
+  "articulo": "191",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "anticipar_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Anticipación de prueba si el testigo no podrá declarar en juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "191-ter",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "anticipar_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Anticipación de prueba para evitar la victimización secundaria."
+   }
+  ]
+ },
+ {
+  "articulo": "192",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "anticipar_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Prueba testimonial anticipada en el extranjero."
+   }
+  ]
+ },
+ {
+  "articulo": "193",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "imputado",
+    "conducta": "comparecer_ante_el_fiscal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El imputado debe comparecer ante el fiscal cuando es citado."
+   }
+  ]
+ },
+ {
+  "articulo": "194",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "declarar_voluntariamente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si declara ante el fiscal, se le informan sus derechos y puede tener a su defensor."
+   }
+  ]
+ },
+ {
+  "articulo": "195",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:investigadores",
+    "conducta": "usar_metodos_prohibidos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Prohibido todo método que menoscabe la libertad de decidir del declarante."
+   }
+  ]
+ },
+ {
+  "articulo": "196",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "conceder_descanso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se concede descanso si la declaración se prolonga en exceso."
+   }
+  ]
+ },
+ {
+  "articulo": "197",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "practicar_examenes_corporales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Exámenes corporales si no hay menoscabo para la salud; sin consentimiento, con autorización judicial."
+   }
+  ]
+ },
+ {
+  "articulo": "198",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:establecimientos_de_salud",
+    "conducta": "practicar_examenes_a_victimas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Exámenes y prueba a víctimas de delitos sexuales en establecimientos de salud."
+   }
+  ]
+ },
+ {
+  "articulo": "199",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:servicio_medico_legal",
+    "conducta": "practicar_autopsia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Exámenes médicos y autopsias en el Servicio Médico Legal."
+   }
+  ]
+ },
+ {
+  "articulo": "199-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:laboratorios",
+    "conducta": "realizar_pruebas_de_adn",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pruebas de ADN sólo en laboratorios acreditados."
+   }
+  ]
+ },
+ {
+  "articulo": "200",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:establecimientos_de_salud",
+    "conducta": "informar_lesiones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los establecimientos de salud registran a los lesionados."
+   }
+  ]
+ },
+ {
+  "articulo": "201",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "examinar_cadaver",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ante sospecha de muerte por delito, se examina el cadáver."
+   }
+  ]
+ },
+ {
+  "articulo": "202",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_exhumacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Exhumación con autorización judicial en casos calificados."
+   }
+  ]
+ },
+ {
+  "articulo": "203",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_prueba_caligrafica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede pedir al imputado que escriba para pruebas caligráficas."
+   }
+  ]
+ },
+ {
+  "articulo": "204",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:policia",
+    "conducta": "registrar_lugares_publicos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La policía puede registrar lugares de libre acceso público."
+   }
+  ]
+ },
+ {
+  "articulo": "205",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:policia",
+    "conducta": "registrar_lugar_cerrado",
+    "condiciones": [
+     "consentimiento_u_orden_judicial"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lugar cerrado: con consentimiento del dueño o autorización judicial."
+   }
+  ]
+ },
+ {
+  "articulo": "206",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:policia",
+    "conducta": "registrar_lugar_cerrado",
+    "condiciones": [
+     "urgencia_o_flagrancia"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sin orden, ante llamadas de auxilio o signos evidentes de un delito."
+   }
+  ]
+ },
+ {
+  "articulo": "207",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:policia",
+    "conducta": "registrar_de_noche",
+    "condiciones": [
+     "fuera_de_horario"
+    ],
+    "excepciones": [
+     "urgencia"
+    ],
+    "remite_a": [],
+    "resumen": "El registro se hace entre las 6 y las 22 horas, salvo urgencia o lugar abierto al público."
+   }
+  ]
+ },
+ {
+  "articulo": "208",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "expedir_orden_de_registro",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La orden de registro señala lugar, autoridad, motivo y vigencia."
+   }
+  ]
+ },
+ {
+  "articulo": "209",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "avisar_registro_en_lugar_especial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "En lugares religiosos o edificios públicos se avisa a los encargados."
+   }
+  ]
+ },
+ {
+  "articulo": "210",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "ministerio_publico",
+    "conducta": "registrar_sede_diplomatica",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Embajadas: sólo con autorización del jefe de misión."
+   }
+  ]
+ },
+ {
+  "articulo": "211",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "ministerio_publico",
+    "conducta": "registrar_local_consular",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Locales consulares: sólo con consentimiento del jefe de la oficina."
+   }
+  ]
+ },
+ {
+  "articulo": "212",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "notificar_registro",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La resolución que autoriza el registro se notifica al dueño o encargado."
+   }
+  ]
+ },
+ {
+  "articulo": "213",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "adoptar_medidas_de_vigilancia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Medidas de vigilancia antes de la orden de registro."
+   }
+  ]
+ },
+ {
+  "articulo": "214",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "ministerio_publico",
+    "conducta": "practicar_registro",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Notificado, se procede a la entrada y registro."
+   }
+  ]
+ },
+ {
+  "articulo": "215",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "ministerio_publico",
+    "conducta": "incautar_objetos_ajenos_al_hecho",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hallazgos ajenos al hecho: se conservan y se informa al fiscal."
+   }
+  ]
+ },
+ {
+  "articulo": "216",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "dejar_constancia_del_registro",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se deja constancia escrita de lo obrado."
+   }
+  ]
+ },
+ {
+  "articulo": "217",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "incautar_objetos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se incautan los objetos relacionados con el hecho; sin consentimiento, con orden judicial."
+   }
+  ]
+ },
+ {
+  "articulo": "218",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_retencion_de_correspondencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede autorizar la retención de correspondencia del imputado."
+   }
+  ]
+ },
+ {
+  "articulo": "218-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "requerir_preservacion_de_datos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Preservación provisoria de datos informáticos."
+   }
+  ]
+ },
+ {
+  "articulo": "218-ter",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "obtener_registros_de_trafico",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Registros de llamadas con autorización judicial."
+   }
+  ]
+ },
+ {
+  "articulo": "219",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_copia_de_comunicaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Copias de comunicaciones del imputado."
+   }
+  ]
+ },
+ {
+  "articulo": "220",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "ministerio_publico",
+    "conducta": "incautar_comunicaciones_protegidas",
+    "condiciones": [],
+    "excepciones": [
+     "participes_en_el_delito"
+    ],
+    "remite_a": [],
+    "resumen": "No se incautan comunicaciones con quienes pueden abstenerse de declarar."
+   }
+  ]
+ },
+ {
+  "articulo": "221",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "levantar_inventario",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Toda incautación genera un inventario."
+   }
+  ]
+ },
+ {
+  "articulo": "222",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_interceptacion",
+    "condiciones": [
+     "delito_con_pena_de_crimen"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Interceptación de comunicaciones en delitos con pena de crimen."
+   }
+  ]
+ },
+ {
+  "articulo": "223",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "registrar_interceptacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La interceptación se graba y entrega íntegramente."
+   }
+  ]
+ },
+ {
+  "articulo": "224",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "notificar_interceptacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se notifica al afectado una vez terminada, si no hay riesgo."
+   }
+  ]
+ },
+ {
+  "articulo": "225",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "usar_interceptacion_ilegal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No pueden usarse los resultados de interceptaciones fuera de los requisitos legales."
+   }
+  ]
+ },
+ {
+  "articulo": "225-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_registro_remoto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Registro remoto de equipos informáticos en delitos graves."
+   }
+  ]
+ },
+ {
+  "articulo": "225-ter",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "especificar_registro_remoto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La resolución especifica equipos, alcance y duración."
+   }
+  ]
+ },
+ {
+  "articulo": "225-quater",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "ampliar_registro_remoto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Ampliación del registro remoto a otros sistemas."
+   }
+  ]
+ },
+ {
+  "articulo": "225-quinquies",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:prestadores_de_telecomunicaciones",
+    "conducta": "colaborar_con_la_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las empresas de telecomunicaciones colaboran con el registro remoto."
+   }
+  ]
+ },
+ {
+  "articulo": "226",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "usar_tecnicas_especiales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Técnicas especiales: agentes encubiertos y reveladores, informantes, entregas vigiladas y protección de intervinientes."
+   }
+  ]
+ },
+ {
+  "articulo": "227",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "registrar_actuaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El ministerio público registra sus actuaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "228",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:policia",
+    "conducta": "registrar_actuaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La policía registra sus diligencias."
+   }
+  ]
+ },
+ {
+  "articulo": "228-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:policia",
+    "conducta": "usar_camaras_corporales",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Actuaciones policiales registradas con medios audiovisuales."
+   }
+  ]
+ },
+ {
+  "articulo": "228-bis-a",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:cooperador",
+    "conducta": "cooperacion_eficaz",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Datos precisos, verídicos y comprobables que contribuyen al esclarecimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "228-ter",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "acordar_cooperacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede acordar los términos de la cooperación."
+   }
+  ]
+ },
+ {
+  "articulo": "228-quater",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "acordar_cooperacion_calificada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cooperación calificada en delitos graves con rebajas mayores."
+   }
+  ]
+ },
+ {
+  "articulo": "228-quinquies",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "acordar_cooperacion_de_condenado",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cooperación calificada de un condenado."
+   }
+  ]
+ },
+ {
+  "articulo": "228-sexies",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:cooperador",
+    "conducta": "exigir_reconocimiento_de_cooperacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El cooperador puede exigir que se reconozca el acuerdo."
+   }
+  ]
+ },
+ {
+  "articulo": "228-septies",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "reconocer_cooperacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal puede reconocer la cooperación del condenado."
+   }
+  ]
+ },
+ {
+  "articulo": "229",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "ministerio_publico",
+    "conducta": "formalizar_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comunicación del fiscal al imputado, ante el juez, de que se investiga en su contra."
+   }
+  ]
+ },
+ {
+  "articulo": "229-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "reformalizar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reformalización antes del cierre de la investigación."
+   }
+  ]
+ },
+ {
+  "articulo": "230",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "formalizar_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal formaliza cuando lo estima oportuno; es obligatorio para pedir medidas que lo requieran."
+   }
+  ]
+ },
+ {
+  "articulo": "231",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_audiencia_de_formalizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal pide audiencia para formalizar si el imputado no está detenido."
+   }
+  ]
+ },
+ {
+  "articulo": "232",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "juez",
+    "conducta": "dirigir_audiencia_de_formalizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal expone y el imputado puede manifestarse."
+   }
+  ]
+ },
+ {
+  "articulo": "233",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "suspender_prescripcion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [
+     "codigo-penal:96"
+    ],
+    "resumen": "La formalización suspende la prescripción y hace correr el plazo de cierre."
+   }
+  ]
+ },
+ {
+  "articulo": "234",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "fijar_plazo_de_cierre",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede fijar un plazo judicial para cerrar la investigación."
+   }
+  ]
+ },
+ {
+  "articulo": "235",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_juicio_inmediato",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede pedir pasar directo a juicio oral."
+   }
+  ]
+ },
+ {
+  "articulo": "236",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "autorizar_diligencias_sin_conocimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Diligencias sin conocimiento del afectado, con autorización."
+   }
+  ]
+ },
+ {
+  "articulo": "237",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "solicitar_suspension_condicional",
+    "condiciones": [
+     "pena_esperable_hasta_tres_anios",
+     "sin_condenas_anteriores",
+     "acuerdo_del_imputado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Suspensión condicional si la pena esperable no excede 3 años y no hay condenas previas; plazo de 1 a 3 años.",
+    "cantidad": "3 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "238",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "imponer_condiciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Condiciones de la suspensión: residencia, no acercarse a la víctima, tratamiento y otras."
+   }
+  ]
+ },
+ {
+  "articulo": "238-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "suspender_para_tratamiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Suspensión condicional para tratamiento de drogas o alcohol."
+   }
+  ]
+ },
+ {
+  "articulo": "238-ter",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "citar_audiencias_de_seguimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencias de seguimiento del tratamiento."
+   }
+  ]
+ },
+ {
+  "articulo": "238-quater",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "citar_audiencia_de_egreso",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia de egreso del tratamiento."
+   }
+  ]
+ },
+ {
+  "articulo": "239",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "revocar_suspension_condicional",
+    "condiciones": [
+     "incumplimiento_grave_o_reiterado"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Incumplimiento grave o reiterado, o nueva formalización: se revoca."
+   }
+  ]
+ },
+ {
+  "articulo": "240",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "extinguir_accion_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cumplido el plazo sin revocación, se extingue la acción penal."
+   }
+  ]
+ },
+ {
+  "articulo": "241",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "aprobar_acuerdo_reparatorio",
+    "condiciones": [
+     "bien_juridico_disponible"
+    ],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Acuerdos reparatorios en delitos patrimoniales, lesiones menos graves y cuasidelitos."
+   }
+  ]
+ },
+ {
+  "articulo": "242",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "extinguir_accion_penal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cumplido el acuerdo reparatorio, se extingue la acción penal."
+   }
+  ]
+ },
+ {
+  "articulo": "243",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "victima",
+    "conducta": "exigir_cumplimiento_del_acuerdo",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El acuerdo puede exigirse ante el juez civil."
+   }
+  ]
+ },
+ {
+  "articulo": "244",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "continuar_respecto_de_otros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Con varios imputados o víctimas, sigue respecto de quienes no acordaron."
+   }
+  ]
+ },
+ {
+  "articulo": "245",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "pedir_salidas_alternativas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pueden pedirse desde la formalización hasta el cierre de la investigación."
+   }
+  ]
+ },
+ {
+  "articulo": "246",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "llevar_registro_de_salidas_alternativas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Registro de suspensiones y acuerdos."
+   }
+  ]
+ },
+ {
+  "articulo": "247",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "ministerio_publico",
+    "conducta": "cerrar_investigacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dos años desde la formalización; el juez puede apercibir y luego sobreseer.",
+    "cantidad": "2 anios"
+   }
+  ]
+ },
+ {
+  "articulo": "248",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "ministerio_publico",
+    "conducta": "decidir_tras_el_cierre",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dentro de 10 días: sobreseimiento, acusación o no perseverar.",
+    "cantidad": "10 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "249",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "citar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia para el sobreseimiento o la decisión de no perseverar."
+   }
+  ]
+ },
+ {
+  "articulo": "250",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "decretar_sobreseimiento_definitivo",
+    "condiciones": [],
+    "excepciones": [
+     "delito_imprescriptible"
+    ],
+    "remite_a": [],
+    "resumen": "Sobreseimiento definitivo: hecho no delictivo, inocencia, responsabilidad extinguida, cosa juzgada y otros."
+   }
+  ]
+ },
+ {
+  "articulo": "251",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "estado",
+    "conducta": "efecto_de_cosa_juzgada",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sobreseimiento definitivo termina el procedimiento con autoridad de cosa juzgada."
+   }
+  ]
+ },
+ {
+  "articulo": "252",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "decretar_sobreseimiento_temporal",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sobreseimiento temporal por cuestión prejudicial, rebeldía o enajenación mental."
+   }
+  ]
+ },
+ {
+  "articulo": "253",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "apelar_sobreseimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El sobreseimiento sólo es apelable."
+   }
+  ]
+ },
+ {
+  "articulo": "254",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "reabrir_procedimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cesada la causal del sobreseimiento temporal, se reabre."
+   }
+  ]
+ },
+ {
+  "articulo": "255",
+  "clase": "definicion",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "definicion",
+    "sujeto": "otro:sobreseimiento",
+    "conducta": "sobreseimiento_total_o_parcial",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Total si abarca todos los delitos e imputados; si no, parcial."
+   }
+  ]
+ },
+ {
+  "articulo": "256",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "rechazar_sobreseimiento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede rechazar el sobreseimiento y remitir al fiscal regional."
+   }
+  ]
+ },
+ {
+  "articulo": "257",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:intervinientes",
+    "conducta": "reiterar_diligencias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Dentro de 10 días tras el cierre pueden reiterar diligencias rechazadas.",
+    "cantidad": "10 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "258",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:querellante",
+    "conducta": "forzar_acusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El querellante puede forzar la acusación si el fiscal pide sobreseimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "259",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "cumplir_requisitos_de_acusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido de la acusación; no puede referirse a hechos no formalizados."
+   }
+  ]
+ },
+ {
+  "articulo": "260",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "juez",
+    "conducta": "citar_audiencia_de_preparacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La audiencia de preparación se fija entre 25 y 35 días desde la notificación.",
+    "cantidad": "35 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "261",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "otro:querellante",
+    "conducta": "adherir_o_acusar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hasta 15 días antes de la audiencia el querellante adhiere, acusa o demanda.",
+    "cantidad": "15 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "262",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "juez",
+    "conducta": "notificar_actuaciones_del_querellante",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se notifican al acusado con 10 días de anticipación.",
+    "cantidad": "10 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "263",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "contestar_acusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hasta la víspera el acusado señala vicios, opone excepciones y expone argumentos."
+   }
+  ]
+ },
+ {
+  "articulo": "264",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "oponer_excepciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Excepciones previas: incompetencia, litis pendencia, falta de autorización, extinción, cosa juzgada."
+   }
+  ]
+ },
+ {
+  "articulo": "265",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "oponer_excepciones_en_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cosa juzgada y extinción pueden plantearse en el juicio oral."
+   }
+  ]
+ },
+ {
+  "articulo": "266",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "dirigir_audiencia_de_preparacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia oral, presidida íntegramente por el juez."
+   }
+  ]
+ },
+ {
+  "articulo": "267",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "resumir_presentaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez resume las presentaciones al inicio."
+   }
+  ]
+ },
+ {
+  "articulo": "268",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "defenderse_oralmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Si no lo hizo por escrito, el imputado ejerce sus facultades oralmente."
+   }
+  ]
+ },
+ {
+  "articulo": "269",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "comparecer_a_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La presencia de fiscal y defensor es requisito de validez."
+   }
+  ]
+ },
+ {
+  "articulo": "270",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "ordenar_correccion_de_vicios",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez ordena corregir vicios formales; si el fiscal no lo hace, sobreseimiento."
+   }
+  ]
+ },
+ {
+  "articulo": "271",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "resolver_excepciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las excepciones previas se resuelven en la audiencia."
+   }
+  ]
+ },
+ {
+  "articulo": "272",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "debatir_pruebas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las partes discuten las pruebas ofrecidas."
+   }
+  ]
+ },
+ {
+  "articulo": "273",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "llamar_a_conciliacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez llama a conciliación sobre la responsabilidad civil."
+   }
+  ]
+ },
+ {
+  "articulo": "274",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "unir_o_separar_acusaciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Unión o separación de acusaciones."
+   }
+  ]
+ },
+ {
+  "articulo": "275",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "acordar_convenciones_probatorias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Convenciones probatorias sobre hechos no controvertidos."
+   }
+  ]
+ },
+ {
+  "articulo": "276",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "excluir_pruebas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Excluye prueba impertinente, sobreabundante, dilatoria o ilícita."
+   }
+  ]
+ },
+ {
+  "articulo": "277",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "dictar_auto_de_apertura",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Al término de la audiencia, auto de apertura del juicio oral."
+   }
+  ]
+ },
+ {
+  "articulo": "278",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "otorgar_plazo_para_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Nuevo plazo si el acusado no ofreció prueba por causas no imputables."
+   }
+  ]
+ },
+ {
+  "articulo": "279",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "devolver_documentos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se devuelven los documentos de la investigación."
+   }
+  ]
+ },
+ {
+  "articulo": "280",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "anticipar_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Prueba anticipada también en la audiencia de preparación."
+   }
+  ]
+ },
+ {
+  "articulo": "280-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "citar_audiencia_intermedia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Audiencia intermedia tras la apelación del auto de apertura."
+   }
+  ]
+ },
+ {
+  "articulo": "281",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "fijar_fecha_del_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juicio se fija entre 15 y 60 días desde la notificación del auto de apertura.",
+    "cantidad": "60 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "282",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "mantener_continuidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juicio es continuo; la interrupción no puede exceder de dos días.",
+    "cantidad": "2 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "283",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "suspender_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Hasta dos suspensiones por razones de absoluta necesidad, por no más de 10 días.",
+    "cantidad": "10 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "284",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "presenciar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Presencia ininterrumpida de los jueces y del fiscal, bajo nulidad."
+   }
+  ]
+ },
+ {
+  "articulo": "285",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "imputado",
+    "conducta": "presenciar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El acusado debe estar presente; puede autorizarse su salida."
+   }
+  ]
+ },
+ {
+  "articulo": "286",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "defensor",
+    "conducta": "presenciar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La presencia del defensor es requisito de validez."
+   }
+  ]
+ },
+ {
+  "articulo": "287",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "ministerio_publico",
+    "conducta": "abandonar_audiencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sanciones al fiscal que no asiste o abandona."
+   }
+  ]
+ },
+ {
+  "articulo": "288",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:querellante",
+    "conducta": "abandonar_querella",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La inasistencia del querellante implica abandono."
+   }
+  ]
+ },
+ {
+  "articulo": "289",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "restringir_publicidad",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La audiencia es pública; pueden restringirse el acceso o la difusión."
+   }
+  ]
+ },
+ {
+  "articulo": "290",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "resolver_incidentes",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los incidentes se resuelven inmediatamente."
+   }
+  ]
+ },
+ {
+  "articulo": "291",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "juzgar_oralmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juicio es oral; se prohíbe sustituir las declaraciones por documentos."
+   }
+  ]
+ },
+ {
+  "articulo": "292",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "competencia",
+    "sujeto": "otro:juez_presidente",
+    "conducta": "dirigir_debate",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez presidente dirige el debate."
+   }
+  ]
+ },
+ {
+  "articulo": "293",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:asistentes",
+    "conducta": "guardar_respeto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los asistentes guardan respeto y silencio."
+   }
+  ]
+ },
+ {
+  "articulo": "294",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "tribunal",
+    "conducta": "sancionar_infracciones",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sanciones por infringir la publicidad o el orden."
+   }
+  ]
+ },
+ {
+  "articulo": "295",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "probar_libremente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los hechos pueden probarse por cualquier medio lícito."
+   }
+  ]
+ },
+ {
+  "articulo": "296",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "recibir_prueba_en_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La prueba se rinde en el juicio oral, salvo la anticipada."
+   }
+  ]
+ },
+ {
+  "articulo": "297",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "contradecir_logica_en_valoracion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Valoración libre sin contradecir la lógica, las máximas de la experiencia ni los conocimientos científicos."
+   }
+  ]
+ },
+ {
+  "articulo": "298",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:testigo",
+    "conducta": "comparecer_y_declarar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Toda persona debe comparecer y declarar como testigo."
+   }
+  ]
+ },
+ {
+  "articulo": "299",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "sancion",
+    "sujeto": "otro:testigo",
+    "conducta": "negarse_a_declarar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El testigo renuente puede ser arrestado y sancionado."
+   }
+  ]
+ },
+ {
+  "articulo": "300",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:autoridades",
+    "conducta": "eximirse_de_comparecer",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Altas autoridades y otros declaran en su domicilio u oficina."
+   }
+  ]
+ },
+ {
+  "articulo": "301",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "interrogar_en_domicilio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Las personas exceptuadas declaran donde ejercen funciones."
+   }
+  ]
+ },
+ {
+  "articulo": "302",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:testigo",
+    "conducta": "abstenerse_por_parentesco",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cónyuge, conviviente y parientes cercanos pueden no declarar."
+   }
+  ]
+ },
+ {
+  "articulo": "303",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:testigo",
+    "conducta": "abstenerse_por_secreto",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Quienes deben guardar secreto profesional pueden abstenerse."
+   }
+  ]
+ },
+ {
+  "articulo": "304",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:testigo",
+    "conducta": "comparecer_y_declarar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los exceptuados deben comparecer y explicar su abstención."
+   }
+  ]
+ },
+ {
+  "articulo": "305",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:testigo",
+    "conducta": "no_autoincriminarse",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El testigo puede negarse a responder lo que lo incrimine."
+   }
+  ]
+ },
+ {
+  "articulo": "306",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:testigo",
+    "conducta": "prestar_juramento",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Todo testigo jura o promete decir verdad, salvo menores de 18."
+   }
+  ]
+ },
+ {
+  "articulo": "307",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:testigo",
+    "conducta": "individualizarse",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El testigo se identifica al comenzar."
+   }
+  ]
+ },
+ {
+  "articulo": "308",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "proteger_testigos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal puede proteger a testigos en casos graves."
+   }
+  ]
+ },
+ {
+  "articulo": "309",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "valorar_testigos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No hay testigos inhábiles; se puede impugnar su credibilidad."
+   }
+  ]
+ },
+ {
+  "articulo": "310",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:juez_presidente",
+    "conducta": "interrogar_menores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los menores sólo son interrogados por el presidente de la sala."
+   }
+  ]
+ },
+ {
+  "articulo": "311",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "interrogar_sordos_o_mudos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Testigos sordos o mudos declaran por escrito o con intérprete."
+   }
+  ]
+ },
+ {
+  "articulo": "312",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:testigo",
+    "conducta": "recibir_indemnizacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Derecho a gastos de traslado y habitación."
+   }
+  ]
+ },
+ {
+  "articulo": "313",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:empleador_del_testigo",
+    "conducta": "justificar_inasistencia_laboral",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La comparecencia justifica la ausencia laboral sin pérdida de remuneración."
+   }
+  ]
+ },
+ {
+  "articulo": "314",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "presentar_peritos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los intervinientes pueden presentar informes de peritos."
+   }
+  ]
+ },
+ {
+  "articulo": "315",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:perito",
+    "conducta": "cumplir_requisitos_del_informe",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido del informe pericial."
+   }
+  ]
+ },
+ {
+  "articulo": "316",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "juez",
+    "conducta": "admitir_peritos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez admite los informes que cumplan los requisitos; las partes pagan sus peritos."
+   }
+  ]
+ },
+ {
+  "articulo": "317",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:inhabilitados",
+    "conducta": "ser_perito",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No son peritos quienes pueden abstenerse de declarar."
+   }
+  ]
+ },
+ {
+  "articulo": "318",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "inhabilitar_peritos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los peritos no pueden ser inhabilitados, pero sí impugnados."
+   }
+  ]
+ },
+ {
+  "articulo": "319",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "otro:perito",
+    "conducta": "declarar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los peritos declaran según las normas de los testigos."
+   }
+  ]
+ },
+ {
+  "articulo": "320",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "juez",
+    "conducta": "dar_instrucciones_a_peritos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El juez puede dar instrucciones a los peritos."
+   }
+  ]
+ },
+ {
+  "articulo": "321",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "ministerio_publico",
+    "conducta": "presentar_peritos_auxiliares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El fiscal puede presentar como peritos a miembros de organismos técnicos."
+   }
+  ]
+ },
+ {
+  "articulo": "321-bis",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "ministerio_publico",
+    "conducta": "designar_perito_independiente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Peritajes sobre uso de la fuerza por organismos independientes."
+   }
+  ]
+ },
+ {
+  "articulo": "322",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "proteger_terceros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Medidas para peritos y terceros intervinientes."
+   }
+  ]
+ },
+ {
+  "articulo": "323",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "admitir_otros_medios_de_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Se admiten fotografías, grabaciones y otros medios."
+   }
+  ]
+ },
+ {
+  "articulo": "324",
+  "clase": "remision",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "otra",
+    "sujeto": "tribunal",
+    "conducta": "probar_acciones_civiles",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La prueba civil sigue las normas del Código Procesal Penal."
+   }
+  ]
+ },
+ {
+  "articulo": "325",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "abrir_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal abre el juicio con todos los intervinientes."
+   }
+  ]
+ },
+ {
+  "articulo": "326",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "declarar_en_juicio",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El acusado puede declarar o guardar silencio."
+   }
+  ]
+ },
+ {
+  "articulo": "327",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "imputado",
+    "conducta": "comunicarse_con_defensor",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comunicación libre con el defensor, salvo durante su declaración."
+   }
+  ]
+ },
+ {
+  "articulo": "328",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "ordenar_su_prueba",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Cada parte determina el orden de su prueba; primero la acusación."
+   }
+  ]
+ },
+ {
+  "articulo": "329",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:testigo",
+    "conducta": "declarar_personalmente",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Peritos y testigos declaran personalmente, salvo excepciones."
+   }
+  ]
+ },
+ {
+  "articulo": "330",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "formular_preguntas_sugestivas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No se permiten preguntas sugestivas a los propios testigos ni preguntas engañosas."
+   }
+  ]
+ },
+ {
+  "articulo": "330-bis",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "autorizar_preguntas_sugestivas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Testigo hostil: pueden autorizarse preguntas sugestivas."
+   }
+  ]
+ },
+ {
+  "articulo": "331",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "reproducir_declaraciones_anteriores",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Declaraciones anteriores se reproducen en casos excepcionales."
+   }
+  ]
+ },
+ {
+  "articulo": "332",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "otro:intervinientes",
+    "conducta": "leer_para_apoyo_de_memoria",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Lectura de declaraciones previas para apoyo de memoria."
+   }
+  ]
+ },
+ {
+  "articulo": "333",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "leer_documentos",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Los documentos se leen y exhiben en el debate."
+   }
+  ]
+ },
+ {
+  "articulo": "334",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "leer_registros",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No se pueden leer registros de la investigación, salvo excepciones."
+   }
+  ]
+ },
+ {
+  "articulo": "335",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "otro:intervinientes",
+    "conducta": "invocar_salidas_alternativas",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "No se pueden invocar antecedentes de suspensiones, acuerdos o abreviados fallidos."
+   }
+  ]
+ },
+ {
+  "articulo": "336",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "recibir_prueba_no_ofrecida",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Prueba no ofrecida oportunamente si no se pudo prever."
+   }
+  ]
+ },
+ {
+  "articulo": "337",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "permiso",
+    "sujeto": "tribunal",
+    "conducta": "constituirse_fuera_de_la_sala",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal puede constituirse en otro lugar."
+   }
+  ]
+ },
+ {
+  "articulo": "338",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "derecho",
+    "sujeto": "otro:intervinientes",
+    "conducta": "alegar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Alegatos finales y última palabra del acusado."
+   }
+  ]
+ },
+ {
+  "articulo": "339",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "deliberar",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Deliberación privada inmediata."
+   }
+  ]
+ },
+ {
+  "articulo": "340",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "condenar_sin_conviccion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Sólo se condena más allá de toda duda razonable, con prueba rendida en juicio."
+   }
+  ]
+ },
+ {
+  "articulo": "341",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "prohibicion",
+    "sujeto": "tribunal",
+    "conducta": "exceder_la_acusacion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La condena no puede exceder los hechos de la acusación."
+   }
+  ]
+ },
+ {
+  "articulo": "342",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "cumplir_requisitos_de_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Contenido de la sentencia definitiva."
+   }
+  ]
+ },
+ {
+  "articulo": "343",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "decidir_absolucion_o_condena",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Decisión al término de la deliberación; la redacción puede diferirse.",
+    "cantidad": "24 horas"
+   }
+  ]
+ },
+ {
+  "articulo": "344",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "plazo",
+    "sujeto": "tribunal",
+    "conducta": "redactar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Redacción diferida hasta cinco días, o más si el juicio duró más de cinco.",
+    "cantidad": "5 dias"
+   }
+  ]
+ },
+ {
+  "articulo": "346",
+  "clase": "procedimental",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "comunicar_sentencia",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La sentencia se comunica en audiencia."
+   }
+  ]
+ },
+ {
+  "articulo": "347",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "alzar_cautelares",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Comunicada la absolución, se alzan las cautelares."
+   }
+  ]
+ },
+ {
+  "articulo": "348",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "fijar_pena_y_abono",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "La condena fija penas, se pronuncia sobre sustitutivas y abona la privación cautelar."
+   }
+  ]
+ },
+ {
+  "articulo": "348-bis",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "decretar_comiso_de_ganancias",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Pronunciamiento sobre comiso de ganancias o por valor equivalente."
+   }
+  ]
+ },
+ {
+  "articulo": "349",
+  "clase": "deontico",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "pronunciarse_sobre_demanda_civil",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "El tribunal se pronuncia sobre la demanda civil siempre."
+   }
+  ]
+ },
+ {
+  "articulo": "351",
+  "clase": "computable",
+  "normas": [
+   {
+    "inciso": 1,
+    "modalidad": "obligacion",
+    "sujeto": "tribunal",
+    "conducta": "penar_reiteracion",
+    "condiciones": [],
+    "excepciones": [],
+    "remite_a": [],
+    "resumen": "Reiteración de delitos de la misma especie: pena única aumentada en uno o dos grados, salvo régimen más favorable."
+   }
+  ]
+ }
+]

@@ -3,8 +3,8 @@
 Generado por `NORMA=codigo-procesal-penal scripts/estructura.py generar`. Verificado en Lean por
 `LeyesChile/Estructura/CodigoProcesalPenal.lean`.
 
-- Artículos leídos: **179**
-- Normas extraídas: **179**
+- Artículos leídos: **387**
+- Normas extraídas: **387**
 - Conflictos deónticos candidatos: **2** (0 antinomias, 1 resueltos por especialidad, 1 solapamientos)
 - Remisiones a artículos inexistentes o derogados: **0**
 
@@ -12,48 +12,48 @@ Generado por `NORMA=codigo-procesal-penal scripts/estructura.py generar`. Verifi
 
 | Clase | Artículos |
 |---|---:|
-| deontico | 83 |
-| procedimental | 67 |
-| computable | 12 |
-| organico | 8 |
-| definicion | 7 |
-| remision | 2 |
+| procedimental | 171 |
+| deontico | 159 |
+| computable | 33 |
+| organico | 10 |
+| definicion | 10 |
+| remision | 4 |
 
 ## Modalidades
 
 | Modalidad | Normas |
 |---|---:|
-| obligacion | 58 |
-| permiso | 33 |
-| derecho | 20 |
-| prohibicion | 18 |
-| otra | 16 |
-| plazo | 10 |
-| competencia | 8 |
-| definicion | 7 |
+| obligacion | 128 |
+| permiso | 97 |
+| derecho | 39 |
+| otra | 36 |
+| prohibicion | 33 |
+| plazo | 21 |
+| competencia | 10 |
+| definicion | 10 |
+| sancion | 6 |
 | nulidad | 4 |
 | presuncion | 3 |
-| sancion | 2 |
 
 ## Sujetos más regulados
 
 | Sujeto | Normas |
 |---|---:|
-| tribunal | 65 |
-| ministerio_publico | 20 |
-| otro:policia | 15 |
-| otro:intervinientes | 14 |
-| imputado | 12 |
-| juez | 12 |
-| estado | 10 |
-| victima | 9 |
-| otro:querellante | 8 |
-| defensor | 4 |
-| otro:comisiones_especiales | 1 |
-| otro:costas | 1 |
-| condenado | 1 |
-| otro:accion_penal | 1 |
-| otro:terceros | 1 |
+| tribunal | 102 |
+| ministerio_publico | 73 |
+| juez | 51 |
+| otro:intervinientes | 31 |
+| imputado | 22 |
+| otro:policia | 21 |
+| estado | 15 |
+| victima | 11 |
+| otro:querellante | 11 |
+| otro:testigo | 11 |
+| defensor | 5 |
+| otro:funcionarios | 3 |
+| otro:cualquier_persona | 2 |
+| otro:denunciante | 2 |
+| otro:establecimientos_de_salud | 2 |
 
 ## Conflictos deónticos candidatos
 
@@ -86,3 +86,4 @@ Ninguna.
 
 | Norma | Remisiones |
 |---|---:|
+| codigo-penal | 2 |

@@ -804,10 +804,13 @@ Si concurren atenuantes y agravantes a la vez, el validador lo informa como
 - **La reclusión parcial dura lo mismo que la pena** (8 horas por día a 56 horas
   semanales).
 
-## Código Procesal Penal: lectura estructural del Libro I
+## Código Procesal Penal: lectura estructural de los Libros I y II
 
-- 179 artículos, 179 normas (`fuentes/codigo-procesal-penal/estructura/libro-1.json`,
+- Libro I: 179 artículos; Libro II: 234 artículos (`fuentes/codigo-procesal-penal/estructura/`,
   informe en `docs/estructura-cpp-informe.md`). Sin remisiones rotas. Los dos
   conflictos candidatos son la regla y sus excepciones de la prisión preventiva
   (arts. 139 y 140 frente al 141).
-- **Dato de la BCN:** el identificador `226` aparece dos veces en el Libro II.
+- **Dato de la BCN:** los arts. 226 bis a 226 V (técnicas especiales de investigación,
+  protección de agentes e informantes) vienen todos con el identificador `226`:
+  27 artículos distintos comparten un id. La lectura del Libro II cubre por eso 208
+  ids para 234 artículos, y esas normas quedan resumidas en una sola entrada.
