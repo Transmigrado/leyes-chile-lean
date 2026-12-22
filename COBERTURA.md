@@ -220,11 +220,11 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-12-18
 - **Nivel 1, lectura estructural:** 0 de 608 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 10 de 608 (1.6%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 12 de 608 (2.0%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
-| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 10 `█░░░░░░░░░` |
+| Libro: LIBRO PRIMERO | 118 | 0 `░░░░░░░░░░` | 12 `█░░░░░░░░░` |
 | Libro: LIBRO SEGUNDO. | 480 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: LIBRO TERCERO. | 10 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 
@@ -235,6 +235,8 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 - **59**: LeyesChile/Penal/Penas.lean
 - **67**: LeyesChile/Penal/Determinacion.lean
 - **68**: LeyesChile/Penal/Determinacion.lean
+- **74**: LeyesChile/Penal/Concursos.lean
+- **75**: LeyesChile/Penal/Concursos.lean
 - **94**: LeyesChile/Penal/Prescripcion.lean
 - **96**: LeyesChile/Penal/Prescripcion.lean
 - **100**: LeyesChile/Penal/Prescripcion.lean
@@ -247,15 +249,21 @@ Generado por `scripts/cobertura.py`; no editar a mano.
 
 - **Versión más reciente de un artículo en el texto importado:** 2026-10-16
 - **Nivel 1, lectura estructural:** 0 de 534 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
-- **Nivel 2, semántica con teoremas:** 0 de 534 (0.0%) `░░░░░░░░░░░░░░░░░░░░`
+- **Nivel 2, semántica con teoremas:** 1 de 534 (0.2%) `░░░░░░░░░░░░░░░░░░░░`
 
 | Parte | Total | Nivel 1 | Nivel 2 |
 |---|---:|---|---|
 | Libro: Libro Primero | 179 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
-| Libro: Libro Segundo | 208 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+| Libro: Libro Segundo | 208 | 0 `░░░░░░░░░░` | 1 `░░░░░░░░░░` |
 | Libro: Libro Tercero | 36 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Libro: Libro Cuarto | 110 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
 | Artículos transitorios | 1 | 0 `░░░░░░░░░░` | 0 `░░░░░░░░░░` |
+
+<details><summary>Artículos cubiertos</summary>
+
+- **351**: LeyesChile/Penal/Concursos.lean
+
+</details>
 
 ## Ley 18.216 sobre penas sustitutivas
 
