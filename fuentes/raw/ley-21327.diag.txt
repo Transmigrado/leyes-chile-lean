@@ -1,6 +1,5 @@
 norma ley-21327 (idNorma 1158983, idLey 21327)
-https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158983 -> error <HTTPError 401: 'Unauthorized'>
-https://nuevo.leychile.cl/servicios/Consulta/obtxml?opt=7&idNorma=1158983 -> 224116 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
+https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158983 -> 224116 bytes, comienza con b'<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http'
 raiz: {http://www.leychile.cl/esquemas}Norma {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd', 'normaId': '1158983', 'esTratado': 'no tratado', 'fechaVersion': '2025-01-03', 'SchemaVersion': '1.0', 'derogado': 'no derogado'}
 hijos de la raiz: ['Identificador', 'Metadatos', 'Encabezado', 'EstructurasFuncionales', 'Promulgacion', 'Anexos']
 tipos de parte: {'Artículo': 31, 'Título': 1}
